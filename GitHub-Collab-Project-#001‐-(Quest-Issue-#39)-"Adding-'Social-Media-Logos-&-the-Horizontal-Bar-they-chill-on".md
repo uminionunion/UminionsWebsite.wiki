@@ -3,9 +3,7 @@
 
 # °°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°° Day 1 (Part of Phase 1) °°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°° 
 
-•hey everyone; how much would you charge for this ***attaches image*** more specifically:
-
-"How much would you charge someone to create for them the:
+•Hey everyone; How much would you charge someone to create for them the:
 
 Fb logo (and connect it to their url)
 The instagram logo (and connect its url)
