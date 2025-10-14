@@ -33,3 +33,21 @@ that shares our website to Facebook/twitter/& bluesky [for example].
 <<<<<<<<<<<<<
 & the way we do this, is we tell ai to create this:
 
+***goes to do this and documents initial process here>>> ___ <<<***
+
+B.1.1) rock n roll; we got a basic thingiemajig functioning. Lets now:
+-add in the rest of our socials (preferably using same images for logos)
+- add in a title
+- make the logos appear randomized and 5 per line if screen is small
+-add a hover feature (where if you hover over icon it tells you what it goes to) 
+-add in a "namespace isolator" (as in, each css/html/js NAME will be suffixed with the words: "ForModalSharingSocials" this way- wherever this code shows up; we know what our code does- cause its related to "ForModalSharingSocials".
+
+(We did this; via telling the ai "good job. Now lets upgrade the provided code you gave me with ___" and we added the mentioned features (in B.1.1) one to two at a time; till we got this provided code and result: ***attaches fragments of code with end result here>>> ___ <<<****)
+
+![IMG_4389](https://github.com/user-attachments/assets/d6439f95-51a7-42ac-9f6f-3e362ddb1eb6)
+
+![IMG_4391](https://github.com/user-attachments/assets/da22e925-e56a-4895-97e0-1ca41836b724)
+
+
+
+
