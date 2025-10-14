@@ -8,4 +8,4 @@ I recommend using nightcafe (optional referrel here:>>> <<<) where we will tell 
 
 ***attaches image***
 
-<img width="1000" height="1000" alt="PotentialShareLogo001" src="https://github.com/user-attachments/assets/b56297db-5d27-4acb-bcb3-8e5869555768" />
+<img width="250" height="250" alt="PotentialShareLogo001" src="https://github.com/user-attachments/assets/b56297db-5d27-4acb-bcb3-8e5869555768" />
