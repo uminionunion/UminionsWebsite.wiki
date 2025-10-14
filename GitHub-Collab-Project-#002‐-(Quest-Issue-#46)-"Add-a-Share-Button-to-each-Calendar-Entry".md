@@ -111,6 +111,7 @@ According to our image; it is a dynamic creation (which just means in this case:
 Which gives us the next clue: "youll find TIME in the javascript section for "id=scheduleContainer""
 
 C.1.2.3) ohhhhhh lord ***Attaches images***
+![IMG_4424](https://github.com/user-attachments/assets/8731c008-1aa1-4ebb-ae95-3b82d3671cd7)
 
 8! 8 potential spots the TIME shows up. 
 
