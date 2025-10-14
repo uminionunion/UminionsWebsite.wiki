@@ -110,4 +110,10 @@ C.1.2.2) Wonderful! Using the "div-class schedule container" clue; we found it! 
 According to our image; it is a dynamic creation (which just means in this case: "javascript will fill out the details pending on what details it has/gets"). 
 Which gives us the next clue: "youll find TIME in the javascript section for "id=scheduleContainer""
 
-C.1.2.3) 
+C.1.2.3) ohhhhhh lord ***Attaches images***
+
+8! 8 potential spots the TIME shows up. 
+
+Alrighty then. Time to figure out which one adds the time, last, and add the share button next to that one.
+
+***goes to figure it out***
