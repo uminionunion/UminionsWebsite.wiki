@@ -104,4 +104,10 @@ Cool.
 
 Lets now go into our code and see if we can find TIME then where our clue tells us to go find TIME.
 
-C.1.2.2) 
+C.1.2.2) Wonderful! Using the "div-class schedule container" clue; we found it! ***attaches image***
+![IMG_4414](https://github.com/user-attachments/assets/5c8c9f37-4c98-49b4-9d58-4cabbf2b385a)
+
+According to our image; it is a dynamic creation (which just means in this case: "javascript will fill out the details pending on what details it has/gets"). 
+Which gives us the next clue: "youll find TIME in the javascript section for "id=scheduleContainer""
+
+C.1.2.3) 
