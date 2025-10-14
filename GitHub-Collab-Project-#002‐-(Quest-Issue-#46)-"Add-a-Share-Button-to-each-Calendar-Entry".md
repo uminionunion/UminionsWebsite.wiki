@@ -53,7 +53,7 @@ B.2) now that we have a (what looks like a) working shareButton; its time to dec
 
 ![IMG_4396](https://github.com/user-attachments/assets/3005295d-a374-4fb4-a5f6-92f30e61f10e)
 
-C.) awesomePossum. We now have our SHAREBUTTON code (version001), and, an image that we want to use as a share button. Cool.
+C.0) awesomePossum. We now have our SHAREBUTTON code (version001), and, an image that we want to use as a share button. Cool.
 
 Time to "integrate it" into our code.
 
@@ -61,5 +61,11 @@ The way to do that? Is we have to "find" where our html "share button" will go.
 
 Im presently thinking top right over here ***attaches image*** of per calendar entry.
 
+![IMG_4398](https://github.com/user-attachments/assets/80f84793-449c-4249-ad84-574e8ce92493)
 
-Hmmmmm...its gonna be a liiiiiil tight; buuuuuuut; the whole calendar entry needs an upgrade sooner or later anyways so we'll plug it in and figure out the spacing/size/toAdjustAesthetically in a future quest
+Hmmmmm...its gonna be a liiiiiil tight; buuuuuuut; the whole calendar entry needs an upgrade sooner or later anyways so we'll plug it in and figure out the spacing/size/toAdjustAesthetically in a future quest.
+
+C.1) with "C.0" sharing with us "where to plug in this share button" it looks like: "next to the TIME" looks like what we should look for.
+So then thats what we'll look for.
+
+C.1.1) lets now go into our code: ***attaches image***
