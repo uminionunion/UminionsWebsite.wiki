@@ -135,3 +135,15 @@ which leads us to: "Why in the world are there two of these?" Instead of getting
 So first we add the controlled-bug (that we will remove afterwards. Its always a good idea to have something 'easy to CTRL+F to refind it again and remove it. Not something like a 'u' and then you are looking through all the potential 'u's to find the 'u' you want to remove. umiumiumi is our controlled-bug. If you see umiumiumi anywhere; it usually means someone's working on something there; and you're seeing a controlled-bug out in the wild/ and or forgotten about. 
 
 Anywho- here's our controlled bug placed in:
+![IMG_4463](https://github.com/user-attachments/assets/8ecef7f3-c354-474f-8ee7-f2518e3f2d6f)
+
+Aaaaaand when we ran the code/tested it- we see the umiumiumi shows up on the ***drumroll with attached image***
+
+![IMG_4462](https://github.com/user-attachments/assets/333aa90b-715c-4070-8f50-84f952d0d31c)
+
+RIGHT SIDE! Cool. Now we know where to place our "share button."
+Somewhere around line 6100 after removing the umiumiumis.........or atleast one of em. I gotta figure out why we have two. If you see a umiumiumi on our website somewhere. Its this leftover one. Let me know where you found it. So we can......well.....figure out why =). 
+
+***removes umiumiumi and begins:***
+
+
