@@ -125,3 +125,13 @@ C.1.2.3B) Instead of looking for "TIME" first, let's look for the "ID" first thi
 
 and once we find the ID? we can 'plug in our share button NEXT TO IT' (to make sure we both: "found the right one" and "make sure our share button works properly- when implemented.") and from there if we found the right code that makes our share button show up; and the share button works correctly; THEN WE CAN:> "aesthetically move it to its more proper spot to the right of the TIME." <Doing it this way; allows us to then search for when ID gets called like so:>
 
+CTRL+F:>>> entry.id <<< and when we do that? We find only two potential places the ID from the attached image could be; either here (by line 5994) or here (by line 6100).
+
+![IMG_4458](https://github.com/user-attachments/assets/90bf94a7-8fcc-4f34-8d19-818ece95d4a4)
+
+
+which leads us to: "Why in the world are there two of these?" Instead of getting sidetracked by that; we're just gonna move forward with releasing a 'controlled-error/controlled-bug' via adding the words: "umiumiumi" to the LEFT of ID in 5994 and to the RIGHT of ID in 61000, then see, which "umiumiumi" shows up on our main website; to let us know which id controlls mainwebsite for us to put our share button into. 
+
+So first we add the controlled-bug (that we will remove afterwards. Its always a good idea to have something 'easy to CTRL+F to refind it again and remove it. Not something like a 'u' and then you are looking through all the potential 'u's to find the 'u' you want to remove. umiumiumi is our controlled-bug. If you see umiumiumi anywhere; it usually means someone's working on something there; and you're seeing a controlled-bug out in the wild/ and or forgotten about. 
+
+Anywho- here's our controlled bug placed in:
