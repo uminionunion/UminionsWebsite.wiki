@@ -146,5 +146,17 @@ Somewhere around line 6100 after removing the umiumiumis.........or atleast one 
 
 ***removes umiumiumi and begins:***
 
-C.2) now that we found, where, to plug in our code (thanks to C.1.2.3B) We now have a new problem; which is our code from B (B.2), involves html,css,and javascript.
-While, the playingArea we found 
+C.2) now that we found, where, to plug in our code (thanks to C.1.2.3B, its in ***this playingArea attaches image***)
+
+![IMG_4465](https://github.com/user-attachments/assets/66fbe1d5-430d-453e-ace4-d5302b1ddf71)
+
+(((((Note: a good "text-editor", will at the very least, show you where a paranthese begins- and ends- when you highlight one of em. (Like the attached image shows us the beginning and end of THIS parantheses (which shows us where "id" shows up). And in turn; helps- show us- where our playing field should be to add in our share button))))).
+
+We now have a new problem; which is our code from B (B.2), involves html,css,and javascript.
+While, the playingArea we found (in the attached image) represents "javascript that dynamically updates the scheduledContainer with entries."
+
+So our new problem involves: "our html css js for the share button already works;" but we need to now (one path that i see how this can work is:) "convert it (html css js code for share button) into JS code that (the JS code) 'manually' adds the html n css inside the JS code. To then appear next to the id. 
+
+Cool. 
+
+C.2.1) Lets see if the ai can make that happen ***tries it out***
