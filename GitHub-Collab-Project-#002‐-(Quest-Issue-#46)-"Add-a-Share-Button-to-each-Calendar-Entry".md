@@ -75,6 +75,33 @@ https://github.com/uminionunion/UminionsWebsite
 ***attaches image showing where to go to find code***
 ![IMG_4403](https://github.com/user-attachments/assets/3c358ad9-2ce1-41f5-8a8e-a72f8fb5d42a)
 
-And search for the calendar entry that shows time
+C.1.2) And search for the calendar entry that shows TIME, so we can add our SHAREBUTTON to the RIGHT of that "Time" slot.
 
-C.1.2)
+C.1.2.1) heres a lil "pro tip."
+
+You can highlight something on the webpage (easier if done on laptops/desktops) and click "inspect" to "see, where, in the code, it shows up; through your console" ***attaches images to see what i mean***
+
+This first 2 images, shows you how to see the console (press F12) and then that lil square thing in the red circle found in second image:
+
+![IMG_4410](https://github.com/user-attachments/assets/63171f8a-b7ff-4f98-9799-6ff2885b4773)
+
+![IMG_4411](https://github.com/user-attachments/assets/6f08d8a3-e338-45f0-8f72-e1809da64a96)
+
+Once you have console up? Highlight- rightclick-and "inspect" what you wanna find in your code like this:
+
+![IMG_4412](https://github.com/user-attachments/assets/6822973d-7210-493a-a6bb-46dd05824e05)
+
+And walaaaaa, we found where our TIME shows up in our code. Its found, around this batch of code ***attaches image***
+
+![IMG_4413](https://github.com/user-attachments/assets/8c8f6eeb-36c5-40f0-a77c-0099c2bd0889)
+
+Around the "div-class schedule container" and "date-header past day"
+Something like that.
+
+So when it comes to: "where to put the SHAREBUTTON?" We want it next to the TIME. Which, according to inspection, tells us to look around the "div-class schedule container" and "date-header past day" or atleast something like that.
+
+Cool.
+
+Lets now go into our code and see if we can find TIME then where our clue tells us to go find TIME.
+
+C.1.2.2) 
