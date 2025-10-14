@@ -17,8 +17,19 @@ A.1) Now that we have an image for our share button (that we created in A.0.1)? 
 B.0) So, let's create a "Sample, working, piece." 
 (For example: "Lets create a working SHARE BUTTON [with no shine or fancy whistles]
 {that appears on the calendar entries} 
-that shares our website to Facebook [for example]. 
+that shares our website to Facebook/twitter/& bluesky [for example]. 
 Then "incorporate that in."
 If and when it works?
 We add in other social medias &
 We add in our shine/fancyWhistles via making the image we created earlier [in A.0.1] our share button.
+
+Cool.
+
+B.1) so now to incorporate the idea behind "B.0" our first goal is to then:
+>>>>>>>>>>>
+create a working SHARE BUTTON [with no shine or fancy whistles]
+{that appears on the calendar entries} 
+that shares our website to Facebook/twitter/& bluesky [for example]. 
+<<<<<<<<<<<<<
+& the way we do this, is we tell ai to create this:
+
