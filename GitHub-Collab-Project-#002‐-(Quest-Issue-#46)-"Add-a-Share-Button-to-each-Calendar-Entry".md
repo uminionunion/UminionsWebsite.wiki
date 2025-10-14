@@ -68,4 +68,13 @@ Hmmmmm...its gonna be a liiiiiil tight; buuuuuuut; the whole calendar entry need
 C.1) with "C.0" sharing with us "where to plug in this share button" it looks like: "next to the TIME" looks like what we should look for.
 So then thats what we'll look for.
 
-C.1.1) lets now go into our code: ***attaches image***
+C.1.1) lets now go into our code here:
+
+https://github.com/uminionunion/UminionsWebsite
+
+***attaches image showing where to go to find code***
+![IMG_4403](https://github.com/user-attachments/assets/3c358ad9-2ce1-41f5-8a8e-a72f8fb5d42a)
+
+And search for the calendar entry that shows time
+
+C.1.2)
