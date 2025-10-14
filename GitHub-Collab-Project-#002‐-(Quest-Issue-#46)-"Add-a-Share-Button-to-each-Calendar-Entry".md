@@ -110,11 +110,18 @@ C.1.2.2) Wonderful! Using the "div-class schedule container" clue; we found it! 
 According to our image; it is a dynamic creation (which just means in this case: "javascript will fill out the details pending on what details it has/gets"). 
 Which gives us the next clue: "youll find TIME in the javascript section for "id=scheduleContainer""
 
-C.1.2.3) ohhhhhh lord ***Attaches images***
+C.1.2.3A) ohhhhhh lord ***Attaches images***
 ![IMG_4424](https://github.com/user-attachments/assets/8731c008-1aa1-4ebb-ae95-3b82d3671cd7)
 
 8! 8 potential spots the TIME shows up. 
 
 Alrighty then. Time to figure out which one adds the time, last, and add the share button next to that one.
 
-***goes to figure it out***
+hmmm......you know what? lets not stay rigid on this and recalibrate how we going into this like so:
+
+C.1.2.3B) Instead of looking for "TIME" first, let's look for the "ID" first this fellah:>>> ***attaches image*** <<< 
+
+<img width="146" height="169" alt="deletablee" src="https://github.com/user-attachments/assets/d1cf0ba8-1a08-4057-a434-bdb68928351f" />
+
+and once we find the ID? we can 'plug in our share button NEXT TO IT' (to make sure we both: "found the right one" and "make sure our share button works properly- when implemented.") and from there if we found the right code that makes our share button show up; and the share button works correctly; THEN WE CAN:> "aesthetically move it to its more proper spot to the right of the TIME." <Doing it this way; allows us to then search for when ID gets called like so:>
+
