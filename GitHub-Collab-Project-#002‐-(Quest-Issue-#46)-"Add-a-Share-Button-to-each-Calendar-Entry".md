@@ -146,4 +146,5 @@ Somewhere around line 6100 after removing the umiumiumis.........or atleast one 
 
 ***removes umiumiumi and begins:***
 
-
+C.2) now that we found, where, to plug in our code (thanks to C.1.2.3B) We now have a new problem; which is our code from B (B.2), involves html,css,and javascript.
+While, the playingArea we found 
