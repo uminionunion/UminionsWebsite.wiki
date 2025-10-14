@@ -49,5 +49,17 @@ B.1.1) rock n roll; we got a basic thingiemajig functioning. Lets now:
 ![IMG_4391](https://github.com/user-attachments/assets/da22e925-e56a-4895-97e0-1ca41836b724)
 
 
+B.2) now that we have a (what looks like a) working shareButton; its time to deconstruct it from one HTML/CSS/JS file (on one page- with css inside <style>, and js inside <script>) to being in their own compartments (html code only with html code, css only with css, js only with js,) which helps us "integrate our code in." (Which will be part of "C.)"
+
+![IMG_4396](https://github.com/user-attachments/assets/3005295d-a374-4fb4-a5f6-92f30e61f10e)
+
+C.) awesomePossum. We now have our SHAREBUTTON code (version001), and, an image that we want to use as a share button. Cool.
+
+Time to "integrate it" into our code.
+
+The way to do that? Is we have to "find" where our html "share button" will go. 
+
+Im presently thinking top right over here ***attaches image*** of per calendar entry.
 
 
+Hmmmmm...its gonna be a liiiiiil tight; buuuuuuut; the whole calendar entry needs an upgrade sooner or later anyways so we'll plug it in and figure out the spacing/size/toAdjustAesthetically in a future quest
