@@ -159,4 +159,26 @@ So our new problem involves: "our html css js for the share button already works
 
 Cool. 
 
-C.2.1) Lets see if the ai can make that happen ***tries it out***
+C.2.1) Lets see if the ai can make that happen ***tries it out & documents the process here:>>> <<<*** Rock n roll! Ai somewhat figured it out!
+
+***attaches image***
+![IMG_4480](https://github.com/user-attachments/assets/f1c635c7-49d3-4f12-867c-710d30bbd180)
+
+it's "not our desired colors"
+Nor is it "our desired location."
+
+But its good enough for 'day 1 of our github collab project.'
+
+Our next few goals then are:
+-testing it to make sure it works
+-fixing anything that doesnt work
+-fixing colors
+-fixing location.
+
+Can you test it out? When you test it; does it show you the modal? When you click 'share' on any of those socials, does it share to that social? Does the share, work? Does the share button show up? Does the share button work?
+
+If you see any errors; can you figure out how to fix em without us? Are you able to move it to the right of the ID without us? Or to the right of TIME?
+
+We'll tackle all these on tomorrow or overmorrow with day 2 of our github collab then =), but for now: OUR WEBSITE GOT ITS MINI UPGRADE WITH A SHARE BUTTON IMPLEMENTED IN!!!! WOOT WOOOOOOOOOOT!!!!! 
+
+-Salem
