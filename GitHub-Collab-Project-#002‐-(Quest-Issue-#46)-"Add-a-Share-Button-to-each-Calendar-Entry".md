@@ -43,7 +43,7 @@ that shares our website to Facebook/twitter/& bluesky [for example].
 <<<<<<<<<<<<<
 & the way we do this, is we tell ai to create this:
 
-***goes to do this and documents initial process here>>> [___](https://www.flickr.com/gp/203755569@N08/5V7f3EQ477) <<<***
+***goes to do this and documents initial process here>>> https://www.flickr.com/gp/203755569@N08/5V7f3EQ477 <<<***
 
 B.1.1) rock n roll; we got a basic thingiemajig functioning. Lets now:
 -add in the rest of our socials (preferably using same images for logos)
