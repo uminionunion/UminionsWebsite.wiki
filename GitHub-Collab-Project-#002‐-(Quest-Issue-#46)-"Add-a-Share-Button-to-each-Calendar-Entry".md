@@ -11,7 +11,7 @@ A.0.1) I recommend using Nightcafe (optional referral here:>>> https://nightcafe
 (((((The process in image form looks like so ***attaches image***
 ![IMG_4583](https://github.com/user-attachments/assets/6286f3fb-903a-4475-b866-39b9f10fc00c)
 
-[[[[[While the image form comes from this flickr album for those who want to learn how to use nightcafe to reach our product step by step:>>> ***that shows one of the many ways on how to use nightcafe>>> 
+[[[[[While the provided 'image form' comes from this 'flickr album' (for those who want to learn how to use nightcafe to have reached our end product/image; step by step:) >>> ***that shows one of the many ways on how to use nightcafe>>> 
 
 https://www.flickr.com/gp/203755569@N08/2f0X42H4aw 
 
