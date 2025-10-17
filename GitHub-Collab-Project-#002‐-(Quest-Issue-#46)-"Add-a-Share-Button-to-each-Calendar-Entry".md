@@ -219,7 +219,17 @@ which gives us this: (red means 'removed' green means 'implemented in' during th
 
 <img width="800" height="1245" alt="delllletable" src="https://github.com/user-attachments/assets/7ae5fa7b-6418-4c81-9059-b5494f9bde1f" />
 
+in other words,
+unless my eyes are deceiving me, 
+all the ai did; 
+was copy paste our code; then added this teeeeeny tiiiiny lil section:>
 
+<img width="327" height="91" alt="dddddddddeletable" src="https://github.com/user-attachments/assets/2e2fb2b0-cb5d-4b3c-b448-baa87b72f743" />
+
+
+<while keeping everything else the same. but it LOOKED LIKE IT DID A LOT cause it GAVE US A LOT OF CODE; when really; it was just keeping the same playground back to us; while adding in a generic button with a class and onclick feature, with the words: "Share" on it)!
+
+okay cool. so now we now why our button dont look like that of mimo. the ai did NOT give us our full html css and javascript code as one packaged button to plug into our playground. 
 )
 all it did was create: "the html section." 
 
