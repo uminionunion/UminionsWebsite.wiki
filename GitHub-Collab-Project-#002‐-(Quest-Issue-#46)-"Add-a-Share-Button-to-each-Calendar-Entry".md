@@ -5,7 +5,7 @@ Together we're going to be building a:> "Share Button" today.
 A.0) To have fun with it; we're going to 'create our own share image' and use that ('image') as a customized 'share -button.' 
 Yall know what a 'share' button looks like? Cool. Lets create a new one.
 
-(Why? Cause sometimes the client wants you to create a magical amazing one of a kind background and you are not an artist. You are a coder. So lets teach you basic ai art skills a coder can use to create an image. That we will turn into a share button. And in the process- youll know enough art to move forward with as a coder when taking on clients; and learn how to create share to social media button in the process aswell.)
+(((((Why? Cause sometimes the client wants you to create:> *a magical amazing one of a kind background* <:and you are not an artist. You are a coder. So lets teach you basic ai art skills a coder can use to create an image. That we will turn into a share button. And in the process- youll know enough art to move forward with as a coder when taking on clients; and learn how to create share to social media button in the process aswell.))))))
 
 A.0.1) I recommend using Nightcafe (optional referral here:>>> https://nightcafe.art/ru/Salem_Scholah?refsrc=share <<<) where we will tell one of the art engines to create a list of: "share buttons' and see what it comes up with and maybe modify from there. 
 (((((The process in image form looks like so ***attaches image***
