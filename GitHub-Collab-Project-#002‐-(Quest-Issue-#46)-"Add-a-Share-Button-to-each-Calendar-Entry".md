@@ -43,12 +43,16 @@ that shares our website to Facebook/twitter/& bluesky [for example].
 <<<<<<<<<<<<<
 & the way we do this, is we tell ai to create this:
 
-***goes to do this and documents initial process here>>> https://www.flickr.com/gp/203755569@N08/5V7f3EQ477 <<<***
+***goes to do this and documents initial process here; while using mimo's "playgrounds" as the place to 'test out the share button' after using microsoft copilot app to make the code>>> https://www.flickr.com/gp/203755569@N08/5V7f3EQ477 <<<***
 
-B.1.1) rock n roll; we got a basic thingiemajig functioning. Lets now:
+B.1.1) rock n roll; we got a basic thingiemajig functioning:
+
+<img width="448" height="313" alt="ddeeeleeetble" src="https://github.com/user-attachments/assets/a1453420-a9a1-4056-9609-34b662c510a9" />
+
+ Lets now (using the microsoft copilot ai:) 
 -add in the rest of our socials (preferably using same images for logos)
-- add in a title
-- make the logos appear randomized and 5 per line if screen is small
+-add in a title
+-make the logos appear randomized and 5 per line if screen is small
 -add a hover feature (where if you hover over icon it tells you what it goes to) 
 -add in a "namespace isolator" (as in, each css/html/js NAME will be suffixed with the words: "ForModalSharingSocials" this way- wherever this code shows up; we know what our code does- cause its related to "ForModalSharingSocials".
 
