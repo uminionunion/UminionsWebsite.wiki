@@ -3,9 +3,15 @@ Day 1:> Welcome to the Second "Collab Project."
 Together we're going to be building a:> "Share Button" today.
 
 A.0) To have fun with it; we're going to 'create our own share image' and use that ('image') as a customized 'share -button.' 
-Yall know what a 'share' button looks like? Cool. Lets create a new one. 
+Yall know what a 'share' button looks like? Cool. Lets create a new one.
 
-A.0.1) I recommend using Nightcafe (optional referral here:>>> https://nightcafe.art/ru/Salem_Scholah?refsrc=share <<<) where we will tell one of the art engines to create a list of: "share buttons' and see what it comes up with and maybe modify from there. (I'm presently thinking more 'newspaper boy silhouette or mailperson silhouette') ***creates and comes back with***
+(Why? Cause sometimes the client wants you to create a magical amazing one of a kind background and you are not an artist. You are a coder. So lets teach you basic ai art skills a coder can use to create an image. That we will turn into a share button. And in the process- youll know enough art to move forward with as a coder when taking on clients; and learn how to create share to social media button in the process aswell.)
+
+A.0.1) I recommend using Nightcafe (optional referral here:>>> https://nightcafe.art/ru/Salem_Scholah?refsrc=share <<<) where we will tell one of the art engines to create a list of: "share buttons' and see what it comes up with and maybe modify from there. 
+(((((The process in image form looks like so ***attaches image***
+![IMG_4583](https://github.com/user-attachments/assets/6286f3fb-903a-4475-b866-39b9f10fc00c)
+
+[[[[[While the image form comes from this flickr album for those who want to learn how to use nightcafe to reach our product step by step:>>> ***that shows one of the many ways on how to use nightcafe>>> https://www.flickr.com/gp/203755569@N08/2f0X42H4aw <<< that brought us this end image: ***]]]]
 
 ***attaches image***
 <img width="800" height="800" alt="PotentialShareLogo001" src="https://github.com/user-attachments/assets/441d3a01-213e-45f4-81ca-e7f1f1e64012" />
