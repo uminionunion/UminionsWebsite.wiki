@@ -51,10 +51,10 @@ B.1.1) rock n roll; we got a basic thingiemajig functioning:
 
  Lets now (using the microsoft copilot ai:) 
 •add in the rest of our socials (preferably using same images for logos)
--add in a title
--make the logos appear randomized and 5 per line if screen is small
--add a hover feature (where if you hover over icon it tells you what it goes to) 
--add in a "namespace isolator" (as in, each css/html/js NAME will be suffixed with the words: "ForModalSharingSocials" this way- wherever this code shows up; we know what our code does- cause its related to "ForModalSharingSocials".
+•add in a title
+•make the logos appear randomized and 5 per line if screen is small
+•add a hover feature (where if you hover over icon it tells you what it goes to) 
+•add in a "namespace isolator" (as in, each css/html/js NAME will be suffixed with the words: "ForModalSharingSocials" this way- wherever this code shows up; we know what our code does- cause its related to "ForModalSharingSocials".
 
 (We did this; via telling the ai "good job. Now lets upgrade the provided code you gave me with ___" and we added the mentioned features (in B.1.1) one to two at a time; till we got this provided code and result: ***attaches fragments of code with end result here>>> ___ <<<****)
 
