@@ -239,3 +239,4 @@ not the "javascript nor css" section. ----after re-telling the ai to send me the
 
 
 
+<img width="478" height="155" alt="deleeeeeetble" src="https://github.com/user-attachments/assets/89e6b963-8e9b-47bc-9e29-68981bbda206" />
