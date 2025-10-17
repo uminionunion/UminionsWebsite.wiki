@@ -304,5 +304,21 @@ and then ***run the code(test if it works:)*** we see that-
 
 ![IMG_4670](https://github.com/user-attachments/assets/5c6ed9c3-cdcc-409b-9c08-8311b0c6b338)
 
+YES- OUR SHARE BUTTON WORKS! when we click it? "it SHOWS US the modal full of social media content."
 
-YES- OUR SHARE BUTTON WORKS! 
+WOOT WOOOOOOOOOOT!!!!!! (What does this mean? before just continuing to 'flow' with life; lets recognize that this means:>>> "This means- We encountered an error! & we didn't even know what was causing it! But because we wrote good code (chose an ai that writes good code;) that (wrote code that:) catches errors when potential errors may occur. THEN WHEN AN ERROR OF UNKNOWN ORIGIN OCCURED!? WHEN WE STARTED DEEEEEEEEBUGGING/TROUBLESHOOTING/DIAGNOSING WHERE THE PROBLEM WAS? OUR GOOD WRITTEN CODE? was able to quickly help us point to where the problem may be occuring through our 'F12 console log.' <SAYING THIS PHRASE WAS NOT A GIVEN! IT WAS NOT A GIVEN THAT WE WERE GOING TO SOLVE OUR ERROR! WE DIDNT EVEN KNOW WHAT WAS CAUSING IT! knowing how to use "F12" and "look for console" and "know which buttons on the console to click to help us find our code." KNOWING THIS STUFF TAKES EXPERIENCE FROM TIIIIIIIIIIME, TIME, that you saved- via reading and learning this github collab 02 lesson.>> "We encountered an error of unknown origin. we diagnosed it with the console log. found the potential culprit being 'null'. that the ai explained to us was: "the JavaScript code is trying to grab something from the HTML to show off the modal but cant find nothing. so add this yabbadabbadoodaaCode and it should work." and it did. <<<Walaaaaaaaa. we encountered an error. errors happen. we took it step by step. we started with diagnosing to see if that had any clues. because we wrote good code with error catching? it caught the error 'there's a null happening.' when we investigated why? we learned there was nothing happening in the html for the javascript to catch. causing the null. when we added something into the html. it fixed our code. <<< now our code? is properly integrated.)
+
+WOOT WOOOOOOOOOT!!!!!
+Great Job Everybody!
+
+Alright; so now off to the next few quests; which are:
+
+•Do each of those share buttons work? (Like; is what we're sharing actually going to each one of those locations?) Please test out the share buttons (each of em) and let us know if they working or not working or if they need more info/details added in.
+
+•Aesthetically Speaking: The modal's background is pretty solid. should it remain like that or be a wee bit transparent?
+
+•Aesthetically Speaking: The title? We like the title? Does it need more art or something? Should we nightcafe up a lil smthng smthng n put it in to make it pretty?
+
+•Aesthetically Speaking: the "Share Button" needs to become the "customized share image" we made earlier
+
+that will 'conclude Day 2'
