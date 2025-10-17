@@ -237,6 +237,4 @@ all it did was create: "the html section."
 not the "javascript nor css" section. ----after re-telling the ai to send me the css and js sections---- we added those in and labeled them as:
 
 
-
-
-<img width="478" height="155" alt="deleeeeeetble" src="https://github.com/user-attachments/assets/89e6b963-8e9b-47bc-9e29-68981bbda206" />
+![IMG_4600](https://github.com/user-attachments/assets/aa4f2c09-e9fe-4988-a3ec-8bde33cdfe18)
