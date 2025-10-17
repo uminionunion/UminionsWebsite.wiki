@@ -61,7 +61,7 @@ B.1.1) rock n roll; we got a basic thingiemajig functioning:
 
 •add in a "namespace isolator" (as in, each css/html/js NAME will be suffixed with the words: "ForModalSharingSocials" this way- wherever this code shows up; we know what our code does- cause its related to "ForModalSharingSocials".
 
-(We did this; via telling the ai "good job. Now lets upgrade the provided code you gave me with ___" and we added the mentioned features (in B.1.1) one to two at a time; till we got this provided code and result: ***attaches fragments of code with end result here>>> ___ <<<****)
+(We did this; via telling the ai "good job. Now lets upgrade the provided code you gave me with ___" and we added the mentioned features (in B.1.1) one to two at a time; till we got this provided code and result:
 
 ![IMG_4389](https://github.com/user-attachments/assets/d6439f95-51a7-42ac-9f6f-3e362ddb1eb6)
 
