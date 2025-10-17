@@ -340,6 +340,6 @@ this sounds like a "version upgrade." so lets make sure we have a "working- vers
 
 
 •••••••• that will 'conclude Day 2' we have 'something working/a working sharebutton.' 
-Now 'for our next day', it's: 'testing out that all the links work & any aesthetic final upgrades (before 'logging that as 'completed' and then potentially moving towards creating a 'share profile.'
+Now 'for our next day', it's: 'testing out that all the links work & any aesthetic final upgrades (before 'logging that as 'completed' and then potentially moving towards creating a 'share profile.')
 
 -Salem
