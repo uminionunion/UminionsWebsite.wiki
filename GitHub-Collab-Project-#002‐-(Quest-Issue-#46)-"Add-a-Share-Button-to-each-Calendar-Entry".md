@@ -215,7 +215,7 @@ when we go back to our "playing area" that we "updated." and "took a closer look
 (Via: ***attaches image*** 
 ![IMG_4597](https://github.com/user-attachments/assets/18cad5ae-0535-4680-b3c3-069c16d516a6)
 
-which gives us this:
+which gives us this: (red means 'removed' green means 'implemented in' during this 'whatHappened-InGitHub-VersionOfThisCode:')
 
 <img width="800" height="1245" alt="delllletable" src="https://github.com/user-attachments/assets/7ae5fa7b-6418-4c81-9059-b5494f9bde1f" />
 
