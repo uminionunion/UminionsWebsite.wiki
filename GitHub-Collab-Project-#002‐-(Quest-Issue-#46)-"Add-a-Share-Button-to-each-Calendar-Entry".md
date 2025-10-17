@@ -274,3 +274,8 @@ is anything, showing up, in our console; that's telling us: "there's an error" w
 ***attaches image that YES! SOMETHING IS SHOWING UP AS AN ERROR FOR OUR SHARE BUTTON AND WHAT THE ERROR SAYS!***
 
 <img width="1072" height="595" alt="deletabbble" src="https://github.com/user-attachments/assets/e36ac331-5590-44f3-82ea-ea2fa4bf98d0" />
+
+wonderful! (its not. its an error. BUT ITS A "Caught error" WHICH MEANS OUR CODE: "caught something. that something is going wrong." which means "if we can fix the thing it caught. it might fix our code to work correctly." 
+
+Alright; so when we want to 'diagnose' this error, we click here: ***attaches image***
+<img width="1079" height="592" alt="ddddltbleeee" src="https://github.com/user-attachments/assets/cf601fe8-803c-4fc5-b351-9269d2c09a80" />
