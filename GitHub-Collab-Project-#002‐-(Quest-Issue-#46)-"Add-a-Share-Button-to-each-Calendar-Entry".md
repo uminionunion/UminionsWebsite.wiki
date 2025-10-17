@@ -253,8 +253,24 @@ WOOHOOOO! Our CSS looks like it clicked in. awesome. ***tests it***...... ***tes
 
 our JavaScript(?) aint working. 
 
-at-least, i think it's the javascript. 
+((((((((((((((((((at-least, i THINK it's the javascript. 
 
-Cause: "im pressing the 'share' button; and what's SUPPOSED to happen is that this image:
+Cause: "im pressing the 'share' button; and what's SUPPOSED to happen (like, how it happened on our mimo playground when we tested the code and made sure it worked; is that; when the 'share button' gets clicked? the 'modal' shows up 'allowing us to choose which social media to send it to.' aka: this ***attached image of our modal*** is supposed to show up:
 
-C.2.1.2.1) 
+![IMG_4391](https://github.com/user-attachments/assets/da22e925-e56a-4895-97e0-1ca41836b724)
+
+But our modal aint showing up. 
+
+why?
+
+C.2.1.2.1) The good news is that "we're in the implementing stage. not necessarily the creating stage." the bad news is that; "our implemented code aint working and we don't know why."
+
+Time to start "Troubleshooting/figuring it out/Debugging."
+
+One of the first places we can check out, is the 'console.'
+
+is anything, showing up, in our console; that's telling us: "there's an error" when we click the "share button"?
+
+***attaches image that YES! SOMETHING IS SHOWING UP AS AN ERROR FOR OUR SHARE BUTTON AND WHAT THE ERROR SAYS!***
+
+<img width="1072" height="595" alt="deletabbble" src="https://github.com/user-attachments/assets/e36ac331-5590-44f3-82ea-ea2fa4bf98d0" />
