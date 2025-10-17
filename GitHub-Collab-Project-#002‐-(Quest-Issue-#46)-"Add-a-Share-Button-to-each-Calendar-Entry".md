@@ -324,7 +324,7 @@ so for us now? we 'test the guts to make sure social media buttons work correctl
 
 •Also- we want the 'share button' next to "Time" yes? not "id." So that should be done as part of "fixing guts" yes? cause once we start with aesthetics; the ai will forget guts as it concentrates on aesthetics. so we wanna get out all the guts stuff first. (if you can build this feature and implement it without us? feel free running away with it! no need to wait for us! Your AI will have a diff history from whatever you're upgrading than where we're at!)
 
-•Our client did not specify they wanted our share button to directly share to a specific "id." 
+•Our requests(future potentialClient) did not specify they wanted our share button to directly share to a specific "id." 
 (Maybe they forgot?
 Maybe (in the future- its a client who's:) hoping we do it without us charging em because they didnt say? (Since the 'request' comes from 'unionNews#14' they dont get charged by unionTech#18. [unionTech#18 is the union's coders {that helps teach ppl how to code and get real world practice using our website as the car the be practicing on}.]. Anywho:>>> Since its unionNews#14 making this request, chances are they probably meant: "whatever gets shared should reference that audio/video thats being shared to those social medias." <<< This means:> "once we make sure the 'share to social media accounts' pipelines/guts work? Then we can customize a 'songProfile' that allows us to 'share the customized ID entry' of 'whats being shared.' and then connect our share button to each one of those 'customized id entries.'
 Cool.
@@ -337,6 +337,9 @@ this sounds like a "version upgrade." so lets make sure we have a "working- vers
 
 •Aesthetically Speaking:> Should we have the blue 'uminion u' somewhere in the title of 'share to socials:'? like should it be 'share u to socials?' 'share to socials u'? 'share to u socials'? have it in the corner instead? no 'u'? have two of em in the upper corners? all 4 corners? one corner? general watermarkLike background?
 
-•
 
-that will 'conclude Day 2'
+
+•••••••• that will 'conclude Day 2' we have 'something working/a working sharebutton.' 
+Now 'for our next day', it's: 'testing out that all the links work & any aesthetic final upgrades (before 'logging that as 'completed' and then potentially moving towards creating a 'share profile.'
+
+-Salem
