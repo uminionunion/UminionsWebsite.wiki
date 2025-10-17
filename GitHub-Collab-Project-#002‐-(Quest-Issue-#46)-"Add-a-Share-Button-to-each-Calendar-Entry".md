@@ -287,6 +287,19 @@ and what this ^^^ means? is that:> "we found the code thats CAUSING THE ERRORS" 
 AAAAAND we found the reason WHY that code is causing these errors (being this ***attached image*** representing 3B, which really should be, 3A:)
 <img width="754" height="273" alt="ddddeletble02of02" src="https://github.com/user-attachments/assets/9d80f660-e4d8-42e5-a90f-c0cc55fab329" />
 
-C.2.1.2.1.1) Alright, so now we have "3A" and "3B". lets take "3B" to the ai, and tell the ai that:>>>>>> "We are getting a console log error, when we click the "share button." the share button is sharing with us this console log: ***insert '3B'*** and the console-log-error is referencing this code: ***insert '3A' to ai aswell*** how come & how to fix? <<<<<and THEN press 'send.' the ai will explain its a common issue yadda yadda yadda and tell you how to fix it.
+C.2.1.2.1.1) Alright, so now we have "3A" and "3B". lets take "3B" to the ai, and tell the ai that:>>>>>> "We are getting a console log error, when we click the "share button." the share button is sharing with us this console log: ***insert '3B'*** and the console-log-error is referencing this code: ***insert '3A' to ai aswell*** how come & how to fix? <<<<<and THEN press 'send.' if it's a good coding ai? (a good coding ai will know how to fix common problems. This? is a small lvl problem; since we're not working on any 'NASA robots on Mars;' but rather: 'how come our share button aint working'). It will explain what the problem is; and how to fix it.
+And our copilot ai? did a wonderful job explaining and offering a fix:>
 
 ![IMG_4667](https://github.com/user-attachments/assets/9e3f081a-a5df-432f-867e-202fd44a0b59)
+
+<In short, the ai explained: 
+
+-the problem is that- when the share button's javascript code, ignites. the JS code:> looks for the HTML code of the modal <: to grab that HTML code(/to use as a 'launch off point') and then 'share/show us- what the modal full of social media accounts- to the user looks like.'
+
+Cause when we implement its code (ai's fix/recommendation to add HTML under our 'schedule container') into our HTML here: ***attaches image*** 
+
+
+and then ***run the code(test if it works:)*** we see that- 
+
+
+YES- OUR SHARE BUTTON WORKS! 
