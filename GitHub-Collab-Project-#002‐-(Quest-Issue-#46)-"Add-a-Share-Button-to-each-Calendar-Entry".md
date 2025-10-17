@@ -275,7 +275,16 @@ is anything, showing up, in our console; that's telling us: "there's an error" w
 
 <img width="1072" height="595" alt="deletabbble" src="https://github.com/user-attachments/assets/e36ac331-5590-44f3-82ea-ea2fa4bf98d0" />
 
-wonderful! (its not. its an error. BUT ITS A "Caught error" WHICH MEANS OUR CODE: "caught something. that something is going wrong." which means "if we can fix the thing it caught. it might fix our code to work correctly." 
+wonderful! (its not. its an error. BUT ITS A "Caught error" WHICH MEANS OUR CODE: "caught something. that something is going wrong." which means "if we can fix the thing it caught. it might fix our code to work correctly.") 
 
 Alright; so when we want to 'diagnose' this error, we click here: ***attaches image***
 <img width="1079" height="592" alt="ddddltbleeee" src="https://github.com/user-attachments/assets/cf601fe8-803c-4fc5-b351-9269d2c09a80" />
+
+which (when we click the green circled arrow thing from the attached image's part 2) gives us this: ***attaches image***
+<img width="1076" height="593" alt="ddddeletble01of02" src="https://github.com/user-attachments/assets/cf98cd4b-7119-4969-9a72-df38cddaca43" />
+
+and what this ^^^ means? is that:> "we found the code thats CAUSING THE ERRORS" (part 3A; which should really be 3B)
+AAAAAND we found the reason WHY that code is causing these errors (being this ***attached image*** representing 3B, which really should be, 3A:)
+<img width="754" height="273" alt="ddddeletble02of02" src="https://github.com/user-attachments/assets/9d80f660-e4d8-42e5-a90f-c0cc55fab329" />
+
+C.2.1.2.1.1) Alright, so now we have "3A" and "3B". lets take "3B" to the ai, and tell the ai that:>>>>>> "We are getting a console log error, when we click the "share button." the share button is sharing with us this console log: ***insert '3B'*** and the console-log-error is referencing this code: ***insert '3A' to ai aswell*** how come? <<<<<and THEN press 'send.' the ai will explain its a common issue yadda yadda yadda and tell you how to fix it.
