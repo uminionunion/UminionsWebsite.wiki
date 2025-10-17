@@ -215,8 +215,16 @@ when we go back to our "playing area" that we "updated." and "took a closer look
 (Via: ***attaches image*** 
 ![IMG_4597](https://github.com/user-attachments/assets/18cad5ae-0535-4680-b3c3-069c16d516a6)
 
+which gives us this:
+
+<img width="800" height="1245" alt="delllletable" src="https://github.com/user-attachments/assets/7ae5fa7b-6418-4c81-9059-b5494f9bde1f" />
+
+
 )
-all it did was create: "the html section." not the "javascript nor css" section. ----after re-telling the ai to send me the css and js sections---- we added those in and labeled them as:
+all it did was create: "the html section." 
+
+
+not the "javascript nor css" section. ----after re-telling the ai to send me the css and js sections---- we added those in and labeled them as:
 
 
 
