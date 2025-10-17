@@ -319,6 +319,18 @@ Alright; so now off to the next few quests; which are:
 
 •Aesthetically Speaking: The title? We like the title? Does it need more art or something? Should we nightcafe up a lil smthng smthng n put it in to make it pretty?
 
-•Aesthetically Speaking: the "Share Button" needs to become the "customized share image" we made earlier
+•Aesthetically Speaking: the:> "Share Button" <:needs to become the:> "customized share image" <:we made earlier (in "A.0") -yes? Welp. if all the guts are good. lets start changing the share button (its good practice, not to overload the ai. idk what amount of quests to give it is overloading. but its good practice to do bit by bit to make sure it writes out alllllllllllll those liiiiiiiiiines of coooooodddeeeee for one itty bitty lil button correctly. So even tho, writing out these quests, sound easy. its good practice to use the ai like a controlled kamehameha and move one step at a time till completion. (How's that phrase go?:>>> "To those who are patient? Everything arrives- when it arrives." <<<) So: "first, create the code. then make sure the code works. then do any aesthetic upgrades. Then make sure the code still works. Then implement it in. Make sure it works. Debug and fix whenever it dont work; or else it'll become a 'tech-debt/coding-debt' you'll have to make up later. and later means you'll forget/have an ai that forgot previous steps to help you fix it now/so fix any issues now. that's your job in all this. making sure the code works. once it all works? then 'more aesthetic upgrades' and 'more fixing any issues that arise per aesthetic upgrade' till 'everyone's happy.'
+so for us now? we 'test the guts to make sure social media buttons work correctly' while 'doing aesthetic upgrades.'
+
+•Also- we want the 'share button' next to "Time" yes? not "id."
+
+•Our client did not specify they wanted our share button to directly share to a specific "id." 
+(Maybe they forgot?
+Maybe (in the future- its a client who's:) hoping we do it without us charging em because they didnt say? (Since the 'request' comes from 'unionNews#14' they dont get charged by unionTech#18. [unionTech#18 is the union's coders {that helps teach ppl how to code and get real world practice using our website as the car the be practicing on}.]. Anywho:>>> Since its unionNews#14 making this request, chances are they probably meant: "whatever gets shared should reference that audio/video thats being shared to those social medias." <<< This means:> "once we make sure the 'share to social media accounts' pipelines/guts work? Then we can customize a 'songProfile' that allows us to 'share the customized ID entry' of 'whats being shared.' and then connect our share button to each one of those 'customized id entries.'
+Cool.
+this sounds like a "version upgrade." so lets make sure we have a "working- version, out." AND THEN "upgrade it." (this way we have a 'working-version-file on github' that we can 'forkOut from/branchOut from' in attempts to get a working upgraded version.)
+
+•Do we want the image (from "A.0" that was to be our share button) appear on the left side of this modal? 
+(If we do that; that'd be a lot of focus on that char. So to get as many folk- we'd totes want a female silhoutte and few genderneutral ones too. Bunch of silhoutteCharacters. Yes. have em appear 'randomly.' oOoOoOHHH!!! MAYBE HAVE ALL OF OUR "SHARE BUTTONS" HAVE A RANDOMLY GENERATED SILHOUTTE CHARACTER BE THE "SHARE BUTTON" IMAGE TOO!!!!! Yes. love it. 
 
 that will 'conclude Day 2'
