@@ -201,3 +201,14 @@ If you see any errors; can you figure out how to fix em without us? Are you able
 We'll tackle all these on tomorrow or overmorrow with day 2 of our github collab then =), but for now: OUR WEBSITE GOT ITS MINI UPGRADE WITH A SHARE BUTTON IMPLEMENTED IN!!!! WOOT WOOOOOOOOOOT!!!!! 
 
 -Salem
+
+
+************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************
+
+Day 2:> Alright; I have updated this wiki with flickr albums (testing out flikr as a storage location to help introduce image heavy thangs. might change in the future- might not; we'll see). These flickr albums are to help show a more step-by-step process of what's going on. 
+
+Now we're going to jump towards "figuring out why our share button on the main page dont look like the button on our mimo playground."
+
+Turns out:
+
+when we go back to our "playing area" that we "updated." and "took a closer look." all it did was create: "the html section." not the "javascript nor css" section. ----after re-telling the ai to send me the css and js sections---- we added those in and labeleted them as:
