@@ -20,9 +20,9 @@ https://www.flickr.com/gp/203755569@N08/2f0X42H4aw
 ***attaches image***
 <img width="800" height="800" alt="PotentialShareLogo001" src="https://github.com/user-attachments/assets/441d3a01-213e-45f4-81ca-e7f1f1e64012" />
 
-Rock n roll; for those interested in the 'creation process' here's the link for that:>>> ___underConstruction___ <<< 
+Rock n roll; that was easy. Explaining takes longer but the process becomes second-hand once you get into the flow of it. 
 
-A.1) Now that we have an image for our share button (that we created in A.0.1)? We're going to move on with "Creating the actual button" as part of: "B".
+A.1) Now that we have an image for our share button (that we created in A.0.1)? We're going to move on with "Creating the actual button('s code)" as part of: "B".
 
 B.0) So, let's create a "Sample, working, piece." 
 (For example: "Lets create a working SHARE BUTTON [with no shine or fancy whistles]
