@@ -298,6 +298,7 @@ And our copilot ai? did a wonderful job explaining and offering a fix:>
 
 Cause when we implement its code (ai's fix/recommendation to add HTML under our 'schedule container') into our HTML here: ***attaches image*** 
 
+<img width="706" height="152" alt="dltble" src="https://github.com/user-attachments/assets/6b582aa2-c35c-4b26-80d3-05b1027fb0b3" />
 
 and then ***run the code(test if it works:)*** we see that- 
 
