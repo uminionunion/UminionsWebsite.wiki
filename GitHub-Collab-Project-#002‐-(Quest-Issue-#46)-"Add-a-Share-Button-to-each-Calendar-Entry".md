@@ -205,7 +205,7 @@ We'll tackle all these on tomorrow or overmorrow with day 2 of our github collab
 
 ************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************
 
-Day 2:> Alright; I have updated this wiki with flickr albums (testing out flikr as a storage location to help introduce image heavy thangs. might change in the future- might not; we'll see). These flickr albums are to help show a more step-by-step process of what's going on. 
+C.2.1.1) Day 2:> Alright; I have updated this wiki with flickr albums (testing out flikr as a storage location to help introduce image heavy thangs. might change in the future- might not; we'll see). These flickr albums are to help show a more step-by-step process of what's going on. 
 
 Now we're going to jump towards "figuring out why our share button on the main page dont look like the button on our mimo playground."
 
@@ -231,10 +231,30 @@ was copy paste our code; then added this teeeeeny tiiiiny lil section:>
 
 okay cool. so now we now why our button dont look like that of mimo. the ai did NOT give us our full html css and javascript code as one packaged button to plug into our playground. 
 )
+
+
 all it did was create: "the html section." 
 
 
-not the "javascript nor css" section. ----after re-telling the ai to send me the css and js sections---- we added those in and labeled them as:
+not the "javascript nor css" section. 
 
 
+C.2.1.2) ----after re-telling the ai to send me the css and js sections---- we added those in and labeled them as:
+
+"github collab project 002's 1of3" & "github collab project 002's 2of3" & "github collab project 002's 3of3"
 ![IMG_4600](https://github.com/user-attachments/assets/aa4f2c09-e9fe-4988-a3ec-8bde33cdfe18)
+(Css went with css (at the end, last present entry before the close of the </style> tag, javascript with javascript (at the end, last present entry before the close of the </script> tag.) the html part; which appears dynamically with the js, is in the js like it appears in the lil itty bitty image provided in "C.2.1.1").
+
+With all three plugged in, we checked our website and we see:
+
+<img width="89" height="191" alt="ddletble" src="https://github.com/user-attachments/assets/ec843291-6fc1-4c60-93d3-6808c30800c5" />
+
+WOOHOOOO! Our CSS looks like it clicked in. awesome. ***tests it***...... ***tests it again***..... ***tests it again**** alright. 
+
+our JavaScript(?) aint working. 
+
+at-least, i think it's the javascript. 
+
+Cause: "im pressing the 'share' button; and what's SUPPOSED to happen is that this image:
+
+C.2.1.2.1) 
