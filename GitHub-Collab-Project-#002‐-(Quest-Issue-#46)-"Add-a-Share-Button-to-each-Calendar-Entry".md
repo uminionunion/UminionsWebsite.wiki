@@ -332,13 +332,27 @@ Now 'for our next day', it's: 'testing out that all the links work & any aesthet
 ************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************
 
 D.) For Day 3; we're going to start with some of the aesthetic upgrades (in reference to the quests found at the end of: "C.2.1.2.1.1)"). Starting with:
+>>>>>>>>
+1 of 2.)
 -I've gone ahead and 'added more potential backgroundimages for the shareButton to 'A.0' (and both MOVED & RENAMED 'A.0' to the end of the page while renaming it 'Z' due to the pic heavyness of it and not wanting to confused new ppl looking at this github wiki and seeing such pics at the beginning.
 
+& 2 of 2.) 
 -i've also created added a blue 'uminion u' after nightcafeing up the title to now look a bit more like this:
 
 ![sharetosocialsJPG](https://github.com/user-attachments/assets/c8bdcc4b-0459-44cd-b8ab-fd37348f2a3f)
 
+<<<<<<<<
+& more specifically; we're going to start 'creating the connection to these images.'
 
+The way we will go about it to make coding this a little bit easier; is we're going to 'put the images' (that we want from 'A.0.2') AND the "newly updated title image, with the uminion u in it [from here in 'D']" over in our "includes folder:" (in hostinger:) ***attaches image of how to go about it***
+
+
+![deletable01ofX](https://github.com/user-attachments/assets/dffba1a1-e7bc-4814-bd6a-43de076ab9cc)
+<img width="1055" height="490" alt="deletable02ofX jpg" src="https://github.com/user-attachments/assets/a169d416-ead9-4cdf-8abf-3f241224ec63" />
+<img width="586" height="252" alt="deletable03ofX" src="https://github.com/user-attachments/assets/c38ef129-1de2-4e6e-8a15-44d7dcf1dfec" />
+<img width="515" height="296" alt="deletable04ofX jpg" src="https://github.com/user-attachments/assets/7b072322-bf6b-46ad-92e4-82df762c76a8" />
+![deletable05ofX](https://github.com/user-attachments/assets/087c5ccd-03b7-4169-b075-f8b207f4b918)
+![deletable06ofX](https://github.com/user-attachments/assets/d93d7280-2d0e-41b9-918a-7087ee2af647)
 
 
 ************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************
@@ -366,7 +380,7 @@ https://www.flickr.com/gp/203755569@N08/2f0X42H4aw
 
 Rock n roll; that was easy. Explaining takes longer but the process becomes second-hand once you get into the flow of it. 
 
-A.0.0) update:> (thanks to one of the last quests in:> "C.2.1.2.1.1)" <:i have:) added more images of what could go as 'background images' for the 'share button:'
+A.0.2) update:> (thanks to one of the last quests in:> "C.2.1.2.1.1)" <:i have:) added more images of what could go as 'background images' for the 'share button:'
 
 <img width="3850" height="2000" alt="PotentialShareLogo001 01WITHsignature" src="https://github.com/user-attachments/assets/9ff79638-e3ee-4108-9778-5833bcb70dbd" />
 <img width="3850" height="2000" alt="PotentialShareLogo002 01WITHsignature" src="https://github.com/user-attachments/assets/2cf11fb4-91d7-4713-b45a-856a85ae9f1a" />
