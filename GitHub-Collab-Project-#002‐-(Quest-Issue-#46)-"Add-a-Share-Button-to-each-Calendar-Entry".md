@@ -32,6 +32,9 @@ A.0.0) update:> (thanks to one of the last quests in:> "C.2.1.2.1.1)" <:i have:)
 <img width="3850" height="2000" alt="PotentialShareLogo006 01WITHsignature" src="https://github.com/user-attachments/assets/f0738656-7329-4c53-85e3-ba4c627f3037" />
 <img width="3850" height="2000" alt="PotentialShareLogo007 01WITHsignature" src="https://github.com/user-attachments/assets/8ab9cb13-47f7-49a5-90f9-ed30f864d779" />
 <img width="3850" height="2000" alt="PotentialShareLogo008 01WITHsignature" src="https://github.com/user-attachments/assets/a3203884-8e70-4091-ae96-f5f518867b49" />
+<img width="3850" height="2000" alt="PotentialShareLogo013 01WITHsignature" src="https://github.com/user-attachments/assets/411ea7e1-b519-4006-99a0-7e02ce7578ce" />
+<img width="3850" height="2000" alt="PotentialShareLogo014 01WITHsignature" src="https://github.com/user-attachments/assets/a31e8610-34b7-4249-957d-ec6c1a966377" />
+<img width="3850" height="2000" alt="PotentialShareLogo015 01WITHsignature" src="https://github.com/user-attachments/assets/0d3c2c8d-6555-4094-8306-65afe84ca064" />
 
 
 A.1) Now that we have an image for our share button (that we created in A.0.1)? We're going to move on with "Creating the actual button('s code)" as part of: "B".
