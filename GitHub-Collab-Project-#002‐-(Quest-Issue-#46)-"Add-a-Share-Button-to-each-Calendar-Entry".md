@@ -2,46 +2,9 @@ Day 1:> Welcome to the Second "Collab Project."
 
 Together we're going to be building a:> "Share Button" today.
 
-A.0) To have fun with it; we're going to 'create our own share image' and use that ('image') as a customized 'share -button.' 
-Yall know what a 'share' button looks like? Cool. Lets create a new one.
+A.0) "A.0" content (that lead to the image for "A.1") has been moved to the end; as part of content: "Z" (due to the 'image heavyness of it.)
 
-(((((Why? Cause sometimes the client wants you to create:> **a magical amazing one of a kind background** <:and you are not an artist. You are a coder. So lets teach you basic ai art skills a coder can use to create an image. That we will turn into a share button. And in the process- youll know enough art to move forward with as a coder when taking on clients; and learn how to create share to social media button in the process aswell.))))))
-
-A.0.1) I recommend using Nightcafe (optional referral here:>>> https://nightcafe.art/ru/Salem_Scholah?refsrc=share <<<) where we will tell one of the art engines to create a list of: "share buttons' and see what it comes up with and maybe modify from there. 
-(((((The process in image form looks like so ***attaches image***
-![IMG_4583](https://github.com/user-attachments/assets/6286f3fb-903a-4475-b866-39b9f10fc00c)
-
-[[[[[While the provided 'image form' comes from this 'flickr album' (for those who want to learn how to use nightcafe to have reached our end product/image; step by step:) >>> ***that shows one of the many ways on how to use nightcafe>>> 
-
-https://www.flickr.com/gp/203755569@N08/2f0X42H4aw 
-
-<<< that brought us this end image: ***]]]]
-
-***attaches image***
-<img width="800" height="800" alt="PotentialShareLogo001" src="https://github.com/user-attachments/assets/441d3a01-213e-45f4-81ca-e7f1f1e64012" />
-
-Rock n roll; that was easy. Explaining takes longer but the process becomes second-hand once you get into the flow of it. 
-
-A.0.0) update:> (thanks to one of the last quests in:> "C.2.1.2.1.1)" <:i have:) added more images of what could go as 'background images' for the 'share button:'
-
-<img width="3850" height="2000" alt="PotentialShareLogo001 01WITHsignature" src="https://github.com/user-attachments/assets/9ff79638-e3ee-4108-9778-5833bcb70dbd" />
-<img width="3850" height="2000" alt="PotentialShareLogo002 01WITHsignature" src="https://github.com/user-attachments/assets/2cf11fb4-91d7-4713-b45a-856a85ae9f1a" />
-<img width="3850" height="2000" alt="PotentialShareLogo003 01WITHsignature" src="https://github.com/user-attachments/assets/396df584-a0c6-4385-b284-cc1150b72e3c" />
-<img width="3041" height="2000" alt="PotentialShareLogo004 01WITHsignature" src="https://github.com/user-attachments/assets/ced46131-ef5e-4dfa-9f3c-16ef1540dba5" />
-<img width="3850" height="2000" alt="PotentialShareLogo005 01WITHsignature" src="https://github.com/user-attachments/assets/d927cb39-90b3-4124-85a2-4803d00e81d9" />
-<img width="3850" height="2000" alt="PotentialShareLogo006 01WITHsignature" src="https://github.com/user-attachments/assets/f0738656-7329-4c53-85e3-ba4c627f3037" />
-<img width="3850" height="2000" alt="PotentialShareLogo007 01WITHsignature" src="https://github.com/user-attachments/assets/8ab9cb13-47f7-49a5-90f9-ed30f864d779" />
-<img width="3850" height="2000" alt="PotentialShareLogo008 01WITHsignature" src="https://github.com/user-attachments/assets/a3203884-8e70-4091-ae96-f5f518867b49" />
-![PotentialShareLogo009 01WITHsignatureJPG](https://github.com/user-attachments/assets/0189adce-fac6-4610-b7d7-953afed01e4f)
-![PotentialShareLogo010 01WITHsignatureJPG](https://github.com/user-attachments/assets/ef895dca-3073-470d-b5c6-043cc2135cfb)
-![PotentialShareLogo011 01WITHsignatureJPG](https://github.com/user-attachments/assets/c021c69e-3f8f-4453-a6c3-49187afe5bdc)
-![PotentialShareLogo012 01WITHsignatureJPG](https://github.com/user-attachments/assets/6c1d1bc9-4e17-4407-b21f-064b6fcf5f02)
-<img width="3850" height="2000" alt="PotentialShareLogo013 01WITHsignature" src="https://github.com/user-attachments/assets/411ea7e1-b519-4006-99a0-7e02ce7578ce" />
-<img width="3850" height="2000" alt="PotentialShareLogo014 01WITHsignature" src="https://github.com/user-attachments/assets/a31e8610-34b7-4249-957d-ec6c1a966377" />
-<img width="3850" height="2000" alt="PotentialShareLogo015 01WITHsignature" src="https://github.com/user-attachments/assets/0d3c2c8d-6555-4094-8306-65afe84ca064" />
-
-
-A.1) Now that we have an image for our share button (that we created in A.0.1)? We're going to move on with "Creating the actual button('s code)" as part of: "B".
+A.1) Now that we have an imageBackground for our share button (that we created in A.0) We're going to move on with "Creating the actual button('s code)" as part of: "B".
 
 B.0) So, let's create a "Sample, working, piece." 
 (For example: "Lets create a working SHARE BUTTON [with no shine or fancy whistles]
@@ -367,3 +330,48 @@ Now 'for our next day', it's: 'testing out that all the links work & any aesthet
 ************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************
 
 D.) For Day 3; 
+
+
+
+************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************
+
+
+Z.) The content of "Z" is actually: "A.0" due to the image heavyness:
+
+A.0) To have fun with it; we're going to 'create our own share image' and use that ('image') as a customized 'share -button.' 
+Yall know what a 'share' button looks like? Cool. Lets create a new one.
+
+(((((Why? Cause sometimes the client wants you to create:> **a magical amazing one of a kind background** <:and you are not an artist. You are a coder. So lets teach you basic ai art skills a coder can use to create an image. That we will turn into a share button. And in the process- youll know enough art to move forward with as a coder when taking on clients; and learn how to create share to social media button in the process aswell.))))))
+
+A.0.1) I recommend using Nightcafe (optional referral here:>>> https://nightcafe.art/ru/Salem_Scholah?refsrc=share <<<) where we will tell one of the art engines to create a list of: "share buttons' and see what it comes up with and maybe modify from there. 
+(((((The process in image form looks like so ***attaches image***
+![IMG_4583](https://github.com/user-attachments/assets/6286f3fb-903a-4475-b866-39b9f10fc00c)
+
+[[[[[While the provided 'image form' comes from this 'flickr album' (for those who want to learn how to use nightcafe to have reached our end product/image; step by step:) >>> ***that shows one of the many ways on how to use nightcafe>>> 
+
+https://www.flickr.com/gp/203755569@N08/2f0X42H4aw 
+
+<<< that brought us this end image: ***]]]]
+
+***attaches image***
+<img width="800" height="800" alt="PotentialShareLogo001" src="https://github.com/user-attachments/assets/441d3a01-213e-45f4-81ca-e7f1f1e64012" />
+
+Rock n roll; that was easy. Explaining takes longer but the process becomes second-hand once you get into the flow of it. 
+
+A.0.0) update:> (thanks to one of the last quests in:> "C.2.1.2.1.1)" <:i have:) added more images of what could go as 'background images' for the 'share button:'
+
+<img width="3850" height="2000" alt="PotentialShareLogo001 01WITHsignature" src="https://github.com/user-attachments/assets/9ff79638-e3ee-4108-9778-5833bcb70dbd" />
+<img width="3850" height="2000" alt="PotentialShareLogo002 01WITHsignature" src="https://github.com/user-attachments/assets/2cf11fb4-91d7-4713-b45a-856a85ae9f1a" />
+<img width="3850" height="2000" alt="PotentialShareLogo003 01WITHsignature" src="https://github.com/user-attachments/assets/396df584-a0c6-4385-b284-cc1150b72e3c" />
+<img width="3041" height="2000" alt="PotentialShareLogo004 01WITHsignature" src="https://github.com/user-attachments/assets/ced46131-ef5e-4dfa-9f3c-16ef1540dba5" />
+<img width="3850" height="2000" alt="PotentialShareLogo005 01WITHsignature" src="https://github.com/user-attachments/assets/d927cb39-90b3-4124-85a2-4803d00e81d9" />
+<img width="3850" height="2000" alt="PotentialShareLogo006 01WITHsignature" src="https://github.com/user-attachments/assets/f0738656-7329-4c53-85e3-ba4c627f3037" />
+<img width="3850" height="2000" alt="PotentialShareLogo007 01WITHsignature" src="https://github.com/user-attachments/assets/8ab9cb13-47f7-49a5-90f9-ed30f864d779" />
+<img width="3850" height="2000" alt="PotentialShareLogo008 01WITHsignature" src="https://github.com/user-attachments/assets/a3203884-8e70-4091-ae96-f5f518867b49" />
+![PotentialShareLogo009 01WITHsignatureJPG](https://github.com/user-attachments/assets/0189adce-fac6-4610-b7d7-953afed01e4f)
+![PotentialShareLogo010 01WITHsignatureJPG](https://github.com/user-attachments/assets/ef895dca-3073-470d-b5c6-043cc2135cfb)
+![PotentialShareLogo011 01WITHsignatureJPG](https://github.com/user-attachments/assets/c021c69e-3f8f-4453-a6c3-49187afe5bdc)
+![PotentialShareLogo012 01WITHsignatureJPG](https://github.com/user-attachments/assets/6c1d1bc9-4e17-4407-b21f-064b6fcf5f02)
+<img width="3850" height="2000" alt="PotentialShareLogo013 01WITHsignature" src="https://github.com/user-attachments/assets/411ea7e1-b519-4006-99a0-7e02ce7578ce" />
+<img width="3850" height="2000" alt="PotentialShareLogo014 01WITHsignature" src="https://github.com/user-attachments/assets/a31e8610-34b7-4249-957d-ec6c1a966377" />
+<img width="3850" height="2000" alt="PotentialShareLogo015 01WITHsignature" src="https://github.com/user-attachments/assets/0d3c2c8d-6555-4094-8306-65afe84ca064" />
