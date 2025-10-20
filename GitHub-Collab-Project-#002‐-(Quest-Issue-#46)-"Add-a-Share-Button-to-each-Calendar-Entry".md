@@ -351,7 +351,23 @@ D.1) The way we will go about it to make coding this a little bit easier; is we'
 _(noooooormallyyyyyy, the way to go about it is to add it on github's includes and then connect it from there. But thats going to be a lil more experienced/advanced than what we need right now. Right now we just need "to put the images in the includes folder" (on hostinger) and then connecting to those images (from github) soooooo that's what we'll do to make this much easier to digest =D!._
 
 
-D.1.1) now that our images are uploaded into the includes folder?
+D.1.1) now that our images are uploaded into the includes folder? we're going to 'sync' into them. we'll do it bit by bit to not overload the ai; via telling the ai to concentrate on two things: 
+
+>>>>>>>
+
+1.) "move the share button" to "next to TIME" .......actuallyyyy....... lets move it HERE ***attaches image*** 
+
+![ddddletble](https://github.com/user-attachments/assets/ff2dc7e7-8075-413f-80a6-abdc8fb1b1bd)
+
+instead of 'next to TIME' with that lil amount of room it has; lets move it next to the 'play' button! that way our 'share button' aint so squeezed.'
+
+
+&
+
+2.) we're going to replace the title that appears inside the modal (from 'Share To Socials') to "Share U To Socials:" with connecting it to our includes image. 
+This way, once our title image for the modal connection works; we can follow up with the upgrade to the share button's image backgrounds. ***goes to do that***
+
+<<<<<<
 
 ************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************
 
