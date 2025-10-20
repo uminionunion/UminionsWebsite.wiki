@@ -300,6 +300,7 @@ Alright; so now off to the next few quests; which are:
 •Aesthetically Speaking: The modal's background is pretty solid. should it remain like that or be a wee bit transparent?
 
 •Aesthetically Speaking: The title? We like the title? Does it need more art or something? Should we nightcafe up a lil smthng smthng n put it in to make it pretty?
+***Update:> I added the blue-uminion- "U" to the title and fed the font to nightcafe to make it a lil more pretty; on day 3.
 
 •Aesthetically Speaking: the:> "Share Button" <:needs to become the:> "customized share image" <:we made earlier (in "A.0") -yes? Welp. if all the guts are good. lets start changing the share button (its good practice, not to overload the ai. idk what amount of quests to give it is overloading. but its good practice to do bit by bit to make sure it writes out alllllllllllll those liiiiiiiiiines of coooooodddeeeee for one itty bitty lil button correctly. So even tho, writing out these quests, sound easy. its good practice to use the ai like a controlled kamehameha and move one step at a time till completion. (How's that phrase go?:>>> "To those who are patient? Everything arrives- when it arrives." <<<) So: "first, create the code. then make sure the code works. then do any aesthetic upgrades. Then make sure the code still works. Then implement it in. Make sure it works. Debug and fix whenever it dont work; or else it'll become a 'tech-debt/coding-debt' you'll have to make up later. and later means you'll forget/have an ai that forgot previous steps to help you fix it now/so fix any issues now. that's your job in all this. making sure the code works. once it all works? then 'more aesthetic upgrades' and 'more fixing any issues that arise per aesthetic upgrade' till 'everyone's happy.'
 so for us now? we 'test the guts to make sure social media buttons work correctly' while 'doing aesthetic upgrades.'
@@ -329,7 +330,12 @@ Now 'for our next day', it's: 'testing out that all the links work & any aesthet
 
 ************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************
 
-D.) For Day 3; 
+D.) For Day 3; we're going to start with some of the aesthetic upgrades (in reference to the quests found at the end of: "C.2.1.2.1.1)"). Starting with:
+-I've gone ahead and 'added more potential backgroundimages for the shareButton to 'A.0' (and both MOVED & RENAMED 'A.0' to the end of the page while renaming it 'Z' due to the pic heavyness of it and not wanting to confused new ppl looking at this github wiki and seeing such pics at the beginning.
+-i've also created added a blue 'uminion u' after nightcafeing up the title to now look a bit more like this:
+
+<img width="2300" height="400" alt="ShareToSocialsBanner001 01" src="https://github.com/user-attachments/assets/e1cca4de-be53-45b0-b36c-f04b906a5b5d" />
+
 
 
 
