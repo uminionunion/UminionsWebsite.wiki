@@ -347,12 +347,6 @@ D.) For Day 3; we're going to start with some of the aesthetic upgrades (in refe
 The way we will go about it to make coding this a little bit easier; is we're going to 'put the images' (that we want from 'A.0.2') AND the "newly updated title image, with the uminion u in it [from here in 'D']" over in our "includes folder:" (in hostinger:) ***attaches image of how to go about it***
 
 
-![deletable01ofX](https://github.com/user-attachments/assets/dffba1a1-e7bc-4814-bd6a-43de076ab9cc)
-<img width="1055" height="490" alt="deletable02ofX jpg" src="https://github.com/user-attachments/assets/a169d416-ead9-4cdf-8abf-3f241224ec63" />
-<img width="586" height="252" alt="deletable03ofX" src="https://github.com/user-attachments/assets/c38ef129-1de2-4e6e-8a15-44d7dcf1dfec" />
-<img width="515" height="296" alt="deletable04ofX jpg" src="https://github.com/user-attachments/assets/7b072322-bf6b-46ad-92e4-82df762c76a8" />
-![deletable05ofX](https://github.com/user-attachments/assets/087c5ccd-03b7-4169-b075-f8b207f4b918)
-![deletable06ofX](https://github.com/user-attachments/assets/d93d7280-2d0e-41b9-918a-7087ee2af647)
 
 
 ************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************
