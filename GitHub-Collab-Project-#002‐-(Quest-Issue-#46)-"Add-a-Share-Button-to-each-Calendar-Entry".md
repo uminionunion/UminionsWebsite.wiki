@@ -334,6 +334,7 @@ this sounds like a "version upgrade." so lets make sure we have a "working- vers
 
 •Aesthetically Speaking:> Do we want the image (from "A.0" that was to be our share button) appear on the left side of this modal? 
 (If we do that; that'd be a lot of focus on that char. So to get as many folk- we'd totes want a female silhoutte and few genderneutral ones too. Bunch of silhoutteCharacters. Yes. have em appear 'randomly.' oOoOoOHHH!!! MAYBE HAVE ALL OF OUR "SHARE BUTTONS" HAVE A RANDOMLY GENERATED SILHOUTTE CHARACTER BE THE "SHARE BUTTON" IMAGE TOO!!!!! Yes. love it. 
+***Update:> I've started with this; via creating a bunch more 'silhouette characters' and added them under 'A.0'. the thinking here is: "each time a 'share button' gets generated; it uses one of these images as its backgroundImage! yes.
 
 •Aesthetically Speaking:> Should we have the blue 'uminion u' somewhere in the title of 'share to socials:'? like should it be 'share u to socials?' 'share to socials u'? 'share to u socials'? have it in the corner instead? no 'u'? have two of em in the upper corners? all 4 corners? one corner? general watermarkLike background?
 
@@ -343,3 +344,7 @@ this sounds like a "version upgrade." so lets make sure we have a "working- vers
 Now 'for our next day', it's: 'testing out that all the links work & any aesthetic final upgrades (before 'logging that as 'completed' and then potentially moving towards creating a 'share profile.')
 
 -Salem
+
+************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************
+
+D.) For Day 3; 
