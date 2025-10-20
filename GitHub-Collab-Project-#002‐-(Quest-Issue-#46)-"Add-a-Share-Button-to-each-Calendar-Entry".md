@@ -32,6 +32,10 @@ A.0.0) update:> (thanks to one of the last quests in:> "C.2.1.2.1.1)" <:i have:)
 <img width="3850" height="2000" alt="PotentialShareLogo006 01WITHsignature" src="https://github.com/user-attachments/assets/f0738656-7329-4c53-85e3-ba4c627f3037" />
 <img width="3850" height="2000" alt="PotentialShareLogo007 01WITHsignature" src="https://github.com/user-attachments/assets/8ab9cb13-47f7-49a5-90f9-ed30f864d779" />
 <img width="3850" height="2000" alt="PotentialShareLogo008 01WITHsignature" src="https://github.com/user-attachments/assets/a3203884-8e70-4091-ae96-f5f518867b49" />
+![PotentialShareLogo009 01WITHsignatureJPG](https://github.com/user-attachments/assets/0189adce-fac6-4610-b7d7-953afed01e4f)
+![PotentialShareLogo010 01WITHsignatureJPG](https://github.com/user-attachments/assets/ef895dca-3073-470d-b5c6-043cc2135cfb)
+![PotentialShareLogo011 01WITHsignatureJPG](https://github.com/user-attachments/assets/c021c69e-3f8f-4453-a6c3-49187afe5bdc)
+![PotentialShareLogo012 01WITHsignatureJPG](https://github.com/user-attachments/assets/6c1d1bc9-4e17-4407-b21f-064b6fcf5f02)
 <img width="3850" height="2000" alt="PotentialShareLogo013 01WITHsignature" src="https://github.com/user-attachments/assets/411ea7e1-b519-4006-99a0-7e02ce7578ce" />
 <img width="3850" height="2000" alt="PotentialShareLogo014 01WITHsignature" src="https://github.com/user-attachments/assets/a31e8610-34b7-4249-957d-ec6c1a966377" />
 <img width="3850" height="2000" alt="PotentialShareLogo015 01WITHsignature" src="https://github.com/user-attachments/assets/0d3c2c8d-6555-4094-8306-65afe84ca064" />
