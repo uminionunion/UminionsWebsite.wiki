@@ -2,9 +2,9 @@ Day 1:> Welcome to the Second "Collab Project."
 
 Together we're going to be building a:> "Share Button" today.
 
-A.0) "A.0" content (that lead to the image for "A.1") has been moved to the end; as part of content: "Z" (due to the 'image heavyness of it.)
+_A.0) "A.0" content (that lead to the image for "A.1") has been moved to the end; as part of content: "Z" (due to the 'image heavyness of it.)_
 
-A.1) Now that we have an imageBackground for our share button (that we created in A.0) We're going to move on with "Creating the actual button('s code)" as part of: "B".
+_A.1) Now that we have an imageBackground for our share button (that we created in A.0) We're going to move on with "Creating the actual button('s code)" as part of: "B"._
 
 B.0) So, let's create a "Sample, working, piece." 
 (For example: "Lets create a working SHARE BUTTON [with no shine or fancy whistles]
