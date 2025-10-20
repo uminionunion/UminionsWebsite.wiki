@@ -346,6 +346,7 @@ D.) For Day 3; we're going to start with some of the aesthetic upgrades (in refe
 
 The way we will go about it to make coding this a little bit easier; is we're going to 'put the images' (that we want from 'A.0.2') AND the "newly updated title image, with the uminion u in it [from here in 'D']" over in our "includes folder:" (in hostinger:) ***attaches image of how to go about it***
 
+![IMG_4831](https://github.com/user-attachments/assets/17c21425-9e7e-4266-90a3-9c30cd7b9286)
 
 
 
