@@ -320,7 +320,8 @@ this sounds like a "version upgrade." so lets make sure we have a "working- vers
 (If we do that; that'd be a lot of focus on that char. So to get as many folk- we'd totes want a female silhoutte and few genderneutral ones too. Bunch of silhoutteCharacters. Yes. have em appear 'randomly.' oOoOoOHHH!!! MAYBE HAVE ALL OF OUR "SHARE BUTTONS" HAVE A RANDOMLY GENERATED SILHOUTTE CHARACTER BE THE "SHARE BUTTON" IMAGE TOO!!!!! Yes. love it. 
 ***Update:> I've started with this; via creating a bunch more 'silhouette characters' and added them under 'A.0'. the thinking here is: "each time a 'share button' gets generated; it uses one of these images as its backgroundImage! yes. i havent created the character on the 'left side of this modal'
 
-•Aesthetically Speaking:> Should we have the blue 'uminion u' somewhere in the title of 'share to socials:'? like should it be 'share u to socials?' 'share to socials u'? 'share to u socials'? have it in the corner instead? no 'u'? have two of em in the upper corners? all 4 corners? one corner? general watermarkLike background?
+•Aesthetically Speaking:> Should we have the blue 'uminion u' somewhere in the title of 'share to socials:'? like should it be 'share u to socials?' 'share to socials u'? 'share to u socials'? have it in the corner instead? no 'u'? have two of em in the upper corners? all 4 corners? one corner? general watermarkLike background? 
+***Update:> On Day 3 i went forward with this; but had the "U" as part of: "Share U to Socials:" and seeing how that goes.
 
 
 
@@ -344,11 +345,13 @@ D.) For Day 3; we're going to start with some of the aesthetic upgrades (in refe
 <<<<<<<<
 & more specifically; we're going to start 'creating the connection to these images.'
 
-The way we will go about it to make coding this a little bit easier; is we're going to 'put the images' (that we want from 'A.0.2') AND the "newly updated title image, with the uminion u in it [from here in 'D']" over in our "includes folder:" (in hostinger:) ***attaches image of how to go about it***
+D.1) The way we will go about it to make coding this a little bit easier; is we're going to 'put the images' (that we want from 'A.0.2') AND the "newly updated title image, with the uminion u in it [from here in 'D']" over in our "includes folder:" (in hostinger:) ***attaches image of how to go about it***
 
 ![IMG_4831](https://github.com/user-attachments/assets/17c21425-9e7e-4266-90a3-9c30cd7b9286)
+_(noooooormallyyyyyy, the way to go about it is to add it on github's includes and then connect it from there. But thats going to be a lil more experienced/advanced than what we need right now. Right now we just need "to put the images in the includes folder" (on hostinger) and then connecting to those images (from github) soooooo that's what we'll do to make this much easier to digest =D!._
 
 
+D.1.1) now that our images are uploaded into the includes folder?
 
 ************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************
 
