@@ -22,6 +22,18 @@ https://www.flickr.com/gp/203755569@N08/2f0X42H4aw
 
 Rock n roll; that was easy. Explaining takes longer but the process becomes second-hand once you get into the flow of it. 
 
+A.0.0) update:> (thanks to one of the last quests in:> "C.2.1.2.1.1)" <:i have:) added more images of what could go as 'background images' for the 'share button:'
+
+<img width="3850" height="2000" alt="PotentialShareLogo001 01WITHsignature" src="https://github.com/user-attachments/assets/9ff79638-e3ee-4108-9778-5833bcb70dbd" />
+<img width="3850" height="2000" alt="PotentialShareLogo002 01WITHsignature" src="https://github.com/user-attachments/assets/2cf11fb4-91d7-4713-b45a-856a85ae9f1a" />
+<img width="3850" height="2000" alt="PotentialShareLogo003 01WITHsignature" src="https://github.com/user-attachments/assets/396df584-a0c6-4385-b284-cc1150b72e3c" />
+<img width="3041" height="2000" alt="PotentialShareLogo004 01WITHsignature" src="https://github.com/user-attachments/assets/ced46131-ef5e-4dfa-9f3c-16ef1540dba5" />
+<img width="3850" height="2000" alt="PotentialShareLogo005 01WITHsignature" src="https://github.com/user-attachments/assets/d927cb39-90b3-4124-85a2-4803d00e81d9" />
+<img width="3850" height="2000" alt="PotentialShareLogo006 01WITHsignature" src="https://github.com/user-attachments/assets/f0738656-7329-4c53-85e3-ba4c627f3037" />
+<img width="3850" height="2000" alt="PotentialShareLogo007 01WITHsignature" src="https://github.com/user-attachments/assets/8ab9cb13-47f7-49a5-90f9-ed30f864d779" />
+<img width="3850" height="2000" alt="PotentialShareLogo008 01WITHsignature" src="https://github.com/user-attachments/assets/a3203884-8e70-4091-ae96-f5f518867b49" />
+
+
 A.1) Now that we have an image for our share button (that we created in A.0.1)? We're going to move on with "Creating the actual button('s code)" as part of: "B".
 
 B.0) So, let's create a "Sample, working, piece." 
