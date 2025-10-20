@@ -297,13 +297,14 @@ Alright; so now off to the next few quests; which are:
 
 •Do each of those share buttons work? (Like; is what we're sharing actually going to each one of those locations?) Please test out the share buttons (each of em) and let us know if they working or not working or if they need more info/details added in.
 
-•Aesthetically Speaking: The modal's background is pretty solid. should it remain like that or be a wee bit transparent?
+•Aesthetically Speaking: The modal's background is pretty solid. should it remain like that or be a wee bit transparent? Should it be more towards the center of the page when it appears?
 
 •Aesthetically Speaking: The title? We like the title? Does it need more art or something? Should we nightcafe up a lil smthng smthng n put it in to make it pretty?
 ***Update:> I added the blue-uminion- "U" to the title and fed the font to nightcafe to make it a lil more pretty; on day 3.
 
 •Aesthetically Speaking: the:> "Share Button" <:needs to become the:> "customized share image" <:we made earlier (in "A.0") -yes? Welp. if all the guts are good. lets start changing the share button (its good practice, not to overload the ai. idk what amount of quests to give it is overloading. but its good practice to do bit by bit to make sure it writes out alllllllllllll those liiiiiiiiiines of coooooodddeeeee for one itty bitty lil button correctly. So even tho, writing out these quests, sound easy. its good practice to use the ai like a controlled kamehameha and move one step at a time till completion. (How's that phrase go?:>>> "To those who are patient? Everything arrives- when it arrives." <<<) So: "first, create the code. then make sure the code works. then do any aesthetic upgrades. Then make sure the code still works. Then implement it in. Make sure it works. Debug and fix whenever it dont work; or else it'll become a 'tech-debt/coding-debt' you'll have to make up later. and later means you'll forget/have an ai that forgot previous steps to help you fix it now/so fix any issues now. that's your job in all this. making sure the code works. once it all works? then 'more aesthetic upgrades' and 'more fixing any issues that arise per aesthetic upgrade' till 'everyone's happy.'
 so for us now? we 'test the guts to make sure social media buttons work correctly' while 'doing aesthetic upgrades.'
+***Update:> Started working on this on 'Day 3'
 
 •Also- we want the 'share button' next to "Time" yes? not "id." So that should be done as part of "fixing guts" yes? cause once we start with aesthetics; the ai will forget guts as it concentrates on aesthetics. so we wanna get out all the guts stuff first. (if you can build this feature and implement it without us? feel free running away with it! no need to wait for us! Your AI will have a diff history from whatever you're upgrading than where we're at!)
 
@@ -317,7 +318,7 @@ this sounds like a "version upgrade." so lets make sure we have a "working- vers
 
 •Aesthetically Speaking:> Do we want the image (from "A.0" that was to be our share button) appear on the left side of this modal? 
 (If we do that; that'd be a lot of focus on that char. So to get as many folk- we'd totes want a female silhoutte and few genderneutral ones too. Bunch of silhoutteCharacters. Yes. have em appear 'randomly.' oOoOoOHHH!!! MAYBE HAVE ALL OF OUR "SHARE BUTTONS" HAVE A RANDOMLY GENERATED SILHOUTTE CHARACTER BE THE "SHARE BUTTON" IMAGE TOO!!!!! Yes. love it. 
-***Update:> I've started with this; via creating a bunch more 'silhouette characters' and added them under 'A.0'. the thinking here is: "each time a 'share button' gets generated; it uses one of these images as its backgroundImage! yes.
+***Update:> I've started with this; via creating a bunch more 'silhouette characters' and added them under 'A.0'. the thinking here is: "each time a 'share button' gets generated; it uses one of these images as its backgroundImage! yes. i havent created the character on the 'left side of this modal'
 
 •Aesthetically Speaking:> Should we have the blue 'uminion u' somewhere in the title of 'share to socials:'? like should it be 'share u to socials?' 'share to socials u'? 'share to u socials'? have it in the corner instead? no 'u'? have two of em in the upper corners? all 4 corners? one corner? general watermarkLike background?
 
@@ -332,9 +333,10 @@ Now 'for our next day', it's: 'testing out that all the links work & any aesthet
 
 D.) For Day 3; we're going to start with some of the aesthetic upgrades (in reference to the quests found at the end of: "C.2.1.2.1.1)"). Starting with:
 -I've gone ahead and 'added more potential backgroundimages for the shareButton to 'A.0' (and both MOVED & RENAMED 'A.0' to the end of the page while renaming it 'Z' due to the pic heavyness of it and not wanting to confused new ppl looking at this github wiki and seeing such pics at the beginning.
+
 -i've also created added a blue 'uminion u' after nightcafeing up the title to now look a bit more like this:
 
-<img width="2300" height="400" alt="ShareToSocialsBanner001 01" src="https://github.com/user-attachments/assets/e1cca4de-be53-45b0-b36c-f04b906a5b5d" />
+![sharetosocialsJPG](https://github.com/user-attachments/assets/c8bdcc4b-0459-44cd-b8ab-fd37348f2a3f)
 
 
 
