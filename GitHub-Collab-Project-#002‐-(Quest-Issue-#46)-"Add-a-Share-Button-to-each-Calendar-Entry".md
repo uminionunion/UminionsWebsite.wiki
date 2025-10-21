@@ -404,7 +404,8 @@ A.0.2) update:> (thanks to one of the last quests in:> "C.2.1.2.1.1)" <:i have:)
 <img width="3850" height="2000" alt="PotentialShareLogo006 01WITHsignature" src="https://github.com/user-attachments/assets/f0738656-7329-4c53-85e3-ba4c627f3037" />
 <img width="3850" height="2000" alt="PotentialShareLogo007 01WITHsignature" src="https://github.com/user-attachments/assets/8ab9cb13-47f7-49a5-90f9-ed30f864d779" />
 <img width="3850" height="2000" alt="PotentialShareLogo008 01WITHsignature" src="https://github.com/user-attachments/assets/a3203884-8e70-4091-ae96-f5f518867b49" />
- ![PotentialShareLogo009 01WITHsignatureJPG](https://github.com/user-attachments/assets/0189adce-fac6-4610-b7d7-953afed01e4f) 
+
+ ![PotentialShareLogo009 01WITHsignatureJPG](https://github.com/user-attachments/assets/e02dc940-f53c-475d-8a6c-c029114a625e)
 
  ![PotentialShareLogo010 01WITHsignatureJPG](https://github.com/user-attachments/assets/ef895dca-3073-470d-b5c6-043cc2135cfb)
 
