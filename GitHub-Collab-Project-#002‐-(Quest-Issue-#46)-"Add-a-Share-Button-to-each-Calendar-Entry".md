@@ -297,31 +297,34 @@ Alright; so now off to the next few quests; which are:
 
 •Do each of those share buttons work? (Like; is what we're sharing actually going to each one of those locations?) Please test out the share buttons (each of em) and let us know if they working or not working or if they need more info/details added in.
 
-•Aesthetically Speaking: The modal's background is pretty solid. should it remain like that or be a wee bit transparent? Should it be more towards the center of the page when it appears?
+•Aesthetically Speaking: The modal's background is pretty solid. should it remain like that or be a wee bit transparent? Should it be more towards the center of the page when it appears? ***Update:> This is going to be used as a 'lead-in' for Day 4 of our github Collab. (lead-in, as in, give the AI something to do; to prep it for day 4 goal, of creating a songProfileCard thang).
 
 •Aesthetically Speaking: The title? We like the title? Does it need more art or something? Should we nightcafe up a lil smthng smthng n put it in to make it pretty?
-***Update:> I added the blue-uminion- "U" to the title and fed the font to nightcafe to make it a lil more pretty; on day 3.
+***Update:> I added the blue-uminion- "U" to the title and fed the font to nightcafe to make it a lil more pretty; on day 3. Presently counting this as completed.
 
 •Aesthetically Speaking: the:> "Share Button" <:needs to become the:> "customized share image" <:we made earlier (in "A.0") -yes? Welp. if all the guts are good. lets start changing the share button (its good practice, not to overload the ai. idk what amount of quests to give it is overloading. but its good practice to do bit by bit to make sure it writes out alllllllllllll those liiiiiiiiiines of coooooodddeeeee for one itty bitty lil button correctly. So even tho, writing out these quests, sound easy. its good practice to use the ai like a controlled kamehameha and move one step at a time till completion. (How's that phrase go?:>>> "To those who are patient? Everything arrives- when it arrives." <<<) So: "first, create the code. then make sure the code works. then do any aesthetic upgrades. Then make sure the code still works. Then implement it in. Make sure it works. Debug and fix whenever it dont work; or else it'll become a 'tech-debt/coding-debt' you'll have to make up later. and later means you'll forget/have an ai that forgot previous steps to help you fix it now/so fix any issues now. that's your job in all this. making sure the code works. once it all works? then 'more aesthetic upgrades' and 'more fixing any issues that arise per aesthetic upgrade' till 'everyone's happy.'
 so for us now? we 'test the guts to make sure social media buttons work correctly' while 'doing aesthetic upgrades.'
-***Update:> Started working on this on 'Day 3'
+***Update:> Started working on this on 'Day 3' and COMPLETED IT ON DAY 3! WOOT WOOOOT!
 
-•Also- we want the 'share button' next to "Time" yes? not "id." So that should be done as part of "fixing guts" yes? cause once we start with aesthetics; the ai will forget guts as it concentrates on aesthetics. so we wanna get out all the guts stuff first. (if you can build this feature and implement it without us? feel free running away with it! no need to wait for us! Your AI will have a diff history from whatever you're upgrading than where we're at!)
+•Also- we want the 'share button' next to "Time" yes? not "id." So that should be done as part of "fixing guts" yes? cause once we start with aesthetics; the ai will forget guts as it concentrates on aesthetics. so we wanna get out all the guts stuff first. (if you can build this feature and implement it without us? feel free running away with it! no need to wait for us! Your AI will have a diff history from whatever you're upgrading than where we're at!) ***Update:> In "Day 3" we abandoned putting it next to 'TIME' (it would have been too 'constrained') and we put it- instead- next to: "the PLAY button." (and in doing so; moved the play button to the left; and the share button on the same line- to the right). SO THIS IS COMPLETED!
 
 •Our requests(future potentialClient) did not specify they wanted our share button to directly share to a specific "id." 
 (Maybe they forgot?
 Maybe (in the future- its a client who's:) hoping we do it without us charging em because they didnt say? (Since the 'request' comes from 'unionNews#14' they dont get charged by unionTech#18. [unionTech#18 is the union's coders {that helps teach ppl how to code and get real world practice using our website as the car the be practicing on}.]. Anywho:>>> Since its unionNews#14 making this request, chances are they probably meant: "whatever gets shared should reference that audio/video thats being shared to those social medias." <<< This means:> "once we make sure the 'share to social media accounts' pipelines/guts work? Then we can customize a 'songProfile' that allows us to 'share the customized ID entry' of 'whats being shared.' and then connect our share button to each one of those 'customized id entries.'
 Cool.
 this sounds like a "version upgrade." so lets make sure we have a "working- version, out." AND THEN "upgrade it." (this way we have a 'working-version-file on github' that we can 'forkOut from/branchOut from' in attempts to get a working upgraded version.)
+***Update:> This will be our 'day 4' goal then. 'Creating a shareProfile/SongCardProfile/EpisodeProfile.'
 
 (•if we were to create a 'songProfile' (a 'shareProfile' something that gets 'shared'/is what arises when someone clicks the 'share link;' what should show up? whats the 'shareProfile' that shows up? or:> 'just keep the share as 'uminion.com' congrats. you made it to our site. something that was shared to you brought you back here. good luck.' <:should it remain like so? What would a nice looking shareProfile look like; when someone lands on our site using the share link? Should the 'thing they are sharing, this modal, be turned- into a shareProfile thingy so when it gets shared; they land back on this modal being 'open' to allow EM to share to others if they like it/close the modal to pick up with rest of site?)
+***Update:> This will be our 'day 4' goal then. 'Creating a shareProfile/SongCardProfile/EpisodeProfile.'
 
 •Aesthetically Speaking:> Do we want the image (from "A.0" that was to be our share button) appear on the left side of this modal? 
 (If we do that; that'd be a lot of focus on that char. So to get as many folk- we'd totes want a female silhoutte and few genderneutral ones too. Bunch of silhoutteCharacters. Yes. have em appear 'randomly.' oOoOoOHHH!!! MAYBE HAVE ALL OF OUR "SHARE BUTTONS" HAVE A RANDOMLY GENERATED SILHOUTTE CHARACTER BE THE "SHARE BUTTON" IMAGE TOO!!!!! Yes. love it. 
 ***Update:> I've started with this; via creating a bunch more 'silhouette characters' and added them under 'A.0'. the thinking here is: "each time a 'share button' gets generated; it uses one of these images as its backgroundImage! yes. i havent created the character on the 'left side of this modal'
+***Update:> the images appearing as share buttons was fully implemented in day 3; with the images changing to other characters every few seconds to help keep everything on the page consistently changing/dynamic like so.
 
 •Aesthetically Speaking:> Should we have the blue 'uminion u' somewhere in the title of 'share to socials:'? like should it be 'share u to socials?' 'share to socials u'? 'share to u socials'? have it in the corner instead? no 'u'? have two of em in the upper corners? all 4 corners? one corner? general watermarkLike background? 
-***Update:> On Day 3 i went forward with this; but had the "U" as part of: "Share U to Socials:" and seeing how that goes.
+***Update:> On Day 3 i went forward with this; but had the "U" as part of: "Share U to Socials:" and seeing how that goes. kinda feeling more towards Share to U Socials after putting it up but meh. ride the wave for now and change later or so; but this is presently considered COMPLETED!
 
 
 
@@ -383,9 +386,6 @@ Update front-page.php with part 15.2 of x adding shareButton
 
 <<< (see if you can figure out what happened from 09 to 15.2 to get it right).
 
-
-E.) Cool.
-
  <<<<<<<<<< Main info:>>>>>>>>>>))))))))
 
 BUT WE NOW HAVE SUCCESSFULLY UPGRADED OUR 'Modal's Title':>>> 
@@ -401,6 +401,10 @@ AAAAAAND!!!!!!!!!!! WE NOW HAVE A "CUSTOMIZED SHARE BUTTON"!!!! WOOOOOOT WOOOOOO
 
 (AND ALSO NOW OUR CODE WORKS! (from the accidental crash/hiccup earlier that may have caused AWS worldWideoutage-today) WOOT WOOOOOOOT!!!) 
 
+D.2) That will be a nice conclusion to "Day 3". We'll start working towards "upgrading our modal" into a "songProfileCard/MusicCard" that when ppl click 'share' it 'shows the content of whats being shared (and more deets)' to the person (through the modal). that way; when folks 'receive the share' they can 'directly see the modal that got shared.'
+
+Anyone have any thoughts on what our share card should look like?
+Since mentioning this 'last day' i've drawn up a lil potential song card we can go to use as a skeleton till other options/ideas lead the way:
 
 
 ************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************
