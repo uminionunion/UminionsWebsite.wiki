@@ -369,7 +369,7 @@ This way, once our title image for the modal connection works; we can follow up 
 
 <<<<<<
 
-Rock n roll; the ai made a few mistakes; and we even accidentally crashed our site; that we then fixed through the comments here:>>>  https://github.com/uminionunion/UminionsWebsite/commit/5b8908b0cbecdbd191dbd1c21ccaddb00345ede2 <<< (the crash came from a 'syntax issue' (which turned out to represent: "we added one too many brackets/parantheses/semicolons; something like that." that got fixed in the provided link's comment section [friendly reminder: 'red means removed' 'green means added in;' when it comes to the github content in the provided link])).
+((((((((Background info:>>>>>>>> Rock n roll; the ai made a few mistakes; and we even accidentally crashed our site; that we then fixed through the comments here:>>>  https://github.com/uminionunion/UminionsWebsite/commit/5b8908b0cbecdbd191dbd1c21ccaddb00345ede2 <<< (the crash came from a 'syntax issue' (which turned out to represent: "we added one too many brackets/parantheses/semicolons; something like that." that got fixed in the provided link's comment section [friendly reminder: 'red means removed' 'green means added in;' when it comes to the github content in the provided link])). <<<<<<<<<< Main info:>>>>>>>>>>))))))))
 
 BUT WE NOW HAVE SUCCESSFULLY UPGRADED OUR 'Modal's Title':>>> 
 
@@ -378,7 +378,12 @@ BUT WE NOW HAVE SUCCESSFULLY UPGRADED OUR 'Modal's Title':>>>
 
 <<<
 
-AND NOW OUR CODE WORKS!
+AAAAAAND!!!!!!!!!!! WE NOW HAVE A "CUSTOMIZED SHARE BUTTON"!!!! WOOOOOOT WOOOOOOOOOOT!!!!!!!! ***attaches image***
+
+<img width="1047" height="560" alt="deletabllllllle" src="https://github.com/user-attachments/assets/8554e5c4-50e1-4a10-b8d7-103b857429b2" />
+
+(AND ALSO NOW OUR CODE WORKS! (from the accidental crash/hiccup earlier that may have caused AWS worldWideoutage-today) WOOT WOOOOOOOT!!!) 
+
 
 
 ************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************
