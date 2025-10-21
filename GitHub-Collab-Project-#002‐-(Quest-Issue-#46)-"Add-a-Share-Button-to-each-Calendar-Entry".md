@@ -373,6 +373,7 @@ Rock n roll; the ai made a few mistakes; and we even accidentally crashed our si
 
 BUT WE NOW HAVE SUCCESSFULLY UPGRADED OUR 'Modal's Title':>>> 
 
+![IMG_4883](https://github.com/user-attachments/assets/ddceb6f9-9d1b-421e-ab2b-01ce08cd0bd6)
 
 
 <<<
@@ -407,3 +408,4 @@ Rock n roll; that was easy. Explaining takes longer but the process becomes seco
 
 A.0.2) update:> (thanks to one of the last quests in:> "C.2.1.2.1.1)" <:i have:) added more images of what could go as 'background images' for the 'share button:'
 
+![IMG_4882](https://github.com/user-attachments/assets/8f2e723a-0ded-49cf-ab85-b1a3f4d831be)
