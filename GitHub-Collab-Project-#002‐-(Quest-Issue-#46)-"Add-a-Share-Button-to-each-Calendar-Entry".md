@@ -550,9 +550,13 @@ Part 3.1.) now that we saw our first 9 brainstorms; im just gonna do one-to-two 
 •••••••••••••••••••••••••••••••••••••••••••••••••••••••••••
 
 With a simple prompt of:
+
 <img width="239" height="398" alt="image" src="https://github.com/user-attachments/assets/00e2922d-06c2-4ef7-85fa-909741e8192f" />
 
 This is the variations that we got this time around:
+
+<img width="727" height="186" alt="image" src="https://github.com/user-attachments/assets/f1386d58-7617-4d49-97a0-1e7f4d040715" />
+
 
 ***Batch001 (top left)
 
