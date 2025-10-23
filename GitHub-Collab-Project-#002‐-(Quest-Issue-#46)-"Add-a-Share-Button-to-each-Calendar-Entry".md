@@ -863,8 +863,9 @@ This is the variations that we got this time around:
 
 ***Batch001's Variation001 upgrade now looks like so:
 
+<img width="215" height="410" alt="image" src="https://github.com/user-attachments/assets/c8a45710-ec17-4491-9fad-2067a491e269" />
 
-<img width="623" height="509" alt="image" src="https://github.com/user-attachments/assets/573ef16a-2d24-498a-9173-ddb0339cd76a" />
+
 
 
 While now:
@@ -874,52 +875,109 @@ While now:
 
 •••Batch005's Variation001:>
 
+<img width="290" height="314" alt="image" src="https://github.com/user-attachments/assets/68d0b7aa-9ac9-4895-9957-29acc8d6eb87" />
+
 
 •••Batch005's Variation002:>
+
+<img width="229" height="218" alt="image" src="https://github.com/user-attachments/assets/3c4758b0-c4df-4c19-b79c-c0138b57847a" />
 
 
 •••Batch005's Variation003:>
 
+<img width="275" height="291" alt="image" src="https://github.com/user-attachments/assets/5f21c2bc-552c-4665-9493-751f97815b41" />
+
 
 •••Batch005's Variation004:>
 
+<img width="284" height="267" alt="image" src="https://github.com/user-attachments/assets/688880ae-7783-443e-a8f6-5cd4e2bd9b65" />
+
+
 •••Batch005's Variation005:>
+
+<img width="239" height="232" alt="image" src="https://github.com/user-attachments/assets/3a94fb21-fab5-412a-aa45-cf992a55c207" />
+
 
 •••Batch005's Variation006:>
 
+<img width="256" height="311" alt="image" src="https://github.com/user-attachments/assets/faa823c3-c60a-4a1f-baaa-ca8586de2b16" />
+
+
 •••Batch005's Variation007:>
+
+<img width="257" height="247" alt="image" src="https://github.com/user-attachments/assets/c856cbcd-cc92-475f-ba90-e045ad567af0" />
+
 
 •••Batch005's Variation008:>
 
+<img width="233" height="257" alt="image" src="https://github.com/user-attachments/assets/80cb4f8f-38fc-4aa9-97a9-b6a92de5c1a0" />
+
+
 •••Batch005's Variation009:>
+
+<img width="266" height="191" alt="image" src="https://github.com/user-attachments/assets/30463cd5-0e2e-453c-8205-cf0ead4fc163" />
+
+
+
+
+
+
 
 ***Batch006:
 
+
+
 •••Batch006's Variation001:>
+
+<img width="209" height="166" alt="image" src="https://github.com/user-attachments/assets/5092cf21-07fe-446a-b6df-f2b50d59c9f8" />
 
 
 •••Batch006's Variation002:>
 
+<img width="212" height="149" alt="image" src="https://github.com/user-attachments/assets/ac207424-a72f-4a92-b91c-a19e6c2a4c08" />
+
 
 •••Batch006's Variation003:>
+
+<img width="275" height="233" alt="image" src="https://github.com/user-attachments/assets/26587240-868f-41df-b2d4-061a26f9d39f" />
+
 
 
 •••Batch006's Variation004:>
 
+<img width="229" height="248" alt="image" src="https://github.com/user-attachments/assets/d995d66b-2e26-4a0d-8594-a75f5a033577" />
+
 
 •••Batch006's Variation005:>
+
+<img width="220" height="242" alt="image" src="https://github.com/user-attachments/assets/0a68b80f-6e2e-4dea-b43b-2389ab95ad24" />
+
 
 
 •••Batch006's Variation006:>
 
+<img width="266" height="194" alt="image" src="https://github.com/user-attachments/assets/c80402ec-9c5e-40c3-ac00-46fcfaca2daa" />
+
+
 
 •••Batch006's Variation007:>
+
+<img width="234" height="176" alt="image" src="https://github.com/user-attachments/assets/46775602-40d7-4b38-a8fd-949398848c44" />
+
 
 
 •••Batch006's Variation008:>
 
+<img width="233" height="170" alt="image" src="https://github.com/user-attachments/assets/0f890b02-4d99-4673-9f95-ea53526986d8" />
+
 
 •••Batch006's Variation009:>
+
+<img width="289" height="206" alt="image" src="https://github.com/user-attachments/assets/ec673623-2f57-4b75-80b5-6e9ae77fd97b" />
+
+
+
+
 
 
 ***Batch007:
@@ -927,29 +985,58 @@ While now:
 
 •••Batch007's Variation001:>
 
+<img width="275" height="320" alt="image" src="https://github.com/user-attachments/assets/4e0c08de-452d-4b89-a150-cfa7d9f8bc3f" />
+
 
 •••Batch007's Variation002:>
+
+<img width="235" height="236" alt="image" src="https://github.com/user-attachments/assets/f08d35ca-b4d2-4e4d-8b22-ae25533df402" />
+
 
 
 •••Batch007's Variation003:>
 
+<img width="262" height="245" alt="image" src="https://github.com/user-attachments/assets/2d00ee2d-bddb-439d-b343-17011d6233a4" />
+
+
 
 •••Batch007's Variation004:>
+
+<img width="242" height="206" alt="image" src="https://github.com/user-attachments/assets/1b5ace85-5b4f-4fcf-a1a5-8eaeba35cdd0" />
 
 
 •••Batch007's Variation005:>
 
+<img width="317" height="203" alt="image" src="https://github.com/user-attachments/assets/93881d6e-8c1a-4829-a69a-60d4b2df7984" />
+
+
 
 •••Batch007's Variation006:>
+
+<img width="233" height="227" alt="image" src="https://github.com/user-attachments/assets/7eacba72-c2c7-4591-9cb4-447631f12527" />
+
 
 
 •••Batch007's Variation007:>
 
+<img width="242" height="201" alt="image" src="https://github.com/user-attachments/assets/e67eb312-e447-4c38-ac2b-aed9d4fdf90e" />
+
+
 
 •••Batch007's Variation008:>
 
+<img width="289" height="251" alt="image" src="https://github.com/user-attachments/assets/5146a7b6-6dc3-4b54-9eb0-ed0fe1a965c0" />
+
+
 
 •••Batch007's Variation009:>
+
+<img width="245" height="269" alt="image" src="https://github.com/user-attachments/assets/3da46d1d-6e1e-4c11-97a3-1796f8590d3e" />
+
+
+
+
+
 
 
 ***Batch008:
@@ -958,62 +1045,103 @@ While now:
 •••Batch008's Variation001:>
 
 
+<img width="256" height="145" alt="image" src="https://github.com/user-attachments/assets/4ed0425d-f74b-42b5-8db5-673935b9d7c8" />
+
+
+
 •••Batch008's Variation002:>
+
+<img width="233" height="232" alt="image" src="https://github.com/user-attachments/assets/76ec4adf-8d67-404b-a8d9-c4608834ed47" />
 
 
 •••Batch008's Variation003:>
 
+<img width="220" height="190" alt="image" src="https://github.com/user-attachments/assets/7daf32ce-820c-4e52-9378-9e0d893fa963" />
+
 
 •••Batch008's Variation004:>
+
+<img width="275" height="248" alt="image" src="https://github.com/user-attachments/assets/9137848d-5843-4223-a222-b00ee97af8ab" />
 
 
 •••Batch008's Variation005:>
 
+<img width="221" height="190" alt="image" src="https://github.com/user-attachments/assets/322f807d-3c51-4f2e-a2f6-a0cb22cbb4b1" />
+
+
 
 •••Batch008's Variation006:>
+
+<img width="229" height="201" alt="image" src="https://github.com/user-attachments/assets/2678cbc7-2bf7-4eeb-a33c-c1abeeba9dcc" />
 
 
 •••Batch008's Variation007:>
 
+<img width="292" height="250" alt="image" src="https://github.com/user-attachments/assets/25a2409e-b261-4f2a-b864-036a7cf86ed7" />
+
 
 •••Batch008's Variation008:>
 
+<img width="233" height="190" alt="image" src="https://github.com/user-attachments/assets/4f67aa1f-7700-4ca3-b4d0-6a6fcb9f3ca0" />
+
 
 •••Batch008's Variation009:>
+
+<img width="226" height="173" alt="image" src="https://github.com/user-attachments/assets/3f7fc191-ea95-4179-878f-7a6d2fa7959a" />
+
 
 ***Batch009:
 
 •••Batch009's Variation001:>
 
+<img width="214" height="169" alt="image" src="https://github.com/user-attachments/assets/22e3e1f9-32e1-4336-8942-de1e9d117ec7" />
+
 
 •••Batch009's Variation002:>
+
+<img width="220" height="160" alt="image" src="https://github.com/user-attachments/assets/6a38d342-e9c7-4566-85b1-54b00a6246e0" />
 
 
 
 •••Batch009's Variation003:>
 
+<img width="248" height="182" alt="image" src="https://github.com/user-attachments/assets/4f0e653a-493d-40ff-a715-e40e46fdef09" />
+<img width="272" height="225" alt="image" src="https://github.com/user-attachments/assets/76510831-eead-410f-8eb2-6350b767ec58" />
 
 
 •••Batch009's Variation004:>
 
+<img width="213" height="202" alt="image" src="https://github.com/user-attachments/assets/96ffe478-ab4a-498a-8219-66658cfbbc74" />
 
 
 •••Batch009's Variation005:>
 
+<img width="247" height="274" alt="image" src="https://github.com/user-attachments/assets/1e00ed5e-dd0c-465f-81a4-7672e6496b5f" />
 
 
 •••Batch009's Variation006:>
 
+<img width="253" height="211" alt="image" src="https://github.com/user-attachments/assets/6ea06d98-48aa-4fad-9c1f-2ea45b4461d4" />
+<img width="229" height="179" alt="image" src="https://github.com/user-attachments/assets/0901665c-d80a-4b0b-87c8-ed75d203a53f" />
+
+
 
 •••Batch009's Variation007:>
 
+<img width="232" height="221" alt="image" src="https://github.com/user-attachments/assets/0746d079-9055-4738-a44f-b2c842522ff4" />
 
 
 •••Batch009's Variation008:>
 
+<img width="202" height="220" alt="image" src="https://github.com/user-attachments/assets/b3cf7ce8-8faf-4f58-8c6c-cf4b07185bfb" />
 
 
 •••Batch009's Variation009:>
+
+<img width="256" height="197" alt="image" src="https://github.com/user-attachments/assets/eb775ef6-e468-4e7a-833c-08821f36a6ed" />
+
+
+
 
 
 ***Batch010:
@@ -1021,36 +1149,48 @@ While now:
 
 •••Batch010's Variation001:>
 
+<img width="223" height="251" alt="image" src="https://github.com/user-attachments/assets/b51ad7ec-f643-4b68-b35b-22eedd1f8cdc" />
+
 
 
 •••Batch010's Variation002:>
 
+<img width="249" height="280" alt="image" src="https://github.com/user-attachments/assets/8329859a-e69d-427f-bc02-3c518de9f7a1" />
 
 
 •••Batch010's Variation003:>
 
+<img width="212" height="167" alt="image" src="https://github.com/user-attachments/assets/8d413306-5185-4268-857c-4e59147e1afd" />
 
 
 •••Batch010's Variation004:>
 
+<img width="249" height="214" alt="image" src="https://github.com/user-attachments/assets/e2be6e30-f32d-4084-8ce4-545affe75867" />
+
 
 •••Batch010's Variation005:>
 
+<img width="227" height="178" alt="image" src="https://github.com/user-attachments/assets/98635416-072b-4c96-859c-61e3e2b76633" />
 
 
 •••Batch010's Variation006:>
 
+<img width="242" height="187" alt="image" src="https://github.com/user-attachments/assets/ffe31796-2dc6-40a9-918c-f6a9e0300e37" />
 
 
 •••Batch010's Variation007:>
 
+<img width="218" height="336" alt="image" src="https://github.com/user-attachments/assets/d40eb674-40d0-4795-a2c9-db4f642bf1f3" />
 
 
 •••Batch010's Variation008:>
 
+<img width="232" height="230" alt="image" src="https://github.com/user-attachments/assets/35525f1a-4cd2-4057-8973-e0abe16d1375" />
 
 
 •••Batch010's Variation009:>
+
+<img width="196" height="251" alt="image" src="https://github.com/user-attachments/assets/a5fd12f6-557c-4a37-9682-ec817812e5eb" />
 
 
 ******i thiiiiink; this whole lil 'brainstorming sesh' should be moved to the end of the wiki; due to its image heaviness****
