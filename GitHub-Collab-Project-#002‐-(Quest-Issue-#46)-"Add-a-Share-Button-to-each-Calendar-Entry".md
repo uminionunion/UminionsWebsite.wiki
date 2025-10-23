@@ -449,11 +449,47 @@ Here is what i told the ai to make; to help me brainstorm some ideas:
 
 & here are some variations the ai made of this:
 
-Variation 1 (presently known as: 'Our Original Share Button') (Pro-tip: "its good to every now and then, give the ai a name for something you like; so it can 'save it' as 'that version' in its memory 'under that name.' so like, i want to 'upgrade our variation 1' to get the ai to build what we want. but i also want to brainstorm. and i fear, if i tell it to do the social media links; for all 8+ variations; it risks 'overloading the ai with tasks' which would then 'make it forget/mess up a few thangs.'
+<img width="643" height="158" alt="image" src="https://github.com/user-attachments/assets/9a84c9d3-f4fc-4658-a9dc-469d3defda9b" />
 
-Like presently speaking, this ai forgot to make each social media rows 5 each in the modal. tsk tsk tsk. anyways; when it came to brainstorming other ideas; here's what the ai made:
 
-Variation 2
+Variation 1 (presently known as: 'Our Original Share Button')
+
+<img width="353" height="402" alt="image" src="https://github.com/user-attachments/assets/52aa11ab-ac5f-4142-ac6e-b733eec0bc0c" />
+
+ (Pro-tip: "its good to every now and then, give the ai a name for something you like; so it can 'save it' as 'that version' in its memory 'under that name.' so like, i want to 'upgrade our variation 1' to get the ai to build what we want. but i also want to brainstorm. and i fear, if i tell it to do the social media links; for all 8+ variations; it risks 'overloading the ai with tasks' which would then 'make it forget/mess up a few thangs.'
+
+Like presently speaking, this ai forgot to make each social media rows 5 each in the modal. tsk tsk tsk. 
+anyways; when it came to brainstorming other ideas; here's what else the ai made:
+
+Variation 2: 
+
+<img width="362" height="343" alt="image" src="https://github.com/user-attachments/assets/75054505-a1db-4010-9e3a-749e8872f92a" />
+
+OoOooOoO!!! We could add a 'like' and 'comment' feature too!!! love it. should there be more buttons aside from a like/comment feature?
+
+im also loving the 'image on the foreground, with the title & subtitle in the corner. It's pretty goshdarn "beautiful" yo.
+
+Variation 3: 
+
+<img width="347" height="293" alt="image" src="https://github.com/user-attachments/assets/a7da0027-18c4-4de9-ae6c-6342749f0c1c" />
+
+This one, in my view, sucks. (when something like this happens? justs point it out to the ai and tell it it sucks; and to make you a different one; using that same share button. so that way you can keep brainstorming; while leaving ones you may not like/doesn't catch your tastebuds that time.)
+
+Variation 4: 
+
+<img width="628" height="329" alt="image" src="https://github.com/user-attachments/assets/e4f41334-0b61-4517-bd20-343732ff2b4c" />
+
+okay, sure, some folks are into that.
+••••this would require profiles and logged in folk with friend lists.
+••••but for the sake of brainstorming/thinking further down this rabbit hole: "We could, create something in one's "myProfileSettings- button" where one could 'modify/edit/customize their episodeShareCard/ShareCard' so like, maybe one folk would WANT to allow you to share it to your friends via 'checking off something that adds this feature in.' while allowing others to not have such a share feature added in?
+
+Variation 5: 
+
+Variation 6: 
+
+Variation 7: 
+
+Variation 8: 
 
 
 
@@ -491,3 +527,5 @@ A.0.2) update:> (thanks to one of the last quests in:> "C.2.1.2.1.1)" <:i have:)
 Extra resource:
 
 <img width="165" height="64" alt="image" src="https://github.com/user-attachments/assets/c0c8f671-7e5c-45e8-aedc-fe09d894ce61" />
+
+<img width="362" height="343" alt="image" src="https://github.com/user-attachments/assets/d34d9345-6b69-43ed-9a21-29e29c872a07" />
