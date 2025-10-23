@@ -857,10 +857,15 @@ With a simple prompt of:
 
 This is the variations that we got this time around:
 
+<img width="623" height="509" alt="image" src="https://github.com/user-attachments/assets/45ced403-1583-47bb-a7ad-6605c696e344" />
 
 
 
 ***Batch001's Variation001 upgrade now looks like so:
+
+
+<img width="623" height="509" alt="image" src="https://github.com/user-attachments/assets/573ef16a-2d24-498a-9173-ddb0339cd76a" />
+
 
 While now:
 
