@@ -451,6 +451,7 @@ Here is what i told the ai to make; to help me brainstorm some ideas:
 
 <img width="643" height="158" alt="image" src="https://github.com/user-attachments/assets/9a84c9d3-f4fc-4658-a9dc-469d3defda9b" />
 
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
 
 Variation 1 (presently known as: 'Our Original Share Button')
 
@@ -511,13 +512,36 @@ Variation 7:
 
 that could be useful if one of our episodes/shows/songs comes from like a broadcaster/profileAccount (for example, union news episodes; coming from the union news broadcasterAccount), that would allow folk to copy paste an embeddable soundtrack/show instantly being played from ones website if they add something like this in.
 
-That's a unique feature that might take a min but when it comes to brainstorming; lots of ideas havev come from these 9sh.
+That's a unique feature (maybe even add in an RSS Specific logo/feed?) that might take a min; 
+but when it comes to brainstorming; lots of ideas have come from these 9sh.
 
 Variation 8: 
 
 <img width="335" height="299" alt="image" src="https://github.com/user-attachments/assets/e6516569-cb85-436d-a813-b83cb28fcc0d" />
 
-love it. cute and to the point. thinking outloud:>>> i'd rather have something like this down here tho ***attaches iamge***
+love it. "Tile Cards". (_with_) cute (_font_) and to the point. thinking outloud:>>> i'd rather have something like this down here tho ***attaches iamge*** <<<
+
+<img width="679" height="267" alt="image" src="https://github.com/user-attachments/assets/22e6cc2e-f377-4ab9-8295-e63808a6e85b" />
+
+like, "below" the "extra pics" as "cute lil extra buttons that link you to elsewhere" (that could maybe be customizable from one's MyProfileAccount's ShareCard Settings?
+
+or would this be better for: "when you are creating your episode; you get to choose what links to add in, (and maybe where they go/what cuteFontImage/uploadedImage they want in for such a tileCard too?"). Love it. Great Potential yo.
+
+Variation 9:
+
+<img width="320" height="264" alt="image" src="https://github.com/user-attachments/assets/9717a491-dd28-4d30-803f-d9a972f81d63" />
+
+Oooohhhlalaaaaaa, few things here:
+
+•loving the 'Send Gift' & 'Tip Artist' mindset. They are relatively easy features to plug in that can create a wonder of good.
+
+•the 'bold' header, with 'unbold' "by artist" was a wonderful touch, including the same colored circle as the header/artist/font around the logo image. thats got good feng-shui yo.
+
+•(Pro-Tip: "Look at the color background. it goes from dark orange in bottom left to bright orange in top right." this is called a "gradient." you can tell the ai/the css code; to make a gradient, between two colors. and it will make something that looks like the attached image. it makes something 'gradiate, from one verbalized color- to the other verbalized color.' its a very small addition that really helps make websites (and even fonts) really "chefs kiss." if you can figure out how to play with it well.)
+
+<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+
+
 
 
 ************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************
