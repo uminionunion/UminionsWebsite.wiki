@@ -481,17 +481,43 @@ Variation 4:
 
 okay, sure, some folks are into that.
 ••••this would require profiles and logged in folk with friend lists.
-••••but for the sake of brainstorming/thinking further down this rabbit hole: "We could, create something in one's "myProfileSettings- button" where one could 'modify/edit/customize their episodeShareCard/ShareCard' so like, maybe one folk would WANT to allow you to share it to your friends via 'checking off something that adds this feature in.' while allowing others to not have such a share feature added in?
+••••but for the sake of brainstorming/thinking further down this rabbit hole: "We could, create something in one's "myProfileSettings- button" where one could 'modify/edit/customize their episodeShareCard/ShareCard' so like, maybe one folk would WANT to allow you to share it to your friends via 'checking off something that adds this feature in.' while allowing others to not have such a share feature added in? hohoho, lil fancy feature here; let's call it: "Making the ShareCard Customizable from the MyProfileSettingsArea." and get back to it maybe in the future. cool =).
 
 Variation 5: 
 
+<img width="293" height="450" alt="image" src="https://github.com/user-attachments/assets/9b5c0f02-2305-4817-b21a-0e704716b66c" />
+
+When you start doing cybersecurity; you start freaking out when you see random qr codes out in the wild. 
+
+Although its good practice to have 'something QR Code related."
+Its also good practice: "not to become fully reliant on it as your share card." So we're just gonna tell the ai to "change up this one to something else."
+
 Variation 6: 
+
+<img width="308" height="242" alt="image" src="https://github.com/user-attachments/assets/5d70f99c-c9f4-4098-a50a-c07fe90a8b15" />
+
+that's such a pretty 'play' button. its a 'colored circle with a play button inside.' love it. wouldnt click it looking like this attached image tho. the image gives me 'is this a scam?' vibes. like the type of thang youd see in an illegal download site asking you to click this play button to watch your illegal shows.
+
+But it does give off the idea of:
+•Maybe we should upgrade our play button's "look." and maybe also:
+
+•maybe we should have such an upgraded play button's look, be added, onto the 'logo image itself' so that way we know its asking us to play that logo image thang? smthng like that; words aint fully there- but that.
 
 Variation 7: 
 
+<img width="377" height="223" alt="image" src="https://github.com/user-attachments/assets/7ab70789-e57b-4fb4-9aad-c0392b6fd1f8" />
+
+•ew. but oohlalaaa. ew to the color; but loving the idea! 'share an embeddable code'! 
+
+that could be useful if one of our episodes/shows/songs comes from like a broadcaster/profileAccount (for example, union news episodes; coming from the union news broadcasterAccount), that would allow folk to copy paste an embeddable soundtrack/show instantly being played from ones website if they add something like this in.
+
+That's a unique feature that might take a min but when it comes to brainstorming; lots of ideas havev come from these 9sh.
+
 Variation 8: 
 
+<img width="335" height="299" alt="image" src="https://github.com/user-attachments/assets/e6516569-cb85-436d-a813-b83cb28fcc0d" />
 
+love it. cute and to the point. thinking outloud:>>> i'd rather have something like this down here tho ***attaches iamge***
 
 
 ************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************
