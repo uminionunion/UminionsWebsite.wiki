@@ -572,10 +572,3 @@ Rock n roll; that was easy. Explaining takes longer but the process becomes seco
 A.0.2) update:> (thanks to one of the last quests in:> "C.2.1.2.1.1)" <:i have:) added more images of what could go as 'background images' for the 'share button:'
 
 ![IMG_4882](https://github.com/user-attachments/assets/8f2e723a-0ded-49cf-ab85-b1a3f4d831be)
-
-
-Extra resource:
-
-<img width="165" height="64" alt="image" src="https://github.com/user-attachments/assets/c0c8f671-7e5c-45e8-aedc-fe09d894ce61" />
-
-<img width="362" height="343" alt="image" src="https://github.com/user-attachments/assets/d34d9345-6b69-43ed-9a21-29e29c872a07" />
