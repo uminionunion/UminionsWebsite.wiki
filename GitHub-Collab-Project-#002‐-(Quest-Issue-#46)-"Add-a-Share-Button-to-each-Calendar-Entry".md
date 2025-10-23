@@ -852,12 +852,203 @@ Part 3.3.) Alright alright alright, let's just do one more; because; "when you a
 
 With a simple prompt of:
 
+<img width="241" height="322" alt="image" src="https://github.com/user-attachments/assets/ac591962-b920-4f3e-9d99-cd761456e563" />
 
 
 This is the variations that we got this time around:
 
 
 
+
+***Batch001's Variation001 upgrade now looks like so:
+
+While now:
+
+
+***Batch005:
+
+•••Batch005's Variation001:>
+
+
+•••Batch005's Variation002:>
+
+
+•••Batch005's Variation003:>
+
+
+•••Batch005's Variation004:>
+
+•••Batch005's Variation005:>
+
+•••Batch005's Variation006:>
+
+•••Batch005's Variation007:>
+
+•••Batch005's Variation008:>
+
+•••Batch005's Variation009:>
+
+***Batch006:
+
+•••Batch006's Variation001:>
+
+
+•••Batch006's Variation002:>
+
+
+•••Batch006's Variation003:>
+
+
+•••Batch006's Variation004:>
+
+
+•••Batch006's Variation005:>
+
+
+•••Batch006's Variation006:>
+
+
+•••Batch006's Variation007:>
+
+
+•••Batch006's Variation008:>
+
+
+•••Batch006's Variation009:>
+
+
+***Batch007:
+
+
+•••Batch007's Variation001:>
+
+
+•••Batch007's Variation002:>
+
+
+•••Batch007's Variation003:>
+
+
+•••Batch007's Variation004:>
+
+
+•••Batch007's Variation005:>
+
+
+•••Batch007's Variation006:>
+
+
+•••Batch007's Variation007:>
+
+
+•••Batch007's Variation008:>
+
+
+•••Batch007's Variation009:>
+
+
+***Batch008:
+
+
+•••Batch008's Variation001:>
+
+
+•••Batch008's Variation002:>
+
+
+•••Batch008's Variation003:>
+
+
+•••Batch008's Variation004:>
+
+
+•••Batch008's Variation005:>
+
+
+•••Batch008's Variation006:>
+
+
+•••Batch008's Variation007:>
+
+
+•••Batch008's Variation008:>
+
+
+•••Batch008's Variation009:>
+
+***Batch009:
+
+•••Batch009's Variation001:>
+
+
+•••Batch009's Variation002:>
+
+
+
+•••Batch009's Variation003:>
+
+
+
+•••Batch009's Variation004:>
+
+
+
+•••Batch009's Variation005:>
+
+
+
+•••Batch009's Variation006:>
+
+
+•••Batch009's Variation007:>
+
+
+
+•••Batch009's Variation008:>
+
+
+
+•••Batch009's Variation009:>
+
+
+***Batch010:
+
+
+•••Batch010's Variation001:>
+
+
+
+•••Batch010's Variation002:>
+
+
+
+•••Batch010's Variation003:>
+
+
+
+•••Batch010's Variation004:>
+
+
+•••Batch010's Variation005:>
+
+
+
+•••Batch010's Variation006:>
+
+
+
+•••Batch010's Variation007:>
+
+
+
+•••Batch010's Variation008:>
+
+
+
+•••Batch010's Variation009:>
+
+
+******i thiiiiink; this whole lil 'brainstorming sesh' should be moved to the end of the wiki; due to its image heaviness****
 •••••••••••••••••••••••••••••••••••••••••••••••••••••••••••
 
 ************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************
