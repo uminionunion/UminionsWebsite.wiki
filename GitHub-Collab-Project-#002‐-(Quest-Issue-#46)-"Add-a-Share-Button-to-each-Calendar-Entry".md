@@ -427,6 +427,11 @@ and after the ai asked me what color do I want? (orange/dark-theme [to represent
 
 <img width="406" height="447" alt="image" src="https://github.com/user-attachments/assets/f85803f1-4fda-4abb-b006-16958476dddc" />
 
+••Part 2.01 of X.) Well that's pretty. This reminds me; we should include these two ***attaches images*** features into OUR song profile share button&card:
+
+<img width="165" height="64" alt="image" src="https://github.com/user-attachments/assets/b7efb578-9562-42ab-9631-3d29c11c22c1" />
+
+
 
 
 
@@ -458,3 +463,8 @@ Rock n roll; that was easy. Explaining takes longer but the process becomes seco
 A.0.2) update:> (thanks to one of the last quests in:> "C.2.1.2.1.1)" <:i have:) added more images of what could go as 'background images' for the 'share button:'
 
 ![IMG_4882](https://github.com/user-attachments/assets/8f2e723a-0ded-49cf-ab85-b1a3f4d831be)
+
+
+Extra resource:
+
+<img width="165" height="64" alt="image" src="https://github.com/user-attachments/assets/c0c8f671-7e5c-45e8-aedc-fe09d894ce61" />
