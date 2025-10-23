@@ -431,6 +431,29 @@ and after the ai asked me what color do I want? (orange/dark-theme [to represent
 
 <img width="165" height="64" alt="image" src="https://github.com/user-attachments/assets/b7efb578-9562-42ab-9631-3d29c11c22c1" />
 
+<img width="543" height="242" alt="image" src="https://github.com/user-attachments/assets/8c024e28-c87d-4e7e-8dba-509e8ec95c6b" />
+
+•••Do we want yet another subheader?
+
+••Part 3.) Anywho; lets get to the point of this side-adventure: 
+"Now that our ai made this? we tell it something along the lines of:>>> 
+'good job, now let me see multiple different variations of this'
+<<< to help us: "brainstorm" what other variations we could potentially have. 
+
+(I am, for the sake of our github quest/wiki, leading the ai towards helping us with our end goal; via helping it build up parts bit by bit. this is not necessarily the point of brainstorming with ai. This sideadventure, was more, for brainstorming different versions. alas; ima still move forward with this goal in mind.)
+
+Here is what i told the ai to make; to help me brainstorm some ideas:
+
+<img width="815" height="385" alt="image" src="https://github.com/user-attachments/assets/d0fb8e78-13fb-4d79-8eb3-a220a7abe89a" />
+
+
+& here are some variations the ai made of this:
+
+Variation 1 (presently known as: 'Our Original Share Button') (Pro-tip: "its good to every now and then, give the ai a name for something you like; so it can 'save it' as 'that version' in its memory 'under that name.' so like, i want to 'upgrade our variation 1' to get the ai to build what we want. but i also want to brainstorm. and i fear, if i tell it to do the social media links; for all 8+ variations; it risks 'overloading the ai with tasks' which would then 'make it forget/mess up a few thangs.'
+
+Like presently speaking, this ai forgot to make each social media rows 5 each in the modal. tsk tsk tsk. anyways; when it came to brainstorming other ideas; here's what the ai made:
+
+Variation 2
 
 
 
