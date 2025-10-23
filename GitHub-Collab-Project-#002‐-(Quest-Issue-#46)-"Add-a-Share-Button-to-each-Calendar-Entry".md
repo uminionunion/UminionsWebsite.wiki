@@ -675,6 +675,189 @@ Part 3.2.) The two brainstorming sessions with ai creations went wonderfully. we
 
 With a simple prompt of:
 
+<img width="249" height="376" alt="image" src="https://github.com/user-attachments/assets/bc3aa850-8ab6-4d37-be17-d1c02b7ac6c8" />
+
+This is the variations that we got this time around:
+
+<img width="743" height="325" alt="image" src="https://github.com/user-attachments/assets/2da06116-f2e7-44e5-95f0-d65bea9804c4" />
+
+
+
+***Batch001's upgraded (again) "Variant001":>
+
+<img width="278" height="491" alt="image" src="https://github.com/user-attachments/assets/5ed2f844-b68d-4352-a951-966f11f23286" />
+
+
+^Love it love it; we should:
+-add left/right arrows to the 'extra images' that appears when there's extra images; then fill it up with more images so we can see that it works correctly.
+-also when we hover a mouse over the social media logos; it should tell us where its going to share the link to.
+
+
+•Batch001's Variant006 got an upgrade to:>
+
+<img width="739" height="341" alt="image" src="https://github.com/user-attachments/assets/98c665b2-5879-43c2-8ef7-46defd04ee90" />
+
+
+^oh i like that! being able to choooooose who gets to see your stuff and maybe, thinking off this:> "chooooose, who you DONT wish to see your stuff too!' that might take a lil longer to implement; but we can still lay the foundation for it in the future.
+
+
+***Batch002:
+
+•Batch002's Variant014 got an upgrade to:>
+
+<img width="395" height="394" alt="image" src="https://github.com/user-attachments/assets/41ab9229-7450-45b0-8903-127070c71989" />
+
+^a geotag addition! well alright. Sure. Why not. we have ppl in all 50 states and 3+countries. if we incorporate something like this in; it might be pretty nice.
+
+
+•Batch002's While Variant 015 also got an upgrade to:>
+
+<img width="287" height="276" alt="image" src="https://github.com/user-attachments/assets/2c124c06-b8d9-4acc-8f44-e965f8e9e742" />
+
+
+^FAAAAANCYYYYY!!!!!! turning the 'share' button into an 'export into diff formats' button too! love it.
+
+
+***Batch003:
+
+•Variation019 
+
+<img width="315" height="296" alt="image" src="https://github.com/user-attachments/assets/f7c0467f-21b5-4f64-9992-08d0613dd145" />
+
+^Well that's a Fancy feature. when it comes to 'brainstorming ideas.' this brainstorming session 100% has been successful. 
+
+•Variation020 
+
+<img width="317" height="242" alt="image" src="https://github.com/user-attachments/assets/383565a1-4c39-48fb-a0ee-3c91f194fe76" />
+
+^A great potential feature to offer
+
+•Variation021 
+
+<img width="299" height="211" alt="image" src="https://github.com/user-attachments/assets/07da5e9a-fa9a-41d1-83a3-1eb84125ba79" />
+
+^A GREAT POTENTIAL FEATURE TO OFFER!
+
+•Variation022 
+
+<img width="301" height="239" alt="image" src="https://github.com/user-attachments/assets/186cebcb-e8a9-4c23-8ffe-16e4add3569d" />
+
+^Well alright. not necessarily a must; but it does inspire the idea of: "having a bunch of tileCards/buttons be customizable from one's ShareCardSettings in their MyProfileSettings" that allows them to 'add a button like this to their customized ShareCard' or not.
+
+
+•Variation023 
+
+<img width="341" height="256" alt="image" src="https://github.com/user-attachments/assets/2b1e8f7b-a49f-40a0-8bca-41b04af71450" />
+
+^I didnt even think this was possible.
+unless the ai is making something up;
+this is just an a-mazing- unique feature.
+
+makes me also think of jack dorsey's newest venture:>>> Bitchat, which is pitched as a 'decentralized messaging app that operates entirely over Bluetooth, allowing users to communicate without an internet connection.' <<< meaning maybe also do something that can be shared into that realm? and/or upgrade our website to be able to operate like that in the future? 
+
+•Variation024 
+
+<img width="264" height="260" alt="image" src="https://github.com/user-attachments/assets/9485c9a2-7e84-437a-86c8-27e7ca887371" />
+
+^Definetly something we can add to the 'ShareCardSettings' thang.
+
+•Variation025 
+
+<img width="251" height="248" alt="image" src="https://github.com/user-attachments/assets/a46ed909-d298-40dd-8bab-85dc37b99514" />
+
+^This talks more about something else we can do with unionRadio#15, which would be: 'collaboration pieces that can then be shared.' but this is off-topic than what we're working on now.
+
+•Variation026 
+
+<img width="331" height="269" alt="image" src="https://github.com/user-attachments/assets/b9838502-2496-496a-9277-de92d6b1d39f" />
+
+^that's definetly thinking out of the box. create a share that also asks a poll. Thats different.
+
+•Variation027 
+
+<img width="308" height="295" alt="image" src="https://github.com/user-attachments/assets/8dab7378-103c-45e0-82e9-8f272ce118ca" />
+
+^thats cute. lil lazy in comparison to what we were dealing with in previous iterations but sure. i like the 'greetings!' and '-a Friend''s location thang though.'
+
+
+
+***Batch004:
+
+•Variation028 
+
+<img width="259" height="235" alt="image" src="https://github.com/user-attachments/assets/aca406dd-e37b-4e1d-8ac6-c2ad1b5a01c4" />
+
+
+omgggg, its actually sending a morse code broadcast, whAAAAAAAAAt? wild. i love technology yo.
+
+
+•Variation029 
+
+<img width="338" height="277" alt="image" src="https://github.com/user-attachments/assets/ef1ced2e-140a-4bfb-acdb-a347be0dafe8" />
+
+ooohlalaaaa a decesentralized share! we dont have that in our social media share feed. i believe there's quite a lot of blockchains that do stuff like this too. that would be a wonderful lil chapter to delve into and make sure one can customize their ShareCard with what socials theyd like to have on there, including any crypto ones.
+
+•Variation030
+
+<img width="260" height="349" alt="image" src="https://github.com/user-attachments/assets/ac2ccee3-4f84-4a58-9cba-06fc6560b4c8" />
+
+
+Honestly, this is a glimpse of the future. I think we should incorporate this definetly somewhere. the ability to just generate art and download it. yes. thats gonna be a ton of code but yes.
+
+
+•Variation031
+
+<img width="245" height="269" alt="image" src="https://github.com/user-attachments/assets/d3e2a7c6-9f8d-4f87-8494-7d3509dee247" />
+
+
+a potential idea/feature for when we launch our own app in the new year.
+
+•Variation032
+
+<img width="236" height="188" alt="image" src="https://github.com/user-attachments/assets/7ec335fd-819f-48f1-9843-d7c15557da1c" />
+
+^that's different. great for: throwing it into the customizable ShareCard section. someone might like it.
+
+•Variation033
+
+<img width="228" height="403" alt="image" src="https://github.com/user-attachments/assets/55e21f22-6bc2-4457-a9db-3650a622731b" />
+
+
+^Well thats simple........no.
+
+•Variation034
+
+<img width="263" height="287" alt="image" src="https://github.com/user-attachments/assets/c5f112f7-ba17-4332-afcd-8222a90eedf0" />
+
+
+I LOVE THIS! WAAAAAOW! THIS IS DEFINETLY A GREAT IDEA! we're totes going to incorporate something like this in the future. Totes.
+
+•Variation035
+
+<img width="341" height="233" alt="image" src="https://github.com/user-attachments/assets/6e5b349f-a6fc-48b4-995f-943f74659964" />
+
+^what the absolute eff does this even mean!? (((((((if anything its a great website idea. a website thats a digital ocean of sorts. where folks can just.....share stuff into it; and only when it gets opened; do we know what it offers? fancy. maybe part of our website somewhere that's connected to that website ocean? or should it be a page? its got potential but i got no clue what it means unless we creating something that is to represent a digital ocean.)))))
+
+•Variation036
+
+<img width="283" height="268" alt="image" src="https://github.com/user-attachments/assets/cd4dd754-5e15-4cf1-b7c1-df6e8c563aa5" />
+
+^THATS RIGHT! SHARING TO GAMING PROFILES! oy. lots of those out there. this one might be easier to do as a github quest that never ends till we added one to each gaming profile or so. aka: a potential great experience builder.
+
+•••••••••••••••••••••••••••••••••••••••••••••••••••••••••••
+
+
+Part 3.3.) Alright alright alright, let's just do one more; because; "when you are getting good (brainstorming) ideas. Try to Stay there for a lil longer." so lets give this one more upgrade; and see what we come up with.
+
+
+With a simple prompt of:
+
+
+
+This is the variations that we got this time around:
+
+
+
 •••••••••••••••••••••••••••••••••••••••••••••••••••••••••••
 
 ************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************
