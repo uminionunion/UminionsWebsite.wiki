@@ -593,8 +593,87 @@ So 'next batch001' upgrades, aside for more upgrades for batch001's original ide
 
 ***Batch002 (top right)
 
-•Variation
+•Variation010 (which is 'variant 9 to the ai but '10' to us; cause 'our original share button is 01; while its not even numbered for the ai). ANYWHO; variation010 looks like so:
 
+<img width="356" height="227" alt="image" src="https://github.com/user-attachments/assets/d300b50f-7890-43c9-aafc-ed65c469aab7" />
+
+^ew. but i dooooo, like the 'email' and 'SMS' addition. thats nice n interesting potential features to add.
+
+
+•Variation011
+
+<img width="302" height="334" alt="image" src="https://github.com/user-attachments/assets/ed9387b6-6713-478f-99ce-5db39f39f86b" />
+
+^YAAAAAAS! love the 'share to community' AAAAND "create new community" ideas. tote mgotes should add that feature in.
+
+
+•Variation012
+
+<img width="394" height="285" alt="image" src="https://github.com/user-attachments/assets/7b9e3408-8436-4efb-bae2-e0996902c81f" />
+
+^interesting, add a message to your share before sharing it. love it- love it.
+(Maybe brainstorming off this; we could have a lil 'extra thoughts' area? where someone can add extra thoughts as a message on this episode or so? maybe have the extra thoughts, stackable with more entries as the days/weeks/months/years go by? ooohlalaaaa).
+
+
+•Variation013
+
+<img width="326" height="336" alt="image" src="https://github.com/user-attachments/assets/f31af11b-2537-49bc-b40a-c08d9923ed08" />
+
+OKAAAAAY! that's a pretty good idea! have your episode card (for the creator) alsoo offer points and rewards and even badges! love it and totes doable in the future!
+
+
+•Variation014
+
+<img width="314" height="320" alt="image" src="https://github.com/user-attachments/assets/495f5e67-6182-42f9-ac61-021d99643395" />
+
+ew. this needs a massive renovation.
+
+
+•Variation015
+
+<img width="371" height="347" alt="image" src="https://github.com/user-attachments/assets/7e0d34a5-f436-40f1-b5f7-9aaf5485fcb5" />
+
+100% no.
+BUT! also a great reminder that "sometimes the ai dont give out good products. so its alright to do multiple variations like so; find what you like; and create from there = ).
+
+
+•Variation016
+
+<img width="305" height="406" alt="image" src="https://github.com/user-attachments/assets/1ca2f558-cf08-49df-a0d5-fd31c3a9331e" />
+
+OoOoOOooO! a 'download' button. that's important. 
+having: 
+-titles 
+sandwhiched between:
+-now playing
+-and by who;
+in top left like that is pretty.
+
+•Variation017
+
+<img width="485" height="344" alt="image" src="https://github.com/user-attachments/assets/123d55c9-bcd5-4aa7-aed2-909a94470985" />
+
+^views is a great touch, counting how many shares too. 
+^also, this is covering a unique thang in this industry:
+"CTR" which stands for: "Click-Through Rate (which is a metric that gages the frequency with which users click on your ____, relative to the number of impressions (views) the link received)".
+
+OooOooOoOo! this one in particular ^ also has two separate share buttons! ne for copy tracking link and one for 'regular sharing.' fancy fancy.
+
+
+•Variation018
+
+<img width="293" height="286" alt="image" src="https://github.com/user-attachments/assets/35497313-ad1a-44d6-b87b-f1590736b2d9" />
+
+^im loving the colors of this time and date icons and font. its not bright white but its a wonderful shade of white for its dark themed background. the blue too. i think we should upgrade "UnionRadio#15's submission entry into this type of colors."
+
+
+•••••••••••••••••••••••••••••••••••••••••••••••••••••••••••
+
+Part 3.2.) The two brainstorming sessions with ai creations went wonderfully. we got a whole list of ideas/creations we can consider plugging in/adding as potential features in the future. let's do oneeeee (maybe to twoooooo) more batch(es).
+
+•••••••••••••••••••••••••••••••••••••••••••••••••••••••••••
+
+With a simple prompt of:
 
 •••••••••••••••••••••••••••••••••••••••••••••••••••••••••••
 
