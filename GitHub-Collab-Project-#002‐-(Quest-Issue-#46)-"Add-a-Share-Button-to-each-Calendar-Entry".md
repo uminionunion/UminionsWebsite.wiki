@@ -541,7 +541,54 @@ Oooohhhlalaaaaaa, few things here:
 
 <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
 
+Part 3.1.) now that we saw our first 9 brainstorms; im just gonna do one-to-two more of these to see if there's any other ideas we can come up with:
 
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+
+With a simple prompt of:
+<img width="239" height="398" alt="image" src="https://github.com/user-attachments/assets/00e2922d-06c2-4ef7-85fa-909741e8192f" />
+
+This is the variations that we got this time around:
+
+***Batch001 (top left)
+
+•Variation001:>
+
+<img width="311" height="470" alt="image" src="https://github.com/user-attachments/assets/2b23a09d-d748-4074-8c94-b163e246d7be" />
+
+^We went ahead and 'fixe it so its 5 socials per line' aswell as added the spot for our 'id' in the bottom right; via calling it an "M ID" also known as: "Modal ID". ((((So that way, when our ID is ever read back to us, as "M ID" then we know it's talking about the Modal ID)))
+
+........((((((should we change it to 'MoID' or 'Mo ID' so that way its not "mid"? kinda thinking maybe yes?))))))).
+
+
+•Variation003:> sucked; so that got changed to:>
+
+<img width="321" height="296" alt="image" src="https://github.com/user-attachments/assets/97e51022-329e-4951-bac5-78f1007d4a21" />
+
+^yes and no. them BACKGROUND colors are ugly; but i do; like those fonts for them logos. that looks pretty effing cute. folks would love that s***.
+
+
+•Variation005:> sucked; so that got changed to:>
+
+<img width="302" height="335" alt="image" src="https://github.com/user-attachments/assets/cb3517a1-923e-4417-a0f1-daf660aa422c" />
+
+^ai gave us qr codes again. i should have clarified no to qr codes; but i really really dont wanna give that limitation; just in case it gives us something good- like THAT "COPY" LINK EMOTICON or the SAVE QR EMOTICON AND BUTTON AND COLOR OF FONTS BACKGROUND IN BUTTON. looks good yo. Those are some nice looking colors on that font and font background; mixed with whatever type of 'dark' that qr code's background is (of the modal). i like the colors no lie- just not the qr code.
+If i told it no more qr codes; we woulda missed those colors.
+
+•Variation006:> sucked; so that got changed to:>
+
+<img width="324" height="265" alt="image" src="https://github.com/user-attachments/assets/ec8b8ff8-f6ce-46ff-8c81-d59bc2dc6bd3" />
+
+^no. the font of the header is the only good thing in this (in my view). the color contrasst is nice; but 100% not enough to save this variation.
+
+So 'next batch001' upgrades, aside for more upgrades for batch001's original idea, we should also replace variation006 with smthng too.
+
+***Batch002 (top right)
+
+•Variation
+
+
+<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
 
 
 ************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************
