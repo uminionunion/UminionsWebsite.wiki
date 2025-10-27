@@ -1082,11 +1082,14 @@ Plays feature
 
 <img width="256" height="145" alt="image" src="https://github.com/user-attachments/assets/4ed0425d-f74b-42b5-8db5-673935b9d7c8" />
 
+- I Like v008's 001: Simpleness
 
 
 •••Batch008's Variation002:>
 
 <img width="233" height="232" alt="image" src="https://github.com/user-attachments/assets/76ec4adf-8d67-404b-a8d9-c4608834ed47" />
+
+- I Like v008's 002: Multi-platform share
 
 
 •••Batch008's Variation003:>
@@ -1094,35 +1097,53 @@ Plays feature
 <img width="220" height="190" alt="image" src="https://github.com/user-attachments/assets/7daf32ce-820c-4e52-9378-9e0d893fa963" />
 
 
+- I Like v008's 003: Colors and calendar feature
+  (Suggested combo with microphone for Union Radio, possibly in gold or scroll color)
+
+
+
 •••Batch008's Variation004:>
 
 <img width="275" height="248" alt="image" src="https://github.com/user-attachments/assets/9137848d-5843-4223-a222-b00ee97af8ab" />
+
+- I Like v008's 004: Idea of sending into groups
+
 
 
 •••Batch008's Variation005:>
 
 <img width="221" height="190" alt="image" src="https://github.com/user-attachments/assets/322f807d-3c51-4f2e-a2f6-a0cb22cbb4b1" />
 
+- I Like v008's 005: Colors and button changes (allow viewing different parts of module)
 
 
 •••Batch008's Variation006:>
 
 <img width="229" height="201" alt="image" src="https://github.com/user-attachments/assets/2678cbc7-2bf7-4eeb-a33c-c1abeeba9dcc" />
 
+- I Like v008's 006: Logo setup
+
 
 •••Batch008's Variation007:>
 
 <img width="292" height="250" alt="image" src="https://github.com/user-attachments/assets/25a2409e-b261-4f2a-b864-036a7cf86ed7" />
+
+- I Like v008's 007: Search feature
 
 
 •••Batch008's Variation008:>
 
 <img width="233" height="190" alt="image" src="https://github.com/user-attachments/assets/4f67aa1f-7700-4ca3-b4d0-6a6fcb9f3ca0" />
 
+- I Like v008's 008: Feature idea
+
 
 •••Batch008's Variation009:>
 
 <img width="226" height="173" alt="image" src="https://github.com/user-attachments/assets/3f7fc191-ea95-4179-878f-7a6d2fa7959a" />
+
+- I Like v008's 009: Feature idea
+
 
 
 ***Batch009:
@@ -1136,6 +1157,7 @@ Plays feature
 
 <img width="220" height="160" alt="image" src="https://github.com/user-attachments/assets/6a38d342-e9c7-4566-85b1-54b00a6246e0" />
 
+- I Like V009's 002: Possible "drag to share" or "drag to activate" feature
 
 
 •••Batch009's Variation003:>
@@ -1144,9 +1166,18 @@ Plays feature
 <img width="272" height="225" alt="image" src="https://github.com/user-attachments/assets/76510831-eead-410f-8eb2-6350b767ec58" />
 
 
+- I Like V009's 003: Advanced share feature
+
+
+
 •••Batch009's Variation004:>
 
 <img width="213" height="202" alt="image" src="https://github.com/user-attachments/assets/96ffe478-ab4a-498a-8219-66658cfbbc74" />
+
+
+- I Like V009's 004: Colors
+
+
 
 
 •••Batch009's Variation005:>
@@ -1166,9 +1197,16 @@ Plays feature
 <img width="232" height="221" alt="image" src="https://github.com/user-attachments/assets/0746d079-9055-4738-a44f-b2c842522ff4" />
 
 
+- I Like V009's 007: Idea
+
+
+
 •••Batch009's Variation008:>
 
 <img width="202" height="220" alt="image" src="https://github.com/user-attachments/assets/b3cf7ce8-8faf-4f58-8c6c-cf4b07185bfb" />
+
+
+- I Like V009's 008: Idea
 
 
 •••Batch009's Variation009:>
@@ -1176,7 +1214,7 @@ Plays feature
 <img width="256" height="197" alt="image" src="https://github.com/user-attachments/assets/eb775ef6-e468-4e7a-833c-08821f36a6ed" />
 
 
-
+- I Like V009's 009: Idea
 
 
 ***Batch010:
@@ -1187,20 +1225,25 @@ Plays feature
 <img width="223" height="251" alt="image" src="https://github.com/user-attachments/assets/b51ad7ec-f643-4b68-b35b-22eedd1f8cdc" />
 
 
-
 •••Batch010's Variation002:>
 
 <img width="249" height="280" alt="image" src="https://github.com/user-attachments/assets/8329859a-e69d-427f-bc02-3c518de9f7a1" />
+
+- I Like V010's 002: Idea
 
 
 •••Batch010's Variation003:>
 
 <img width="212" height="167" alt="image" src="https://github.com/user-attachments/assets/8d413306-5185-4268-857c-4e59147e1afd" />
 
+- I Like V010's 003: Idea
+
 
 •••Batch010's Variation004:>
 
 <img width="249" height="214" alt="image" src="https://github.com/user-attachments/assets/e2be6e30-f32d-4084-8ce4-545affe75867" />
+
+- I Like V010's 004: Idea (advanced features)
 
 
 •••Batch010's Variation005:>
@@ -1208,9 +1251,16 @@ Plays feature
 <img width="227" height="178" alt="image" src="https://github.com/user-attachments/assets/98635416-072b-4c96-859c-61e3e2b76633" />
 
 
+- I Like V010's 005: Idea (advanced features)
+
+
+
 •••Batch010's Variation006:>
 
 <img width="242" height="187" alt="image" src="https://github.com/user-attachments/assets/ffe31796-2dc6-40a9-918c-f6a9e0300e37" />
+
+
+- I Like V010's 006: Idea (advanced features)
 
 
 •••Batch010's Variation007:>
@@ -1227,6 +1277,7 @@ Plays feature
 
 <img width="196" height="251" alt="image" src="https://github.com/user-attachments/assets/a5fd12f6-557c-4a37-9682-ec817812e5eb" />
 
+- I Like V010's 009: Idea (advanced features)
 
 ******i thiiiiink; this whole lil 'brainstorming sesh' should be moved to the end of the wiki; due to its image heaviness****
 •••••••••••••••••••••••••••••••••••••••••••••••••••••••••••
@@ -1259,35 +1310,3 @@ Rock n roll; that was easy. Explaining takes longer but the process becomes seco
 A.0.2) update:> (thanks to one of the last quests in:> "C.2.1.2.1.1)" <:i have:) added more images of what could go as 'background images' for the 'share button:'
 
 ![IMG_4882](https://github.com/user-attachments/assets/8f2e723a-0ded-49cf-ab85-b1a3f4d831be)
-
-
-
-
-
-BATCH 008
-- Variation001: Simpleness
-- Variation002: Multi-platform share
-- Variation003: Colors and calendar feature
-  (Suggested combo with microphone for Union Radio, possibly in gold or scroll color)
-- Variation004: Idea of sending into groups
-- Variation005: Colors and button changes (allow viewing different parts of module)
-- Variation006: Logo setup
-- Variation007: Search feature
-- Variation008: Feature idea
-- Variation009: Feature idea
-
-BATCH 009
-- Variation002: Possible "drag to share" or "drag to activate" feature
-- Variation003: Advanced share feature
-- Variation004: Colors
-- Variation007: Idea
-- Variation008: Idea
-- Variation009: Idea
-
-BATCH 010
-- Variation002: Idea
-- Variation003: Idea
-- Variation004: Idea (advanced features)
-- Variation005: Idea (advanced features)
-- Variation006: Idea (advanced features)
-- Variation009: Idea (advanced features)
