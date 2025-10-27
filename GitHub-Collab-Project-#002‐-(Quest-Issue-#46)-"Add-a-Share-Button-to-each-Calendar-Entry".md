@@ -1039,6 +1039,7 @@ Plays feature
 
 <img width="317" height="203" alt="image" src="https://github.com/user-attachments/assets/93881d6e-8c1a-4829-a69a-60d4b2df7984" />
 
+- Like 07's 005: Unclear meaning, but potentially usable
 
 
 
@@ -1046,18 +1047,21 @@ Plays feature
 
 <img width="233" height="227" alt="image" src="https://github.com/user-attachments/assets/7eacba72-c2c7-4591-9cb4-447631f12527" />
 
+- Like 07's 006: Colors
 
 
 •••Batch007's Variation007:>
 
 <img width="242" height="201" alt="image" src="https://github.com/user-attachments/assets/e67eb312-e447-4c38-ac2b-aed9d4fdf90e" />
 
+- Like 07's 007: Colors and logo
 
 
 •••Batch007's Variation008:>
 
 <img width="289" height="251" alt="image" src="https://github.com/user-attachments/assets/5146a7b6-6dc3-4b54-9eb0-ed0fe1a965c0" />
 
+- Like 07's 008: Symbol
 
 
 •••Batch007's Variation009:>
@@ -1065,7 +1069,7 @@ Plays feature
 <img width="245" height="269" alt="image" src="https://github.com/user-attachments/assets/3da46d1d-6e1e-4c11-97a3-1796f8590d3e" />
 
 
-
+- Like 07's 009: Colors
 
 
 
