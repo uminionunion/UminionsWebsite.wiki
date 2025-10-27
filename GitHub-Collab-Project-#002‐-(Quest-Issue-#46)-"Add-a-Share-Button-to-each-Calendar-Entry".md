@@ -1222,3 +1222,65 @@ Rock n roll; that was easy. Explaining takes longer but the process becomes seco
 A.0.2) update:> (thanks to one of the last quests in:> "C.2.1.2.1.1)" <:i have:) added more images of what could go as 'background images' for the 'share button:'
 
 ![IMG_4882](https://github.com/user-attachments/assets/8f2e723a-0ded-49cf-ab85-b1a3f4d831be)
+
+
+
+
+BATCH 005
+- Variation001: Engagement feature and Plays feature
+- Variation002: Jigsaw Puzzle feature
+- Variation003: Voice Commentary feature
+- Variation004: Annotated feature
+- Variation006: Share via Gesture feature
+- Variation007: Visual design (but not its colors)
+- Variation008: Color scheme
+- Variation009: ContentsDNA mindset
+
+BATCH 006
+- Variation002: Network button
+- Batch006 + Batch004: Colors
+- Batch006 + Batch005: Idea
+- Batch006 + Batch007: Color gradient
+- Batch006 + Batch008: Idea
+- Variation009: Button
+
+BATCH 007
+- Variation001: Opacity
+- Variation002: Colors
+- Variation003: Feature behind it
+- Variation004: Scroll colors and image (liked that image)
+- Variation005: Unclear meaning, but potentially usable
+- Batch007 + Batch006: Colors
+- Batch007: Colors and logo
+- Variation008: Symbol
+- Variation009: Colors
+
+BATCH 008
+- Variation001: Simpleness
+- Variation002: Multi-platform share
+- Variation003: Colors and calendar feature
+  (Suggested combo with microphone for Union Radio, possibly in gold or scroll color)
+- Variation004: Idea of sending into groups
+- Variation005: Colors and button changes (allow viewing different parts of module)
+- Variation006: Logo setup
+- Variation007: Search feature
+- Variation008: Feature idea
+- Variation009: Feature idea
+
+BATCH 009
+- Variation002: Possible "drag to share" or "drag to activate" feature
+- Variation003: Advanced share feature
+- Variation004: Colors
+- Variation007: Idea
+- Variation008: Idea
+- Variation009: Idea
+
+BATCH 010
+- Variation002: Idea
+- Variation003: Idea
+- Variation004: Idea (advanced features)
+- Variation005: Idea (advanced features)
+- Variation006: Idea (advanced features)
+- Variation009: Idea (advanced features)
+
+
