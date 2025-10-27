@@ -1279,6 +1279,807 @@ Plays feature
 
 - I Like V010's 009: Idea (advanced features)
 
+
+
+***Part 3.4) Alright; now lets "group up what we like" to "take what we want and learn how to plug it in." between these words:
+
+okayyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy 
+
+So next up is "Grouping all liked stuff together" which leads us to, calendar, (along with again-just the images we be using/that they represent underneath:) (summarized by ChatGPT to test their basic summarization skills) >>>>>
+
+| Variation | Batch    | Description / Notes                                       | Liked Features / Takeaways |
+| --------- | -------- | --------------------------------------------------------- | -------------------------- |
+| 1         | —        | Original Share Button; reminder about naming AI versions. | —                          |
+| 2         | —        | Add “like” and “comment.” Beautiful corner layout.        | Engagement elements        |
+| 3         | —        | Poor design; lesson on feedback loop.                     | —                          |
+| 4         | —        | Friends-only sharing; customizable ShareCard via profile. | Customizable sharing       |
+| 5         | —        | QR code design; avoid full reliance on QR.                | Partial use of QR          |
+| 6         | —        | Play button redesign idea.                                | Upgrade play visuals       |
+| 7         | —        | “Embeddable code” share idea.                             | Useful for broadcasters    |
+| 8         | —        | Tile Cards idea; customizable button set.                 | Tile customization         |
+| 9         | —        | “Send Gift” + “Tip Artist”; gradient color mention.       | Donation features          |
+| 001       | Batch001 | Fixed 5 socials per line; added Modal ID.                 | Label clarity              |
+| 003       | Batch001 | Background disliked, fonts loved.                         | Typography                 |
+| 005       | Batch001 | QR code unwanted, colors & “copy” icon liked.             | UI color scheme            |
+| 010       | Batch002 | “Email” and “SMS” sharing added.                          | Communication channels     |
+| 011       | Batch002 | Share/Create Community options.                           | Community engagement       |
+| 012       | Batch002 | Add message before sharing; “extra thoughts.”             | Share notes                |
+| 013       | Batch002 | Add points, rewards, badges.                              | Gamified engagement        |
+| 015       | Batch002 | Not visually good, but useful lesson.                     | Iteration process          |
+| 016       | Batch002 | “Download” button; nice layout.                           | Download option            |
+| 017       | Batch002 | Views, shares, CTR metric.                                | Analytics features         |
+| 018       | Batch002 | Nice dark theme colors.                                   | Design refinement          |
+| 001 (Upg) | Batch001 | Add arrows for image nav; hover social logos.             | UI interactivity           |
+| 006 (Upg) | Batch001 | Choose audience visibility.                               | Privacy control            |
+| 014 (Upg) | Batch002 | Geotag location-sharing.                                  | Geo-features               |
+| 015 (Upg) | Batch002 | “Export into formats.”                                    | Multi-format share         |
+| 019       | —        | Advanced brainstormed idea.                               | —                          |
+| 020       | —        | Great potential feature.                                  | —                          |
+| 021       | —        | Another promising concept.                                | —                          |
+| 022       | —        | Inspires customizable tile buttons.                       | Personalization            |
+| 023       | —        | Possibly Bluetooth/decentralized sharing.                 | Offline share              |
+| 024       | —        | Add to ShareCard settings.                                | Customization              |
+| 025       | —        | Collaboration-sharing idea.                               | Co-creation                |
+| 026       | —        | Share card with poll.                                     | Engagement polls           |
+| 027       | —        | “Greetings from a friend” idea.                           | Friendly tone              |
+| 028       | —        | Morse code broadcast concept.                             | Creative share             |
+| 029       | —        | Blockchain/crypto share feature.                          | Web3 integration           |
+| 030       | —        | Art generation + download.                                | Creative tools             |
+| 031       | —        | Future app idea.                                          | App extension              |
+| 032       | —        | Unique style for custom ShareCard.                        | UI diversity               |
+| 034       | —        | Exciting concept to include.                              | High potential             |
+| 035       | —        | “Digital Ocean” idea for shared web space.                | Conceptual depth           |
+| 036       | —        | Share to gaming profiles.                                 | Gamified expansion         |
+| 001       | Batch005 | Engagement + Plays feature.                               | Metrics tracking           |
+| 002       | Batch005 | Jigsaw Puzzle concept.                                    | Interactive share          |
+| 003       | Batch005 | Voice Commentary.                                         | Audio layer                |
+| 004       | Batch005 | Annotation.                                               | Notes integration          |
+| 006       | Batch005 | Share via gesture.                                        | Motion control             |
+| 007       | Batch005 | Visual design, colors disliked.                           | Layout                     |
+| 008       | Batch005 | Color scheme.                                             | Palette                    |
+| 009       | Batch005 | “ContentsDNA” mindset.                                    | Conceptual depth           |
+| 002       | Batch006 | Network button.                                           | Connection feature         |
+| 004       | Batch006 | Colors.                                                   | Design                     |
+| 005       | Batch006 | Idea itself liked.                                        | Innovation                 |
+| 001       | Batch007 | Opacity.                                                  | Visual depth               |
+| 002       | Batch007 | Colors.                                                   | Palette                    |
+| 003       | Batch007 | Feature behind it.                                        | Core functionality         |
+| 004       | Batch007 | Scroll colors, image.                                     | UI experience              |
+| 005       | Batch007 | Unclear meaning, maybe usable.                            | TBD                        |
+| 006       | Batch007 | Colors.                                                   | Visual appeal              |
+| 007       | Batch007 | Colors + logo.                                            | Branding                   |
+| 008       | Batch007 | Symbol.                                                   | Iconography                |
+| 009       | Batch007 | Colors.                                                   | Style                      |
+| 001       | Batch008 | Simpleness.                                               | Minimalism                 |
+| 002       | Batch008 | Multi-platform share.                                     | Accessibility              |
+| 003       | Batch008 | Colors + calendar feature; combo with mic.                | Event feature              |
+| 004       | Batch008 | Group sharing idea.                                       | Social                     |
+| 005       | Batch008 | Button-switching + colors.                                | UI flexibility             |
+| 006       | Batch008 | Logo setup.                                               | Brand layout               |
+| 007       | Batch008 | Search feature.                                           | Navigation                 |
+| 008       | Batch008 | Feature idea.                                             | Conceptual                 |
+| 009       | Batch008 | Feature idea.                                             | Conceptual                 |
+| 002       | Batch009 | “Drag to share” or “drag to activate.”                    | Interaction                |
+| 003       | Batch009 | Advanced share.                                           | Enhanced UX                |
+| 004       | Batch009 | Colors.                                                   | Aesthetic                  |
+| 007       | Batch009 | Idea.                                                     | Concept                    |
+| 008       | Batch009 | Idea.                                                     | Concept                    |
+| 009       | Batch009 | Idea.                                                     | Concept                    |
+| 002       | Batch010 | Idea.                                                     | Concept                    |
+| 003       | Batch010 | Idea.                                                     | Concept                    |
+| 004       | Batch010 | Idea (advanced features).                                 | Complex UX                 |
+| 005       | Batch010 | Idea (advanced features).                                 | Complex UX                 |
+| 006       | Batch010 | Idea (advanced features).                                 | Complex UX                 |
+| 009       | Batch010 | Idea (advanced features).                                 | Complex UX                 |
+
+
+
+
+******************************Raw data of stuff liked; with images- below:**********
+
+Variation 1 (presently known as: 'Our Original Share Button')
+
+<img width="353" height="402" alt="image" src="https://github.com/user-attachments/assets/52aa11ab-ac5f-4142-ac6e-b733eec0bc0c" />
+
+ (Pro-tip: "its good to every now and then, give the ai a name for something you like; so it can 'save it' as 'that version' in its memory 'under that name.' so like, i want to 'upgrade our variation 1' to get the ai to build what we want. but i also want to brainstorm. and i fear, if i tell it to do the social media links; for all 8+ variations; it risks 'overloading the ai with tasks' which would then 'make it forget/mess up a few thangs.'
+
+Like presently speaking, this ai forgot to make each social media rows 5 each in the modal. tsk tsk tsk. 
+anyways; when it came to brainstorming other ideas; here's what else the ai made:
+
+
+
+Variation 2: 
+
+<img width="362" height="343" alt="image" src="https://github.com/user-attachments/assets/75054505-a1db-4010-9e3a-749e8872f92a" />
+
+OoOooOoO!!! We could add a 'like' and 'comment' feature too!!! love it. should there be more buttons aside from a like/comment feature?
+
+im also loving the 'image on the foreground, with the title & subtitle in the corner. It's pretty goshdarn "beautiful" yo.
+
+
+
+Variation 3: 
+
+<img width="347" height="293" alt="image" src="https://github.com/user-attachments/assets/a7da0027-18c4-4de9-ae6c-6342749f0c1c" />
+
+This one, in my view, sucks. (when something like this happens? justs point it out to the ai and tell it it sucks; and to make you a different one; using that same share button. so that way you can keep brainstorming; while leaving ones you may not like/doesn't catch your tastebuds that time.)
+
+
+
+Variation 4: 
+
+<img width="628" height="329" alt="image" src="https://github.com/user-attachments/assets/e4f41334-0b61-4517-bd20-343732ff2b4c" />
+
+okay, sure, some folks are into that.
+••••this would require profiles and logged in folk with friend lists.
+••••but for the sake of brainstorming/thinking further down this rabbit hole: "We could, create something in one's "myProfileSettings- button" where one could 'modify/edit/customize their episodeShareCard/ShareCard' so like, maybe one folk would WANT to allow you to share it to your friends via 'checking off something that adds this feature in.' while allowing others to not have such a share feature added in? hohoho, lil fancy feature here; let's call it: "Making the ShareCard Customizable from the MyProfileSettingsArea." and get back to it maybe in the future. cool =).
+
+
+
+Variation 5: 
+
+<img width="293" height="450" alt="image" src="https://github.com/user-attachments/assets/9b5c0f02-2305-4817-b21a-0e704716b66c" />
+
+When you start doing cybersecurity; you start freaking out when you see random qr codes out in the wild. 
+
+Although its good practice to have 'something QR Code related."
+Its also good practice: "not to become fully reliant on it as your share card." So we're just gonna tell the ai to "change up this one to something else."
+
+
+
+Variation 6: 
+
+<img width="308" height="242" alt="image" src="https://github.com/user-attachments/assets/5d70f99c-c9f4-4098-a50a-c07fe90a8b15" />
+
+that's such a pretty 'play' button. its a 'colored circle with a play button inside.' love it. wouldnt click it looking like this attached image tho. the image gives me 'is this a scam?' vibes. like the type of thang youd see in an illegal download site asking you to click this play button to watch your illegal shows.
+
+But it does give off the idea of:
+•Maybe we should upgrade our play button's "look." and maybe also:
+
+•maybe we should have such an upgraded play button's look, be added, onto the 'logo image itself' so that way we know its asking us to play that logo image thang? smthng like that; words aint fully there- but that.
+
+
+
+Variation 7: 
+
+<img width="377" height="223" alt="image" src="https://github.com/user-attachments/assets/7ab70789-e57b-4fb4-9aad-c0392b6fd1f8" />
+
+•ew. but oohlalaaa. ew to the color; but loving the idea! 'share an embeddable code'! 
+
+that could be useful if one of our episodes/shows/songs comes from like a broadcaster/profileAccount (for example, union news episodes; coming from the union news broadcasterAccount), that would allow folk to copy paste an embeddable soundtrack/show instantly being played from ones website if they add something like this in.
+
+That's a unique feature (maybe even add in an RSS Specific logo/feed?) that might take a min; 
+but when it comes to brainstorming; lots of ideas have come from these 9sh.
+
+
+
+Variation 8: 
+
+<img width="335" height="299" alt="image" src="https://github.com/user-attachments/assets/e6516569-cb85-436d-a813-b83cb28fcc0d" />
+
+love it. "Tile Cards". (_with_) cute (_font_) and to the point. thinking outloud:>>> i'd rather have something like this down here tho ***attaches iamge*** <<<
+
+<img width="679" height="267" alt="image" src="https://github.com/user-attachments/assets/22e6cc2e-f377-4ab9-8295-e63808a6e85b" />
+
+like, "below" the "extra pics" as "cute lil extra buttons that link you to elsewhere" (that could maybe be customizable from one's MyProfileAccount's ShareCard Settings?
+
+or would this be better for: "when you are creating your episode; you get to choose what links to add in, (and maybe where they go/what cuteFontImage/uploadedImage they want in for such a tileCard too?"). Love it. Great Potential yo.
+
+
+
+
+
+Variation 9:
+
+<img width="320" height="264" alt="image" src="https://github.com/user-attachments/assets/9717a491-dd28-4d30-803f-d9a972f81d63" />
+
+Oooohhhlalaaaaaa, few things here:
+
+•loving the 'Send Gift' & 'Tip Artist' mindset. They are relatively easy features to plug in that can create a wonder of good.
+
+•the 'bold' header, with 'unbold' "by artist" was a wonderful touch, including the same colored circle as the header/artist/font around the logo image. thats got good feng-shui yo.
+
+•(Pro-Tip: "Look at the color background. it goes from dark orange in bottom left to bright orange in top right." this is called a "gradient." you can tell the ai/the css code; to make a gradient, between two colors. and it will make something that looks like the attached image. it makes something 'gradiate, from one verbalized color- to the other verbalized color.' its a very small addition that really helps make websites (and even fonts) really "chefs kiss." if you can figure out how to play with it well.)
+
+
+
+
+
+***Batch001 (top left)
+
+•Variation001:>
+
+<img width="311" height="470" alt="image" src="https://github.com/user-attachments/assets/2b23a09d-d748-4074-8c94-b163e246d7be" />
+
+^We went ahead and 'fixe it so its 5 socials per line' aswell as added the spot for our 'id' in the bottom right; via calling it an "M ID" also known as: "Modal ID". ((((So that way, when our ID is ever read back to us, as "M ID" then we know it's talking about the Modal ID)))
+
+........((((((should we change it to 'MoID' or 'Mo ID' so that way its not "mid"? kinda thinking maybe yes?))))))).
+
+
+
+•Variation003:> sucked; so that got changed to:>
+
+<img width="321" height="296" alt="image" src="https://github.com/user-attachments/assets/97e51022-329e-4951-bac5-78f1007d4a21" />
+
+^yes and no. them BACKGROUND colors are ugly; but i do; like those fonts for them logos. that looks pretty effing cute. folks would love that s***.
+
+
+
+•Variation005:> sucked; so that got changed to:>
+
+<img width="302" height="335" alt="image" src="https://github.com/user-attachments/assets/cb3517a1-923e-4417-a0f1-daf660aa422c" />
+
+^ai gave us qr codes again. i should have clarified no to qr codes; but i really really dont wanna give that limitation; just in case it gives us something good- like THAT "COPY" LINK EMOTICON or the SAVE QR EMOTICON AND BUTTON AND COLOR OF FONTS BACKGROUND IN BUTTON. looks good yo. Those are some nice looking colors on that font and font background; mixed with whatever type of 'dark' that qr code's background is (of the modal). i like the colors no lie- just not the qr code.
+If i told it no more qr codes; we woulda missed those colors.
+
+
+
+***Batch002 (top right)
+
+•Variation010 (which is 'variant 9 to the ai but '10' to us; cause 'our original share button is 01; while its not even numbered for the ai). ANYWHO; variation010 looks like so:
+
+<img width="356" height="227" alt="image" src="https://github.com/user-attachments/assets/d300b50f-7890-43c9-aafc-ed65c469aab7" />
+
+^ew. but i dooooo, like the 'email' and 'SMS' addition. thats nice n interesting potential features to add.
+
+
+
+•Variation011
+
+<img width="302" height="334" alt="image" src="https://github.com/user-attachments/assets/ed9387b6-6713-478f-99ce-5db39f39f86b" />
+
+^YAAAAAAS! love the 'share to community' AAAAND "create new community" ideas. tote mgotes should add that feature in.
+
+
+
+•Variation012
+
+<img width="394" height="285" alt="image" src="https://github.com/user-attachments/assets/7b9e3408-8436-4efb-bae2-e0996902c81f" />
+
+^interesting, add a message to your share before sharing it. love it- love it.
+(Maybe brainstorming off this; we could have a lil 'extra thoughts' area? where someone can add extra thoughts as a message on this episode or so? maybe have the extra thoughts, stackable with more entries as the days/weeks/months/years go by? ooohlalaaaa).
+
+
+
+•Variation013
+
+<img width="326" height="336" alt="image" src="https://github.com/user-attachments/assets/f31af11b-2537-49bc-b40a-c08d9923ed08" />
+
+OKAAAAAY! that's a pretty good idea! have your episode card (for the creator) alsoo offer points and rewards and even badges! love it and totes doable in the future!
+
+•Variation015
+
+<img width="371" height="347" alt="image" src="https://github.com/user-attachments/assets/7e0d34a5-f436-40f1-b5f7-9aaf5485fcb5" />
+
+100% no.
+BUT! also a great reminder that "sometimes the ai dont give out good products. so its alright to do multiple variations like so; find what you like; and create from there = ).
+
+
+
+•Variation016
+
+<img width="305" height="406" alt="image" src="https://github.com/user-attachments/assets/1ca2f558-cf08-49df-a0d5-fd31c3a9331e" />
+
+OoOoOOooO! a 'download' button. that's important. 
+having: 
+-titles 
+sandwhiched between:
+-now playing
+-and by who;
+in top left like that is pretty.
+
+
+
+•Variation017
+
+<img width="485" height="344" alt="image" src="https://github.com/user-attachments/assets/123d55c9-bcd5-4aa7-aed2-909a94470985" />
+
+^views is a great touch, counting how many shares too. 
+^also, this is covering a unique thang in this industry:
+"CTR" which stands for: "Click-Through Rate (which is a metric that gages the frequency with which users click on your ____, relative to the number of impressions (views) the link received)".
+
+OooOooOoOo! this one in particular ^ also has two separate share buttons! ne for copy tracking link and one for 'regular sharing.' fancy fancy.
+
+
+
+
+•Variation018
+
+<img width="293" height="286" alt="image" src="https://github.com/user-attachments/assets/35497313-ad1a-44d6-b87b-f1590736b2d9" />
+
+^im loving the colors of this time and date icons and font. its not bright white but its a wonderful shade of white for its dark themed background. the blue too. i think we should upgrade "UnionRadio#15's submission entry into this type of colors."
+
+
+
+***Batch001's upgraded (again) "Variant001":>
+
+<img width="278" height="491" alt="image" src="https://github.com/user-attachments/assets/5ed2f844-b68d-4352-a951-966f11f23286" />
+
+
+^Love it love it; we should:
+-add left/right arrows to the 'extra images' that appears when there's extra images; then fill it up with more images so we can see that it works correctly.
+-also when we hover a mouse over the social media logos; it should tell us where its going to share the link to.
+
+
+
+•Batch001's Variant006 got an upgrade to:>
+
+<img width="739" height="341" alt="image" src="https://github.com/user-attachments/assets/98c665b2-5879-43c2-8ef7-46defd04ee90" />
+
+
+^oh i like that! being able to choooooose who gets to see your stuff and maybe, thinking off this:> "chooooose, who you DONT wish to see your stuff too!' that might take a lil longer to implement; but we can still lay the foundation for it in the future.
+
+
+
+•Batch002's Variant014 got an upgrade to:>
+
+<img width="395" height="394" alt="image" src="https://github.com/user-attachments/assets/41ab9229-7450-45b0-8903-127070c71989" />
+
+^a geotag addition! well alright. Sure. Why not. we have ppl in all 50 states and 3+countries. if we incorporate something like this in; it might be pretty nice.
+
+
+•Batch002's While Variant 015 also got an upgrade to:>
+
+<img width="287" height="276" alt="image" src="https://github.com/user-attachments/assets/2c124c06-b8d9-4acc-8f44-e965f8e9e742" />
+
+
+^FAAAAANCYYYYY!!!!!! turning the 'share' button into an 'export into diff formats' button too! love it.
+
+
+
+•Variation019 
+
+<img width="315" height="296" alt="image" src="https://github.com/user-attachments/assets/f7c0467f-21b5-4f64-9992-08d0613dd145" />
+
+^Well that's a Fancy feature. when it comes to 'brainstorming ideas.' this brainstorming session 100% has been successful. 
+
+
+
+•Variation020 
+
+<img width="317" height="242" alt="image" src="https://github.com/user-attachments/assets/383565a1-4c39-48fb-a0ee-3c91f194fe76" />
+
+^A great potential feature to offer
+
+
+
+•Variation021 
+
+<img width="299" height="211" alt="image" src="https://github.com/user-attachments/assets/07da5e9a-fa9a-41d1-83a3-1eb84125ba79" />
+
+^A GREAT POTENTIAL FEATURE TO OFFER!
+
+
+•Variation022 
+
+<img width="301" height="239" alt="image" src="https://github.com/user-attachments/assets/186cebcb-e8a9-4c23-8ffe-16e4add3569d" />
+
+^Well alright. not necessarily a must; but it does inspire the idea of: "having a bunch of tileCards/buttons be customizable from one's ShareCardSettings in their MyProfileSettings" that allows them to 'add a button like this to their customized ShareCard' or not.
+
+
+•Variation023 
+
+<img width="341" height="256" alt="image" src="https://github.com/user-attachments/assets/2b1e8f7b-a49f-40a0-8bca-41b04af71450" />
+
+^I didnt even think this was possible.
+unless the ai is making something up;
+this is just an a-mazing- unique feature.
+
+makes me also think of jack dorsey's newest venture:>>> Bitchat, which is pitched as a 'decentralized messaging app that operates entirely over Bluetooth, allowing users to communicate without an internet connection.' <<< meaning maybe also do something that can be shared into that realm? and/or upgrade our website to be able to operate like that in the future? 
+
+
+•Variation024 
+
+<img width="264" height="260" alt="image" src="https://github.com/user-attachments/assets/9485c9a2-7e84-437a-86c8-27e7ca887371" />
+
+^Definetly something we can add to the 'ShareCardSettings' thang.
+
+
+
+•Variation025 
+
+<img width="251" height="248" alt="image" src="https://github.com/user-attachments/assets/a46ed909-d298-40dd-8bab-85dc37b99514" />
+
+^This talks more about something else we can do with unionRadio#15, which would be: 'collaboration pieces that can then be shared.' but this is off-topic than what we're working on now.
+
+
+•Variation026 
+
+<img width="331" height="269" alt="image" src="https://github.com/user-attachments/assets/b9838502-2496-496a-9277-de92d6b1d39f" />
+
+^that's definetly thinking out of the box. create a share that also asks a poll. Thats different.
+
+
+•Variation027 
+
+<img width="308" height="295" alt="image" src="https://github.com/user-attachments/assets/8dab7378-103c-45e0-82e9-8f272ce118ca" />
+
+^thats cute. lil lazy in comparison to what we were dealing with in previous iterations but sure. i like the 'greetings!' and '-a Friend''s location thang though.'
+
+
+•Variation028 
+
+<img width="259" height="235" alt="image" src="https://github.com/user-attachments/assets/aca406dd-e37b-4e1d-8ac6-c2ad1b5a01c4" />
+
+
+omgggg, its actually sending a morse code broadcast, whAAAAAAAAAt? wild. i love technology yo.
+
+
+•Variation029 
+
+<img width="338" height="277" alt="image" src="https://github.com/user-attachments/assets/ef1ced2e-140a-4bfb-acdb-a347be0dafe8" />
+
+ooohlalaaaa a decesentralized share! we dont have that in our social media share feed. i believe there's quite a lot of blockchains that do stuff like this too. that would be a wonderful lil chapter to delve into and make sure one can customize their ShareCard with what socials theyd like to have on there, including any crypto ones.
+
+
+•Variation030
+
+<img width="260" height="349" alt="image" src="https://github.com/user-attachments/assets/ac2ccee3-4f84-4a58-9cba-06fc6560b4c8" />
+
+
+Honestly, this is a glimpse of the future. I think we should incorporate this definetly somewhere. the ability to just generate art and download it. yes. thats gonna be a ton of code but yes.
+
+
+
+•Variation031
+
+<img width="245" height="269" alt="image" src="https://github.com/user-attachments/assets/d3e2a7c6-9f8d-4f87-8494-7d3509dee247" />
+
+
+a potential idea/feature for when we launch our own app in the new year.
+
+•Variation032
+
+<img width="236" height="188" alt="image" src="https://github.com/user-attachments/assets/7ec335fd-819f-48f1-9843-d7c15557da1c" />
+
+^that's different. great for: throwing it into the customizable ShareCard section. someone might like it.
+
+
+
+•Variation034
+
+<img width="263" height="287" alt="image" src="https://github.com/user-attachments/assets/c5f112f7-ba17-4332-afcd-8222a90eedf0" />
+
+
+I LOVE THIS! WAAAAAOW! THIS IS DEFINETLY A GREAT IDEA! we're totes going to incorporate something like this in the future. Totes.
+
+
+
+•Variation035
+
+<img width="341" height="233" alt="image" src="https://github.com/user-attachments/assets/6e5b349f-a6fc-48b4-995f-943f74659964" />
+
+^what the absolute eff does this even mean!? (((((((if anything its a great website idea. a website thats a digital ocean of sorts. where folks can just.....share stuff into it; and only when it gets opened; do we know what it offers? fancy. maybe part of our website somewhere that's connected to that website ocean? or should it be a page? its got potential but i got no clue what it means unless we creating something that is to represent a digital ocean.)))))
+
+•Variation036
+
+<img width="283" height="268" alt="image" src="https://github.com/user-attachments/assets/cd4dd754-5e15-4cf1-b7c1-df6e8c563aa5" />
+
+^THATS RIGHT! SHARING TO GAMING PROFILES! oy. lots of those out there. this one might be easier to do as a github quest that never ends till we added one to each gaming profile or so. aka: a potential great experience builder.
+
+
+
+
+•••Batch005's Variation001:>
+
+<img width="290" height="314" alt="image" src="https://github.com/user-attachments/assets/68d0b7aa-9ac9-4895-9957-29acc8d6eb87" />
+
+- Like the: Engagement feature 
+and 
+Plays feature
+
+•••Batch005's Variation002:>
+
+<img width="229" height="218" alt="image" src="https://github.com/user-attachments/assets/3c4758b0-c4df-4c19-b79c-c0138b57847a" />
+
+-Like the: Jigsaw Puzzle feature
+
+•••Batch005's Variation003:>
+
+<img width="275" height="291" alt="image" src="https://github.com/user-attachments/assets/5f21c2bc-552c-4665-9493-751f97815b41" />
+
+- Like the: Voice Commentary feature
+
+
+
+•••Batch005's Variation004:>
+
+<img width="284" height="267" alt="image" src="https://github.com/user-attachments/assets/688880ae-7783-443e-a8f6-5cd4e2bd9b65" />
+
+- Like the: Annotated feature
+
+
+
+•••Batch005's Variation006:>
+
+<img width="256" height="311" alt="image" src="https://github.com/user-attachments/assets/faa823c3-c60a-4a1f-baaa-ca8586de2b16" />
+
+- Like The: Share via Gesture feature
+
+•••Batch005's Variation007:>
+
+<img width="257" height="247" alt="image" src="https://github.com/user-attachments/assets/c856cbcd-cc92-475f-ba90-e045ad567af0" />
+
+- Like The: Visual design (but not its colors)
+
+•••Batch005's Variation008:>
+
+<img width="233" height="257" alt="image" src="https://github.com/user-attachments/assets/80cb4f8f-38fc-4aa9-97a9-b6a92de5c1a0" />
+
+- Like the: Color scheme
+
+
+•••Batch005's Variation009:>
+
+<img width="266" height="191" alt="image" src="https://github.com/user-attachments/assets/30463cd5-0e2e-453c-8205-cf0ead4fc163" />
+
+- Like The: ContentsDNA mindset
+
+
+
+
+•••Batch006's Variation002:>
+
+<img width="212" height="149" alt="image" src="https://github.com/user-attachments/assets/ac207424-a72f-4a92-b91c-a19e6c2a4c08" />
+
+- Like The: Network button
+
+
+
+•••Batch006's Variation004:>
+
+<img width="229" height="248" alt="image" src="https://github.com/user-attachments/assets/d995d66b-2e26-4a0d-8594-a75f5a033577" />
+
+- Like the: Colors
+
+
+•••Batch006's Variation005:>
+
+<img width="220" height="242" alt="image" src="https://github.com/user-attachments/assets/0a68b80f-6e2e-4dea-b43b-2389ab95ad24" />
+
+- Like the: Idea
+
+
+
+•••Batch007's Variation001:>
+
+<img width="275" height="320" alt="image" src="https://github.com/user-attachments/assets/4e0c08de-452d-4b89-a150-cfa7d9f8bc3f" />
+
+- Like 07's 001: Opacity
+
+
+•••Batch007's Variation002:>
+
+<img width="235" height="236" alt="image" src="https://github.com/user-attachments/assets/f08d35ca-b4d2-4e4d-8b22-ae25533df402" />
+
+- Like 07's 002: Colors
+
+
+•••Batch007's Variation003:>
+
+<img width="262" height="245" alt="image" src="https://github.com/user-attachments/assets/2d00ee2d-bddb-439d-b343-17011d6233a4" />
+
+- Like 07's 003: Feature behind it
+
+
+
+•••Batch007's Variation004:>
+
+<img width="242" height="206" alt="image" src="https://github.com/user-attachments/assets/1b5ace85-5b4f-4fcf-a1a5-8eaeba35cdd0" />
+
+- Like 07's 004: Scroll colors and image (liked that image)
+
+
+
+•••Batch007's Variation005:>
+
+<img width="317" height="203" alt="image" src="https://github.com/user-attachments/assets/93881d6e-8c1a-4829-a69a-60d4b2df7984" />
+
+- Like 07's 005: Unclear meaning, but potentially usable
+
+
+
+•••Batch007's Variation006:>
+
+<img width="233" height="227" alt="image" src="https://github.com/user-attachments/assets/7eacba72-c2c7-4591-9cb4-447631f12527" />
+
+- Like 07's 006: Colors
+
+
+•••Batch007's Variation007:>
+
+<img width="242" height="201" alt="image" src="https://github.com/user-attachments/assets/e67eb312-e447-4c38-ac2b-aed9d4fdf90e" />
+
+- Like 07's 007: Colors and logo
+
+
+•••Batch007's Variation008:>
+
+<img width="289" height="251" alt="image" src="https://github.com/user-attachments/assets/5146a7b6-6dc3-4b54-9eb0-ed0fe1a965c0" />
+
+- Like 07's 008: Symbol
+
+
+•••Batch007's Variation009:>
+
+<img width="245" height="269" alt="image" src="https://github.com/user-attachments/assets/3da46d1d-6e1e-4c11-97a3-1796f8590d3e" />
+
+
+- Like 07's 009: Colors
+
+
+
+•••Batch008's Variation001:>
+
+
+<img width="256" height="145" alt="image" src="https://github.com/user-attachments/assets/4ed0425d-f74b-42b5-8db5-673935b9d7c8" />
+
+- I Like v008's 001: Simpleness
+
+
+•••Batch008's Variation002:>
+
+<img width="233" height="232" alt="image" src="https://github.com/user-attachments/assets/76ec4adf-8d67-404b-a8d9-c4608834ed47" />
+
+- I Like v008's 002: Multi-platform share
+
+
+
+- I Like v008's 003: Colors and calendar feature
+  (Suggested combo with microphone for Union Radio, possibly in gold or scroll color)
+
+
+
+•••Batch008's Variation004:>
+
+<img width="275" height="248" alt="image" src="https://github.com/user-attachments/assets/9137848d-5843-4223-a222-b00ee97af8ab" />
+
+- I Like v008's 004: Idea of sending into groups
+
+
+
+•••Batch008's Variation005:>
+
+<img width="221" height="190" alt="image" src="https://github.com/user-attachments/assets/322f807d-3c51-4f2e-a2f6-a0cb22cbb4b1" />
+
+- I Like v008's 005: Colors and button changes (allow viewing different parts of module)
+
+
+•••Batch008's Variation006:>
+
+<img width="229" height="201" alt="image" src="https://github.com/user-attachments/assets/2678cbc7-2bf7-4eeb-a33c-c1abeeba9dcc" />
+
+- I Like v008's 006: Logo setup
+
+
+•••Batch008's Variation007:>
+
+<img width="292" height="250" alt="image" src="https://github.com/user-attachments/assets/25a2409e-b261-4f2a-b864-036a7cf86ed7" />
+
+- I Like v008's 007: Search feature
+
+
+•••Batch008's Variation008:>
+
+<img width="233" height="190" alt="image" src="https://github.com/user-attachments/assets/4f67aa1f-7700-4ca3-b4d0-6a6fcb9f3ca0" />
+
+- I Like v008's 008: Feature idea
+
+
+•••Batch008's Variation009:>
+
+<img width="226" height="173" alt="image" src="https://github.com/user-attachments/assets/3f7fc191-ea95-4179-878f-7a6d2fa7959a" />
+
+- I Like v008's 009: Feature idea
+
+
+
+
+•••Batch009's Variation002:>
+
+<img width="220" height="160" alt="image" src="https://github.com/user-attachments/assets/6a38d342-e9c7-4566-85b1-54b00a6246e0" />
+
+- I Like V009's 002: Possible "drag to share" or "drag to activate" feature
+
+
+•••Batch009's Variation003:>
+
+<img width="248" height="182" alt="image" src="https://github.com/user-attachments/assets/4f0e653a-493d-40ff-a715-e40e46fdef09" />
+<img width="272" height="225" alt="image" src="https://github.com/user-attachments/assets/76510831-eead-410f-8eb2-6350b767ec58" />
+
+
+- I Like V009's 003: Advanced share feature
+
+
+
+•••Batch009's Variation004:>
+
+<img width="213" height="202" alt="image" src="https://github.com/user-attachments/assets/96ffe478-ab4a-498a-8219-66658cfbbc74" />
+
+
+- I Like V009's 004: Colors
+
+
+
+•••Batch009's Variation007:>
+
+<img width="232" height="221" alt="image" src="https://github.com/user-attachments/assets/0746d079-9055-4738-a44f-b2c842522ff4" />
+
+
+- I Like V009's 007: Idea
+
+
+
+•••Batch009's Variation008:>
+
+<img width="202" height="220" alt="image" src="https://github.com/user-attachments/assets/b3cf7ce8-8faf-4f58-8c6c-cf4b07185bfb" />
+
+
+- I Like V009's 008: Idea
+
+
+•••Batch009's Variation009:>
+
+<img width="256" height="197" alt="image" src="https://github.com/user-attachments/assets/eb775ef6-e468-4e7a-833c-08821f36a6ed" />
+
+
+- I Like V009's 009: Idea
+
+
+
+•••Batch010's Variation002:>
+
+<img width="249" height="280" alt="image" src="https://github.com/user-attachments/assets/8329859a-e69d-427f-bc02-3c518de9f7a1" />
+
+- I Like V010's 002: Idea
+
+
+•••Batch010's Variation003:>
+
+<img width="212" height="167" alt="image" src="https://github.com/user-attachments/assets/8d413306-5185-4268-857c-4e59147e1afd" />
+
+- I Like V010's 003: Idea
+
+
+•••Batch010's Variation004:>
+
+<img width="249" height="214" alt="image" src="https://github.com/user-attachments/assets/e2be6e30-f32d-4084-8ce4-545affe75867" />
+
+- I Like V010's 004: Idea (advanced features)
+
+
+•••Batch010's Variation005:>
+
+<img width="227" height="178" alt="image" src="https://github.com/user-attachments/assets/98635416-072b-4c96-859c-61e3e2b76633" />
+
+
+- I Like V010's 005: Idea (advanced features)
+
+
+
+•••Batch010's Variation006:>
+
+<img width="242" height="187" alt="image" src="https://github.com/user-attachments/assets/ffe31796-2dc6-40a9-918c-f6a9e0300e37" />
+
+
+- I Like V010's 006: Idea (advanced features)
+
+•••Batch010's Variation009:>
+
+<img width="196" height="251" alt="image" src="https://github.com/user-attachments/assets/a5fd12f6-557c-4a37-9682-ec817812e5eb" />
+
+- I Like V010's 009: Idea (advanced features)
+
+
+
+
+okayyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy
+
+Part 4.) now that we have what we want, in a nice calendar from: "Part 3.4") lets create "what we want on the homescreen" and "what we want to see under the "myShareCard customization of settings"
+
+
+
+
 ******i thiiiiink; this whole lil 'brainstorming sesh' should be moved to the end of the wiki; due to its image heaviness****
 •••••••••••••••••••••••••••••••••••••••••••••••••••••••••••
 
@@ -1311,176 +2112,3 @@ A.0.2) update:> (thanks to one of the last quests in:> "C.2.1.2.1.1)" <:i have:)
 
 ![IMG_4882](https://github.com/user-attachments/assets/8f2e723a-0ded-49cf-ab85-b1a3f4d831be)
 
-
-
-
-
-
-
-
-
--------------------------------------------------------------------------------------------------------------------------
-
-	Variation 1 (Our Original Share Button)
-	- Our original baseline share button for the concept.
-	<img width="353" height="402" alt="image" src="https://github.com/user-attachments/assets/52aa11ab-ac5f-4142-ac6e-b733eec0bc0c" />
-
-	Variation 2
-	- Foreground image with title/subtitle in corner. Suggests adding Like/Comment features.
-	<img width="362" height="343" alt="image" src="https://github.com/user-attachments/assets/75054505-a1db-4010-9e3a-749e8872f92a" />
-
-	Variation 3
-	- Not visually appealing. Rejected design.
-	<img width="347" height="293" alt="image" src="https://github.com/user-attachments/assets/a7da0027-18c4-4de9-ae6c-6342749f0c1c" />
-
-	Variation 4
-	- Customizable ShareCard from MyProfileSettingsArea; allows friend-based sharing.
-	<img width="628" height="329" alt="image" src="https://github.com/user-attachments/assets/e4f41334-0b61-4517-bd20-343732ff2b4c" />
-
-	Variation 5
-	- QR Code idea but reconsidered due to cybersecurity concerns; focus on design aesthetics instead.
-	<img width="293" height="450" alt="image" src="https://github.com/user-attachments/assets/9b5c0f02-2305-4817-b21a-0e704716b66c" />
-
-	Variation 6
-	- Beautiful colored circle play button concept; should upgrade button visuals.
-	<img width="308" height="242" alt="image" src="https://github.com/user-attachments/assets/5d70f99c-c9f4-4098-a50a-c07fe90a8b15" />
-
-	Variation 7
-	- Embeddable code sharing; great for broadcasters and RSS integrations.
-	<img width="377" height="223" alt="image" src="https://github.com/user-attachments/assets/7ab70789-e57b-4fb4-9aad-c0392b6fd1f8" />
-
-	Variation 8
-	- “Tile Cards” with cute font; great potential for customizable buttons in MyProfileSettings.
-	<img width="335" height="299" alt="image" src="https://github.com/user-attachments/assets/e6516569-cb85-436d-a813-b83cb28fcc0d" />
-
-	Variation 9
-	- Includes “Send Gift” & “Tip Artist”; gradient background; elegant typography.
-	<img width="320" height="264" alt="image" src="https://github.com/user-attachments/assets/9717a491-dd28-4d30-803f-d9a972f81d63" />
-
-	Batch001 Variation001
-	- Fixed layout with 5 socials per line and Modal ID (M ID).
-	<img width="311" height="470" alt="image" src="https://github.com/user-attachments/assets/2b23a09d-d748-4074-8c94-b163e246d7be" />
-
-	Batch001 Variation003
-	- New color/font layout with cute logos.
-	<img width="321" height="296" alt="image" src="https://github.com/user-attachments/assets/97e51022-329e-4951-bac5-78f1007d4a21" />
-
-	Batch001 Variation005
-	- QR again but kept for color/font inspiration.
-	<img width="302" height="335" alt="image" src="https://github.com/user-attachments/assets/cb3517a1-923e-4417-a0f1-daf660aa422c" />
-
-	Batch002 Variation010
-	- Includes “Email” and “SMS” share options.
-	<img width="356" height="227" alt="image" src="https://github.com/user-attachments/assets/d300b50f-7890-43c9-aafc-ed65c469aab7" />
-
-	Batch002 Variation011
-	- “Share to Community” and “Create New Community” feature.
-	<img width="302" height="334" alt="image" src="https://github.com/user-attachments/assets/ed9387b6-6713-478f-99ce-5db39f39f86b" />
-
-	Batch002 Variation012
-	- Add message before sharing feature.
-	<img width="394" height="285" alt="image" src="https://github.com/user-attachments/assets/7b9e3408-8436-4efb-bae2-e0996902c81f" />
-
-	Batch002 Variation013
-	- Points, rewards, and badges concept.
-	<img width="326" height="336" alt="image" src="https://github.com/user-attachments/assets/f31af11b-2537-49bc-b40a-c08d9923ed08" />
-
-	Batch002 Variation015
-	- Rejected but used to illustrate design iteration process.
-	<img width="371" height="347" alt="image" src="https://github.com/user-attachments/assets/5d70f99c-c9f4-4098-a50a-c07fe90a8b15" />
-
-	Batch002 Variation016
-	- Added “Download” button; elegant layout with title and artist.
-	<img width="305" height="406" alt="image" src="https://github.com/user-attachments/assets/1ca2f558-cf08-49df-a0d5-fd31c3a9331e" />
-
-	Batch002 Variation017
-	- Displays views, shares, and CTR tracking; dual share buttons.
-	<img width="485" height="344" alt="image" src="https://github.com/user-attachments/assets/123d55c9-bcd5-4aa7-aed2-909a94470985" />
-
-	Batch002 Variation018
-	- Excellent dark theme; improved colors and readability.
-	<img width="293" height="286" alt="image" src="https://github.com/user-attachments/assets/35497313-ad1a-44d6-b87b-f1590736b2d9" />
-
-	Batch001 Upgraded Variant001
-	- Added left/right arrows; hover tooltips on social logos.
-	<img width="278" height="491" alt="image" src="https://github.com/user-attachments/assets/5ed2f844-b68d-4352-a951-966f11f23286" />
-
-	Batch001 Variant006 Upgrade
-	- Choose visibility & privacy controls.
-	<img width="739" height="341" alt="image" src="https://github.com/user-attachments/assets/98c665b2-5879-43c2-8ef7-46defd04ee90" />
-
-	Batch002 Variant014 Upgrade
-	- Added Geotag feature.
-	<img width="395" height="394" alt="image" src="https://github.com/user-attachments/assets/41ab9229-7450-45b0-8903-127070c71989" />
-
-	Batch002 Variant015 Upgrade
-	- Export to different formats feature.
-	<img width="287" height="276" alt="image" src="https://github.com/user-attachments/assets/2c124c06-b8d9-4acc-8f44-e965f8e9e742" />
-
-	Variation019
-	- Fancy upgraded feature concept.
-	<img width="315" height="296" alt="image" src="https://github.com/user-attachments/assets/f7c0467f-21b5-4f64-9992-08d0613dd145" />
-
-	Variation020
-	- Great potential feature to offer.
-	<img width="317" height="242" alt="image" src="https://github.com/user-attachments/assets/383565a1-4c39-48fb-a0ee-3c91f194fe76" />
-
-	Variation021
-	- Another strong potential feature.
-	<img width="299" height="211" alt="image" src="https://github.com/user-attachments/assets/07da5e9a-fa9a-41d1-83a3-1eb84125ba79" />
-
-	Variation022
-	- Adds customizable TileCards/buttons in ShareCardSettings.
-	<img width="301" height="239" alt="image" src="https://github.com/user-attachments/assets/186cebcb-e8a9-4c23-8ffe-16e4add3569d" />
-
-	Variation023
-	- Decentralized sharing; inspired by offline communication like BitChat.
-	<img width="341" height="256" alt="image" src="https://github.com/user-attachments/assets/2b1e8f7b-a49f-40a0-8bca-41b04af71450" />
-
-	Variation024
-	- Customizable from ShareCardSettings.
-	<img width="264" height="260" alt="image" src="https://github.com/user-attachments/assets/9485c9a2-7e84-437a-86c8-27e7ca887371" />
-
-	Variation025
-	- Collaboration share feature concept.
-	<img width="251" height="248" alt="image" src="https://github.com/user-attachments/assets/a46ed909-d298-40dd-8bab-85dc37b99514" />
-
-	Variation026
-	- Share with poll attached; interactive concept.
-	<img width="331" height="269" alt="image" src="https://github.com/user-attachments/assets/b9838502-2496-496a-9277-de92d6b1d39f" />
-
-	Variation027
-	- Includes “Greetings from a friend” personalization.
-	<img width="308" height="295" alt="image" src="https://github.com/user-attachments/assets/8dab7378-103c-45e0-82e9-8f272ce118ca" />
-
-	Variation028
-	- Morse code broadcast feature idea.
-	<img width="259" height="235" alt="image" src="https://github.com/user-attachments/assets/aca406dd-e37b-4e1d-8ac6-c2ad1b5a01c4" />
-
-	Variation029
-	- Decentralized share with blockchain potential.
-	<img width="338" height="277" alt="image" src="https://github.com/user-attachments/assets/ef1ced2e-140a-4bfb-acdb-a347be0dafe8" />
-
-	Variation030
-	- AI-generated art and download integration.
-	<img width="260" height="349" alt="image" src="https://github.com/user-attachments/assets/ac2ccee3-4f84-4a58-9cba-06fc6560b4c8" />
-
-	Variation031
-	- Future app feature placeholder.
-	<img width="245" height="269" alt="image" src="https://github.com/user-attachments/assets/d3e2a7c6-9f8d-4f87-8494-7d3509dee247" />
-
-	Variation032
-	- Customizable design for ShareCard section.
-	<img width="236" height="188" alt="image" src="https://github.com/user-attachments/assets/7ec335fd-819f-48f1-9843-d7c15557da1c" />
-
-	Variation034
-	- Strong future integration idea; favorite concept.
-	<img width="263" height="287" alt="image" src="https://github.com/user-attachments/assets/c5f112f7-ba17-4332-afcd-8222a90eedf0" />
-
-	Variation035
-	- “Digital Ocean” concept; potential abstract idea.
-	<img width="341" height="233" alt="image" src="https://github.com/user-attachments/assets/6e5b349f-a6fc-48b4-995f-943f74659964" />
-
-	Variation036
-	- Share to gaming profiles concept.
-	<img width="283" height="268" alt="image" src="https://github.com/user-attachments/assets/cd4dd754-5e15-4cf1-b7c1-df6e8c563aa5" />
