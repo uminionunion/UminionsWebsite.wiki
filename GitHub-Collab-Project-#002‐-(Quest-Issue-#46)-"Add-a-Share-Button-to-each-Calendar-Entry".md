@@ -875,20 +875,29 @@ While now:
 
 <img width="290" height="314" alt="image" src="https://github.com/user-attachments/assets/68d0b7aa-9ac9-4895-9957-29acc8d6eb87" />
 
+- Like the: Engagement feature 
+and 
+Plays feature
 
 •••Batch005's Variation002:>
 
 <img width="229" height="218" alt="image" src="https://github.com/user-attachments/assets/3c4758b0-c4df-4c19-b79c-c0138b57847a" />
 
+-Like the: Jigsaw Puzzle feature
 
 •••Batch005's Variation003:>
 
 <img width="275" height="291" alt="image" src="https://github.com/user-attachments/assets/5f21c2bc-552c-4665-9493-751f97815b41" />
 
+- Like the: Voice Commentary feature
+
+
 
 •••Batch005's Variation004:>
 
 <img width="284" height="267" alt="image" src="https://github.com/user-attachments/assets/688880ae-7783-443e-a8f6-5cd4e2bd9b65" />
+
+- Like the: Annotated feature
 
 
 •••Batch005's Variation005:>
@@ -900,22 +909,26 @@ While now:
 
 <img width="256" height="311" alt="image" src="https://github.com/user-attachments/assets/faa823c3-c60a-4a1f-baaa-ca8586de2b16" />
 
+- Like The: Share via Gesture feature
 
 •••Batch005's Variation007:>
 
 <img width="257" height="247" alt="image" src="https://github.com/user-attachments/assets/c856cbcd-cc92-475f-ba90-e045ad567af0" />
 
+- Like The: Visual design (but not its colors)
 
 •••Batch005's Variation008:>
 
 <img width="233" height="257" alt="image" src="https://github.com/user-attachments/assets/80cb4f8f-38fc-4aa9-97a9-b6a92de5c1a0" />
+
+- Like the: Color scheme
 
 
 •••Batch005's Variation009:>
 
 <img width="266" height="191" alt="image" src="https://github.com/user-attachments/assets/30463cd5-0e2e-453c-8205-cf0ead4fc163" />
 
-
+- Like The: ContentsDNA mindset
 
 
 
@@ -1222,65 +1235,3 @@ Rock n roll; that was easy. Explaining takes longer but the process becomes seco
 A.0.2) update:> (thanks to one of the last quests in:> "C.2.1.2.1.1)" <:i have:) added more images of what could go as 'background images' for the 'share button:'
 
 ![IMG_4882](https://github.com/user-attachments/assets/8f2e723a-0ded-49cf-ab85-b1a3f4d831be)
-
-
-
-
-BATCH 005
-- Variation001: Engagement feature and Plays feature
-- Variation002: Jigsaw Puzzle feature
-- Variation003: Voice Commentary feature
-- Variation004: Annotated feature
-- Variation006: Share via Gesture feature
-- Variation007: Visual design (but not its colors)
-- Variation008: Color scheme
-- Variation009: ContentsDNA mindset
-
-BATCH 006
-- Variation002: Network button
-- Batch006 + Batch004: Colors
-- Batch006 + Batch005: Idea
-- Batch006 + Batch007: Color gradient
-- Batch006 + Batch008: Idea
-- Variation009: Button
-
-BATCH 007
-- Variation001: Opacity
-- Variation002: Colors
-- Variation003: Feature behind it
-- Variation004: Scroll colors and image (liked that image)
-- Variation005: Unclear meaning, but potentially usable
-- Batch007 + Batch006: Colors
-- Batch007: Colors and logo
-- Variation008: Symbol
-- Variation009: Colors
-
-BATCH 008
-- Variation001: Simpleness
-- Variation002: Multi-platform share
-- Variation003: Colors and calendar feature
-  (Suggested combo with microphone for Union Radio, possibly in gold or scroll color)
-- Variation004: Idea of sending into groups
-- Variation005: Colors and button changes (allow viewing different parts of module)
-- Variation006: Logo setup
-- Variation007: Search feature
-- Variation008: Feature idea
-- Variation009: Feature idea
-
-BATCH 009
-- Variation002: Possible "drag to share" or "drag to activate" feature
-- Variation003: Advanced share feature
-- Variation004: Colors
-- Variation007: Idea
-- Variation008: Idea
-- Variation009: Idea
-
-BATCH 010
-- Variation002: Idea
-- Variation003: Idea
-- Variation004: Idea (advanced features)
-- Variation005: Idea (advanced features)
-- Variation006: Idea (advanced features)
-- Variation009: Idea (advanced features)
-
-
