@@ -43,7 +43,11 @@ Are you interested in the electronics field?
 Then "Let's Learn Electronics For Free for 7 days." 
 Start by downloading the "ohmie app" its the lil yellah fellah avatah;
 Biiiiiiiiinge its "electronics" chapter.
-(To help incentivize this; try to beat my score of lvl 31:>) 
+(To help incentivize this; try to beat our present champion's score of lvl 31- in 6days- finishing all 12 courses while reaching 9th:>)
+
+<img width="1320" height="2868" alt="IMG_9406" src="https://github.com/user-attachments/assets/d45a9a35-e74f-4f00-bd46-4ea4b43576bd" />
+<img width="660" height="1434" alt="IMG_9405" src="https://github.com/user-attachments/assets/dae9c18c-2303-4d4f-8217-1fc596054088" />
+ 
 
 
 1. )  
