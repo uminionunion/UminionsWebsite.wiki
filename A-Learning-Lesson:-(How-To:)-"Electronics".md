@@ -1,4 +1,45 @@
 
+HowdyHowdy-Yall!
+StorytellingSalem Here! 
+
+One of our union-Branch's Subranch (UnionHousing#28's "unionElectric#28") Hosted a week long:> "Let's Learn How to Get into Electronics!" <: The Lesson and InstructionalMemes for such a weekLong-Binge can be found Below!
+
+•••••••••••••••••••••••••••
+
+Are you interested in learning Electronics for free? Do you want to learn (how to cast lightning like zeus/ or get into the electrician/electricalEngineer-fields/ &or:) how to read and recognize what these symbols in this ***attached image*** mean?
+
+<img width="1222" height="1186" alt="IMG_9530" src="https://github.com/user-attachments/assets/b3f77c9a-5cb4-4e24-a283-fb69e22f34b0" />
+
+The way unionHousing#28's unionElectrical#28 recommends everyone to get into this; is by first:
+•download the "ohmie" app, its free(sh).
+•then biiiiiiiiiiinge its "electronics chapter" for 7 days. (Completely doable within 7 days to finish all 12 sections of the electronics chapter). Once you do that? You'll learn everything you need to learn to start recognizing the symbols from the previous image and how to start doing very very very basic electrical work from building your own PCB/circuitBoard/Robots- using your own capacitors/resistors/transistors/logicGates & more!
+Its Free.
+Its Free- if you biiiiiiiiiiinge- for 7 days. 
+
+Do you want to learn how to get into electronics for free?
+Well alright then:
+"Download the 'ohmie' app;
+And: "BIIIIIIIIIIIIIINGEEEEE" for 7 days.
+Ride that interest; alllllllll the way- 
+For 7 days; 
+So you can atleast gift yourself with the ability to read and recognize basic electrical anything going on around us. If you like it and want to move forward? Join our BlueSkyAccount where we invite you to use us to help you connect to ElectricalUnions across America and see if theyre willing to take you on (use us "unionElectric#28 of The Uminion Labor Union") as a reference to help you get in:>> https://bsky.app/profile/uminion.bsky.social <<
+
+Are you interested in the electronics field?
+
+(This means- do you have AAAAAAAANY interest- whatsoever- in getting into any of these fields:
+•RobotBuilder
+•Building the HardWare Parts of Computers (as a HardwareEngineer/ ElectricalEngineer/ ComputerEngineer/Hobbyiest-who-Engineers-for-Fun)
+•Do you want to see if electricalEngineer is for you? (Someone who builds stuff that electrilytes). 
+•Do you want to see if being an electrician is for you? (The ppl who want to play Superhero & get paid to keep ppl&companies' stuff electrilyted). 
+•Do you want to learn how to convert GreenPower (from GreenEnergy) into electricity that anyone (you-included) can use?
+•you wanna get paid, putting utility towers up, after (each-time-) a storm knocks em down?
+•wanna LIGHT-UP- your or others costume/cosplayWear?
+•wanna build PCB/CircuitBoards that can carry your code and let an AC/fridge/eVehicle- actually turnOn-&-run when someone clicks "on"/ and or just wanna learn how to turn a prosthetic into an electrified-ai-prosthetic- cause you extra cool like that?
+
+Then "Let's Learn Electronics For Free for 7 days." 
+Start by downloading the "ohmie app" its the lil yellah fellah avatah;
+Biiiiiiiiinge its "electronics" chapter.
+(To help incentivize this; try to beat my score of lvl 31:>) 
 
 
 1. )  
