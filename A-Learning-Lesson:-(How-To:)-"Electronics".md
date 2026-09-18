@@ -49,8 +49,15 @@ Biiiiiiiiinge its "electronics" chapter.
 <img width="660" height="1434" alt="IMG_9405" src="https://github.com/user-attachments/assets/dae9c18c-2303-4d4f-8217-1fc596054088" />
  
 
+•••••••••••
 
-1. )  
+•This section was put together through our union's unionHousing#28's unionElectric#28's "Intro to Electronics; for Free" <:one of unionHousing#28's multiple series thatll be coming down the pipeline over the next few months from unionPlumbing#28 to unionRoofing#28 to unionCarpenting#28 to everything that can help our ppl recognize how to maintenance & buildUpon in their own homes (&or just be introduced to learning new skills/fields/&trades offerred in Life; and letting that introduction see if it sparks anything). 
+
+••If you enjoyed this (and the compiled memes&gifs below of the electronicsTrade) feel free throwing a coffee at the author- compiling these lessons and keeping em maintenanced over at>> https://buymeacoffee.com/storytellingsalem << 
+
+•••the Rest of the Intro below; is the memes&gifs-Section. I just photoDumped all the good ones from our week's lesson into here; but you can find a more (constantly) updated version over at our Social Here:>>> https://www.facebook.com/share/g/19isv9gERs/?mibextid=wwXIfr <<< aaaaaaand idk why gitHub attached their download links. They were supposed to just come out pretty and stacked on top of one anotha. Alas. GifSurprise is what the good GitHubDevs-GaveUs and thats what we got to work with; enjoy:>>>
+
+
 
 https://github.com/user-attachments/assets/8a18138f-8a45-4a50-9821-a7807f3d4813
 
@@ -252,73 +259,11 @@ https://github.com/user-attachments/assets/fa92f6c5-84c8-4bbc-a5f0-07096deb15d0
 
 https://github.com/user-attachments/assets/e7f27c00-eee7-42a1-a862-6ebdf13934f2
 
+^All credit can be found in our Social. If you enjoyed all of this- feel free throwing a coffee at the author- compiling these lessons and keeping em maintenanced over at>> https://buymeacoffee.com/storytellingsalem <<
 
-2. )  
-3. )  
-4. )  
-5. )  
-6. )  
-7. )  
-8. )  
-9. )  
-10. )  
-11. )  
-12. )  
-13. )  
-14. )  
-15. )  
-16. )  
-17. )  
-18. )  
-19. )  
-20. )  
-21. )  
-22. )  
-23. )  
-24. )  
-25. )  
-26. )  
-27. )  
-28. )  
-29. )  
-30. )  
-31. )  
-32. )  
-33. )  
-34. )  
-35. )  
-36. )  
-37. )  
-38. )  
-39. )  
-40. )  
-41. )  
-42. )  
-43. )  
-44. )  
-45. )  
-46. )  
-47. )  
-48. )  
-49. )  
-50. )  
-51. )  
-52. )  
-53. )  
-54. )  
-55. )  
-56. )  
-57. )  
-58. )  
-59. )  
-60. )  
-61. )  
-62. )  
-63. )  
-64. )  
-65. )  
-66. )  
-67. )  
-68. )  
-69. )  
-70. )  
+Together
+We We Can Build a Bettah World;
+But only When We Do It:
+Togetha
+
+-Salem 
