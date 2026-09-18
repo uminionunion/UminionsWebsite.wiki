@@ -12,7 +12,11 @@ Are you interested in learning Electronics for free? Do you want to learn (how t
 
 The way unionHousing#28's unionElectrical#28 recommends everyone to get into this; is by first:
 •download the "ohmie" app, its free(sh).
-•then biiiiiiiiiiinge its "electronics chapter" for 7 days. (Completely doable within 7 days to finish all 12 sections of the electronics chapter). Once you do that? You'll learn everything you need to learn to start recognizing the symbols from the previous image and how to start doing very very very basic electrical work from building your own PCB/circuitBoard/Robots- using your own capacitors/resistors/transistors/logicGates & more!
+•then biiiiiiiiiiinge its "electronics chapter" for 7 days. (Completely doable within 7 days to finish all 12 sections of the electronics chapter ***attaches image of all its 12 chapters***). 
+
+<img width="959" height="1000" alt="B8E09740-5C82-4CE5-BCA9-D3F2418FE207" src="https://github.com/user-attachments/assets/c14cc2bc-0744-4ed3-bf94-74a3f3e192bb" />
+
+Once you do that? You'll learn everything you need to learn to start recognizing the symbols from the previous image and how to start doing very very very basic electrical work from building your own PCB/circuitBoard/Robots- using your own capacitors/resistors/transistors/logicGates & more!
 Its Free.
 Its Free- if you biiiiiiiiiiinge- for 7 days. 
 
